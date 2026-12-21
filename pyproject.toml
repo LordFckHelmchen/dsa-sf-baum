@@ -3,12 +3,13 @@ name = "dsa-sf-baum"
 version = "0.1.0"
 description = "Dependency tree of DSA combat special abilities from the Ulisses rule wiki"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.14"
 dependencies = []
 
 [build-system]
-requires = ["setuptools>=68"]
-build-backend = "setuptools.build_meta"
+requires = ["uv_build>=0.13.0,<0.14.0"]
+build-backend = "uv_build"
 
-[tool.setuptools]
-packages = ["crawler", "parser", "generator"]
+[tool.uv.build-backend]
+module-name = "dsa_sf_baum"
+module-root = "."

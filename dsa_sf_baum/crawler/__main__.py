@@ -18,7 +18,7 @@ from pathlib import Path
 
 BASE = "https://dsa.ulisses-regelwiki.de"
 HOST = "dsa.ulisses-regelwiki.de"
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 RAW_DIR = ROOT / "data" / "raw"
 MANIFEST = ROOT / "data" / "pages.json"
 UNCLASSIFIED = ROOT / "data" / "unclassified.json"

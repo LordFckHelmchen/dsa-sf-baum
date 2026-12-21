@@ -286,6 +286,8 @@ def main() -> None:
         for stage_roman, group_text in groups:
             node_id, label = target_node(stage_roman)
             add_node(node_id, label, "sf", url=url, ap=ap_text, techniques=tech_text)
+            if group_text.strip().lower().rstrip(".") in {"keine", "n/a", "—"}:
+                continue  # explicitly no prerequisites
             for part in re.split(r"\s*,\s*", group_text):
                 part = part.strip()
                 if not part:

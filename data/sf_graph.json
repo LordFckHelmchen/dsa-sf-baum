@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 399,
-  "edges": 540
+  "nodes": 398,
+  "edges": 535
  },
  "nodes": [
   {
@@ -2702,12 +2702,6 @@
    "external": true
   },
   {
-   "id": "sfext:keine",
-   "label": "keine",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:kk15",
    "label": "KK15",
    "type": "external",
@@ -4419,13 +4413,6 @@
    "label": "Körperbeherrschung 4"
   },
   {
-   "source": "sfext:keine",
-   "target": "sf:haltegriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "keine"
-  },
-  {
    "source": "attr:MU:15",
    "target": "sf:hammerschlag",
    "kind": "attribute",
@@ -4720,13 +4707,6 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:keine",
-   "target": "sf:plaenkler-formation",
-   "kind": "sf",
-   "mode": "and",
-   "label": "keine"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:praeziser-stich:1",
    "kind": "attribute",
@@ -5019,13 +4999,6 @@
    "kind": "skill",
    "mode": "and",
    "label": "Reiten 14"
-  },
-  {
-   "source": "sfext:keine",
-   "target": "sf:umrennen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "keine"
   },
   {
    "source": "attr:KK:13",
@@ -5397,13 +5370,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "FF 13"
-  },
-  {
-   "source": "sfext:keine",
-   "target": "sf:azilajid-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "keine"
   },
   {
    "source": "attr:IN:13",
@@ -6454,13 +6420,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sfext:keine",
-   "target": "sf:garether-gossen-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "keine"
   },
   {
    "source": "attr:GE:13",

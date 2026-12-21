@@ -185,7 +185,7 @@ def main() -> None:
             if candidates:
                 slug = max(candidates, key=len)
                 stages = sf_index[slug]["stages"]
-                review.append(f"Komplexer Verweis interpretiert als {slug}: '{raw}'")
+                review.append(f"Complex reference interpreted as {slug}: '{raw}'")
 
         if slug is None:
             node_id = f"sfext:{slugify(base)}"
@@ -199,7 +199,7 @@ def main() -> None:
         elif len(stages) > 1:
             node_id = f"sf:{slug}"
             label = base_label
-            review.append(f"Mehrdeutiger Stufenverweis ohne Stufenangabe: '{raw}' (auf {slug})")
+            review.append(f"Ambiguous stage reference without stage number: '{raw}' (on {slug})")
         else:
             node_id = f"sf:{slug}"
             label = base_label
@@ -244,7 +244,7 @@ def main() -> None:
                     add_node(f"sf:{slug}:{number}", f"{base} {int_to_roman(number)}", "sf", url=url)
             else:
                 add_node(f"sf:{slug}", base, "sf", url=url)
-            review.append(f"Keine Voraussetzungen angegeben (Feld fehlt): {title} ({url})")
+            review.append(f"No prerequisites given (field missing): {title} ({url})")
             continue
         prereq_text, links = html_to_text(prereq_html)
 
@@ -289,7 +289,7 @@ def main() -> None:
                                     explicit_chains.add((sub_condition["node"], node_id))
                         continue
                     if condition is None:
-                        review.append(f"Nicht parsebar: '{alternative.strip()}' in {title} ({url})")
+                        review.append(f"Unparseable: '{alternative.strip()}' in {title} ({url})")
                         continue
                     edges.append({"source": condition["node"], "target": node_id,
                                   "kind": condition["kind"], "mode": mode, "label": alternative.strip()})
@@ -317,8 +317,8 @@ def main() -> None:
     }
     GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    lines = ["# Prüfliste", "", "Nicht automatisch verarbeitete Punkte:", ""]
-    lines += [f"- {item}" for item in review] or ["- Keine"]
+    lines = ["# Review list", "", "Items not processed automatically:", ""]
+    lines += [f"- {item}" for item in review] or ["- None"]
     REVIEW_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Graph: {len(nodes)} nodes, {len(edges)} edges from {len(detail_pages)} detail pages")
     print(f"Review list: {len(review)} items -> {REVIEW_OUT}")

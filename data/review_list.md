@@ -1,9 +1,9 @@
-# Prüfliste
+# Review list
 
-Nicht automatisch verarbeitete Punkte:
+Items not processed automatically:
 
-- Komplexer Verweis interpretiert als finte: 'Finte I/II/III (je nach Antäuschen-Stufe)'
-- Mehrdeutiger Stufenverweis ohne Stufenangabe: 'Finte I/II/III (je nach Antäuschen-Stufe)' (auf finte)
-- Mehrdeutiger Stufenverweis ohne Stufenangabe: 'Kernschuss' (auf kernschuss)
-- Mehrdeutiger Stufenverweis ohne Stufenangabe: 'Wirbelangriff' (auf wirbelangriff)
-- Mehrdeutiger Stufenverweis ohne Stufenangabe: 'Ausfall' (auf ausfall)
+- Complex reference interpreted as finte: 'Finte I/II/III (je nach Antäuschen-Stufe)'
+- Ambiguous stage reference without stage number: 'Finte I/II/III (je nach Antäuschen-Stufe)' (on finte)
+- Ambiguous stage reference without stage number: 'Kernschuss' (on kernschuss)
+- Ambiguous stage reference without stage number: 'Wirbelangriff' (on wirbelangriff)
+- Ambiguous stage reference without stage number: 'Ausfall' (on ausfall)

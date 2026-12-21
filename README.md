@@ -22,15 +22,16 @@ Das Projekt crawlt die offiziellen Regelwiki-Seiten, extrahiert die textuellen *
 
 ## Verwendung
 
-Voraussetzung: Python 3.10+. Keine externen Abhängigkeiten.
+Voraussetzung: [uv](https://docs.astral.sh/uv/) (Python 3.10+ wird automatisch verwendet). Die Projekt-Metadaten stehen in `pyproject.toml`, die Lock-Datei in `uv.lock`. Es gibt keine externen Laufzeit-Abhängigkeiten.
 
 ```bash
-python -m crawler     # lädt data/raw/ und data/pages.json
-python -m parser      # erzeugt data/sf_graph.json und data/review_list.md
-python -m generator   # erzeugt dist/sf-baum.html
+uv sync               # optional: legt die .venv an und installiert das Projekt
+uv run python -m crawler     # lädt data/raw/ und data/pages.json
+uv run python -m parser      # erzeugt data/sf_graph.json und data/review_list.md
+uv run python -m generator   # erzeugt dist/sf-baum.html
 ```
 
-`dist/` und `data/raw/` sind nicht versioniert und werden bei Bedarf neu erzeugt.
+`dist/`, `data/raw/` und `.venv/` sind nicht versioniert und werden bei Bedarf neu erzeugt.
 
 ## Output
 

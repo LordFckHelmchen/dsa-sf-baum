@@ -1,2 +1,0 @@
-# No external dependencies: crawler, parser and generator use only the Python standard library.
-# Requires Python 3.10+.

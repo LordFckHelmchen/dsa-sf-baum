@@ -1,48 +1,50 @@
 # DSA SF-Baum
 
-Abhängigkeitsbaum der profanen Kampf-Sonderfertigkeiten aus dem [DSA Regel-Wiki](https://dsa.ulisses-regelwiki.de/) (Das Schwarze Auge, 5. Edition).
+Dependency tree of the profane combat special abilities from the [DSA rule wiki](https://dsa.ulisses-regelwiki.de/) (Das Schwarze Auge, 5th edition).
 
-Das Projekt crawlt die offiziellen Regelwiki-Seiten, extrahiert die textuellen **Voraussetzungen** der Sonderfertigkeiten, wandelt sie in einen strukturierten Graphen um und erzeugt daraus eine interaktive HTML-Visualisierung.
+The project crawls the official rule wiki pages, extracts the textual **prerequisites** of the special abilities, turns them into a structured graph and generates an interactive HTML visualization from it.
 
-## Funktionsweise
+## How it works
 
-Der Code liegt im Paket `dsa_sf_baum/` und wird mit dem `uv_build`-Backend gebaut.
+The code lives in the `dsa_sf_baum` package and is built with the `uv_build` backend.
 
-1. **Crawler** (`dsa_sf_baum/crawler/`): Startet von den drei Übersichtsseiten
-   - Kampfsonderfertigkeiten (`sf_kampfsonderfertigkeiten.html`)
-   - Kampfstilsonderfertigkeiten (`SF_Kampfstilsonderfertigkeiten.html`, bewaffnet/unbewaffnet)
-   - Erweiterte Kampfstilsonderfertigkeiten (`SF_Erweitertekampfstilsonderfertigkeiten.html`, inkl. aller Kampftechniken-Filter)
+1. **Crawler** (`dsa_sf_baum/crawler/`): starts from the three overview pages
+   - Combat special abilities (`sf_kampfsonderfertigkeiten.html`)
+   - Fighting style abilities (`SF_Kampfstilsonderfertigkeiten.html`, armed/unarmed)
+   - Extended fighting style abilities (`SF_Erweitertekampfstilsonderfertigkeiten.html`, including all weapon-technique filters)
 
-   und sammelt alle verlinkten Einzelseiten ein (286 Detailseiten). Der Crawl ist resume-fähig und speichert nach jeder Seite.
-2. **Parser** (`dsa_sf_baum/parser/`): Extrahiert aus jeder Einzelseite Name, Stufe und Voraussetzungen und zerlegt den Text in strukturierte Kanten:
-   - SF ↔ SF-Verweise (z. B. „Finte II" setzt „Finte I" voraus)
-   - Stufenketten (I → II → III, auch implizite, falls die Vorstufe nicht explizit genannt wird)
-   - Attribute & Fertigkeiten (z. B. `GE ≥13`, `Körperbeherrschung ≥4`)
-   - ODER-Verknüpfungen (z. B. `GE 15 oder KK 15`)
-   - Nicht auflösbare oder mehrdeutige Texte landen in der Prüfliste
-3. **Generator** (`dsa_sf_baum/generator/`): Erzeugt eine selbstentzältende interaktive HTML-Datei mit D3 (lokal in `vendor/` eingebunden, funktioniert offline): zoombare Netzgrafik, Farbcodierung nach Knotentyp, Details-Panel pro Knoten, Filterfeld und statische Liste als No-JS-Fallback.
+   and collects all linked detail pages (286 detail pages). The crawl is resumable and saves after every page.
+2. **Parser** (`dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
+   - SF ↔ SF references (e.g. "Finte II" requires "Finte I")
+   - Stage chains (I → II → III, including implicit ones if the previous stage is not named explicitly)
+   - Attributes & skills (e.g. `GE ≥13`, `Körperbeherrschung ≥4`)
+   - OR links (e.g. `GE 15 oder KK 15`)
+   - Unresolvable or ambiguous texts end up in the review list
+3. **Generator** (`dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, filter field and a static list as no-JS fallback.
 
-## Verwendung
+See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).
 
-Voraussetzung: [uv](https://docs.astral.sh/uv/). Das Projekt verlangt **Python 3.14** (in `.python-version` fixiert; uv lädt die Interpretation bei Bedarf automatisch herunter). Die Projekt-Metadaten stehen in `pyproject.toml` (Build-Backend: `uv_build`), die Lock-Datei in `uv.lock`. Es gibt keine externen Laufzeit-Abhängigkeiten.
+## Usage
+
+Requires [uv](https://docs.astral.sh/uv/). The project demands **Python 3.14** (pinned in `.python-version`; uv downloads the interpreter automatically if needed). Project metadata is in `pyproject.toml` (build backend: `uv_build`), the lock file in `uv.lock`. There are no external runtime dependencies.
 
 ```bash
-uv sync               # optional: legt die .venv mit Python 3.14 an und installiert das Projekt
-uv run python -m dsa_sf_baum.crawler     # lädt data/raw/ und data/pages.json
-uv run python -m dsa_sf_baum.parser      # erzeugt data/sf_graph.json und data/review_list.md
-uv run python -m dsa_sf_baum.generator   # erzeugt dist/sf-baum.html
+uv sync               # optional: creates the .venv with Python 3.14 and installs the project
+uv run python -m dsa_sf_baum.crawler     # downloads data/raw/ and data/pages.json
+uv run python -m dsa_sf_baum.parser      # creates data/sf_graph.json and data/review_list.md
+uv run python -m dsa_sf_baum.generator   # creates dist/sf-baum.html
 ```
 
-`dist/`, `data/raw/` und `.venv/` sind nicht versioniert und werden bei Bedarf neu erzeugt.
+`dist/`, `data/raw/` and `.venv/` are not versioned and are regenerated as needed.
 
 ## Output
 
-- `data/sf_graph.json` — Nodes und Edges als strukturierte Daten (452 Nodes, 570 Kanten)
-- `data/pages.json` — Manifest aller gecrawlten Seiten
-- `data/review_list.md` — mehrdeutige bzw. nicht parsebare Voraussetzungen
-- `data/unclassified.json` — Links, die keine SF-Einzelseiten sind (u. a. zwei im Wiki selbst defekte Links: `angetaeuschter-angriff.html`, `drehschalg.html`)
-- `dist/sf-baum.html` — interaktive Visualisierung (einzelne Datei, offline öffnen)
+- `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)
+- `data/pages.json` — manifest of all crawled pages
+- `data/review_list.md` — ambiguous or unparseable prerequisites
+- `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
+- `dist/sf-baum.html` — interactive visualization (single file, open offline)
 
-## Hinweis
+## Note
 
-Nicht affiliated mit Ulisses Spiele. Alle Regeldaten © Ulisses Spiele GmbH, stammen aus dem öffentlichen DSA Regel-Wiki. D3.js steht unter der ISC-Lizenz (siehe Header in `vendor/d3.min.js`).
+Not affiliated with Ulisses Spiele. All rule data © Ulisses Spiele GmbH, taken from the public DSA rule wiki. D3.js is licensed under the ISC license (see header in `vendor/d3.min.js`).

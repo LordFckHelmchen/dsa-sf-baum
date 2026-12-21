@@ -49,6 +49,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
   .link.dim { stroke-opacity: 0.08; }
   .link.hl { stroke: #4f9cf9; stroke-opacity: 1; stroke-width: 2px; }
+  .link.hl.enables { stroke: #a371f7; }
   .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
   #fallback { padding: 16px; font-size: 13px; }
   #fallback li { margin-bottom: 4px; }
@@ -63,6 +64,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <span><span class="dot" style="background:#3fb950"></span>Attribut</span>
     <span><span class="dot" style="background:#d29922"></span>Fertigkeit</span>
     <span><span class="dot" style="background:#8b949e"></span>Extern / nicht gecrawlt</span>
+    <span><span class="dot" style="background:#a371f7"></span>enables (durch Kampfstil freigeschaltet)</span>
   </div>
 </header>
 <div id="toolbar">

@@ -15,8 +15,10 @@ import re
 import urllib.parse
 from pathlib import Path
 
+from dsa_sf_baum.paths import find_root
+
 BASE = "https://dsa.ulisses-regelwiki.de/"
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = find_root()
 MANIFEST = ROOT / "data" / "pages.json"
 GRAPH_OUT = ROOT / "data" / "sf_graph.json"
 REVIEW_OUT = ROOT / "data" / "review_list.md"

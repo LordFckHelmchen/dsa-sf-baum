@@ -12,4 +12,4 @@ build-backend = "uv_build"
 
 [tool.uv.build-backend]
 module-name = "dsa_sf_baum"
-module-root = "."
+module-root = "src"

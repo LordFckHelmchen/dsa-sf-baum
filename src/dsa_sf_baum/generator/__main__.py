@@ -8,7 +8,9 @@ Output: dist/sf-baum.html (single file, works offline)
 import json
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
+from dsa_sf_baum.paths import find_root
+
+ROOT = find_root()
 GRAPH_IN = ROOT / "data" / "sf_graph.json"
 D3_PATH = ROOT / "vendor" / "d3.min.js"
 OUT = ROOT / "dist" / "sf-baum.html"

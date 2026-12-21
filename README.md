@@ -6,21 +6,21 @@ The project crawls the official rule wiki pages, extracts the textual **prerequi
 
 ## How it works
 
-The code lives in the `dsa_sf_baum` package and is built with the `uv_build` backend.
+The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Further documentation goes to `docs/`; `README.md` and `AGENTS.md` remain at the repo root.
 
-1. **Crawler** (`dsa_sf_baum/crawler/`): starts from the three overview pages
+1. **Crawler** (`src/dsa_sf_baum/crawler/`): starts from the three overview pages
    - Combat special abilities (`sf_kampfsonderfertigkeiten.html`)
    - Fighting style abilities (`SF_Kampfstilsonderfertigkeiten.html`, armed/unarmed)
    - Extended fighting style abilities (`SF_Erweitertekampfstilsonderfertigkeiten.html`, including all weapon-technique filters)
 
    and collects all linked detail pages (286 detail pages). The crawl is resumable and saves after every page.
-2. **Parser** (`dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
+2. **Parser** (`src/dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
    - SF ↔ SF references (e.g. "Finte II" requires "Finte I")
    - Stage chains (I → II → III, including implicit ones if the previous stage is not named explicitly)
    - Attributes & skills (e.g. `GE ≥13`, `Körperbeherrschung ≥4`)
    - OR links (e.g. `GE 15 oder KK 15`)
    - Unresolvable or ambiguous texts end up in the review list
-3. **Generator** (`dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, filter field and a static list as no-JS fallback.
+3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, filter field and a static list as no-JS fallback.
 
 See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).
 

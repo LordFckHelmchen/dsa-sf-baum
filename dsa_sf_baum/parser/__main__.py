@@ -64,6 +64,8 @@ def strip_tags(fragment: str) -> str:
 
 
 def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
+    # <br> separators must become whitespace, otherwise adjacent text runs together
+    fragment = re.sub(r"<br\s*/?>", " ", fragment, flags=re.IGNORECASE)
     links: dict[str, str] = {}
 
     def replace_anchor(match: re.Match) -> str:
@@ -77,9 +79,21 @@ def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
     return re.sub(r"\s+", " ", text).strip(), links
 
 
+# Known field labels. Some wiki pages separate fields with <br><br> instead of
+# </p><p>, so a field must end at the next known field label as well as at </p>.
+FIELD_NAMES = [
+    "Regel", "Erschwernis", "Voraussetzungen", "Voraussetzung",
+    "Erweiterte Kampfsonderfertigkeiten", "Kampftechniken", "AP-Wert",
+    "Anmerkung", "Errata", "Publikation(en)", "Publikationen",
+]
+FIELD_BOUNDARY = (
+    r"(?:</p>|<strong>\s*(?:" + "|".join(re.escape(name) for name in FIELD_NAMES) + r")\s*:)"
+)
+
+
 def extract_field(page_html: str, field: str) -> str | None:
     pattern = re.compile(
-        r"<strong>\s*" + re.escape(field) + r"\s*:\s*</strong>(.*?)</p>",
+        r"<strong>\s*" + re.escape(field) + r"\s*:\s*</strong>(.*?)(?=" + FIELD_BOUNDARY + r")",
         re.DOTALL | re.IGNORECASE,
     )
     match = pattern.search(page_html)
@@ -88,7 +102,7 @@ def extract_field(page_html: str, field: str) -> str | None:
     # fallback: plain text search between this field and the next known field
     text, _ = html_to_text(page_html)
     next_field = re.search(
-        r"(?:Kampftechniken|AP-Wert|Anmerkung|Errata|Publikation\(en\)|Regel|Erschwernis):",
+        r"(?:" + "|".join(re.escape(name) for name in FIELD_NAMES) + r")\s*:",
         text[text.find(field) + len(field):] if field in text else "",
     )
     if field in text and next_field:

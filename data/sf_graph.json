@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 452,
-  "edges": 570
+  "nodes": 399,
+  "edges": 540
  },
  "nodes": [
   {
@@ -150,7 +150,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Angriff_nach_Hinten.html",
    "ap": "20 Abenteuerpunkte",
-   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schwerter, Zweihandhiebwaffen, ZweihandschwerterAP-Wert: 20 Abenteuerpunkte"
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schwerter, Zweihandhiebwaffen, Zweihandschwerter"
   },
   {
    "id": "sf:animisten-stil-der-tapo-tikaute",
@@ -165,7 +165,7 @@
    "label": "Antäuschen",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html",
-   "ap": "15 AbenteuerpunkteAnmerkung: Die Erschwernis für die nächste KR kann durch weitere Antäuschen- oder Finten-Manöver weiter erhöht werden.",
+   "ap": "15 Abenteuerpunkte",
    "techniques": "Fechtwaffen, Schwerter"
   },
   {
@@ -266,7 +266,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ayshara-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)"
   },
   {
    "id": "sf:azilajid-stil",
@@ -290,7 +290,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/balboram-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "Schilde (nur brillantzwergischer Buckler), Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Schilde (nur brillantzwergischer Buckler), Schwerter (nur brillantzwergisches Kurzschwert)"
   },
   {
    "id": "sf:baliho-stil",
@@ -424,7 +424,7 @@
    "label": "Binden",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/EKS_Binden.html",
-   "ap": "25 AbenteuerpunkteAnmerkung: Wie üblich, darf pro Handlung maximal ein Basismanöver mit einem Spezialmanöver kombiniert werden. Ob das Spezialmanöver eine PA oder AT ist, ist hierbei egal. Das Binden unterliegt somit auch als ein Spezialmanöver mit PA den üblichen Voraussetzungen.",
+   "ap": "25 Abenteuerpunkte",
    "techniques": "Dolche, Fechtwaffen, Schwerter, Stangenwaffen"
   },
   {
@@ -440,7 +440,7 @@
    "label": "Blattschuss",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Blattschuss.html",
-   "ap": "15 AbenteuerpunkteAnmerkung: Falls du die Fokusregel Stufe I zur Jagd benutzt, erhöht diese SF die TP der Jagdwaffe um +2 (wenn es um die Berechnung der Modifikatoren geht).",
+   "ap": "15 Abenteuerpunkte",
    "techniques": "Armbrüste, Bögen, Wurfwaffen (nur Wurfspeere)"
   },
   {
@@ -489,7 +489,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/boxer-stil.html",
    "ap": "15 Abenteuerpunkte",
-   "techniques": "RaufenAP-Wert: 15 Abenteuerpunkte"
+   "techniques": "Raufen"
   },
   {
    "id": "sf:breschenangriff",
@@ -648,7 +648,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "alle Elfenwaffen"
   },
   {
    "id": "sf:efferdanez-stil",
@@ -907,7 +907,7 @@
    "label": "Formationsparade",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/formationsparade.html",
-   "ap": "15 AbenteuerpunkteAnmerkung: *) Die beiden anderen Kämpfer müssen nicht über die SF Formationsparade verfügen, damit der Hauptkämpfer die Vorteile erhält. Er bekommt diesen Vorteil aber nur, solange die anderen Kämpfer sich innerhalb der Reichweite von einem halben Schritt aufhalten und ihre Waffen in die gleiche Richtung halten.",
+   "ap": "15 Abenteuerpunkte",
    "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
   },
   {
@@ -931,7 +931,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gardisten-stil.html",
    "ap": "8 Abenteuerpunkte",
-   "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, StangenwaffenAP-Wert: 8 Abenteuerpunkte"
+   "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen"
   },
   {
    "id": "sf:gareth-stil",
@@ -939,7 +939,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gareth-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "LanzenAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Lanzen"
   },
   {
    "id": "sf:garether-gossen-stil",
@@ -947,7 +947,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/garether-gossen-stil.html",
    "ap": "8 Abenteuerpunkte",
-   "techniques": "RaufenAP-Wert: 8 Abenteuerpunkte"
+   "techniques": "Raufen"
   },
   {
    "id": "sf:gefechtsformation",
@@ -1177,7 +1177,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/irbrasch-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "Armbrüste (nur Balläster, Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Armbrüste (nur Balläster, Eisenwalder und Leichte Armbrust)"
   },
   {
    "id": "sf:ishannah-al-kira-stil",
@@ -1185,7 +1185,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ishannah-al-kira-stil.html",
    "ap": "15 Abenteuerpunkte",
-   "techniques": "Fächer, SchwerterAP-Wert: 15 Abenteuerpunkte"
+   "techniques": "Fächer, Schwerter"
   },
   {
    "id": "sf:jaeger-der-verfluchten-stil",
@@ -1549,7 +1549,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/mercenario-stil.html",
    "ap": "8 Abenteuerpunkte",
-   "techniques": "RaufenAP-Wert: 8 Abenteuerpunkte"
+   "techniques": "Raufen"
   },
   {
    "id": "sf:metessa-galora-stil",
@@ -1557,7 +1557,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/metessa-galora-stil.html",
    "ap": "20 Abenteuerpunkte",
-   "techniques": "Dolche, FechtwaffenAP-Wert: 20 Abenteuerpunkte"
+   "techniques": "Dolche, Fechtwaffen"
   },
   {
    "id": "sf:methumis-stil",
@@ -1597,7 +1597,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neersand-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "alle"
   },
   {
    "id": "sf:neetha-stil",
@@ -1605,7 +1605,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neetha-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "alle Nahkampftechniken"
   },
   {
    "id": "sf:nervoes-machen",
@@ -1621,7 +1621,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/odilmar-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "BögenAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Bögen"
   },
   {
    "id": "sf:offensives-verhalten",
@@ -1669,7 +1669,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/phexcaer-gossen-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte"
+   "techniques": "alle (nur improvisierte Waffen)"
   },
   {
    "id": "sf:pikenwall",
@@ -1849,7 +1849,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ritter-des-neuen-pfades-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "alle Nahkampftechniken"
   },
   {
    "id": "sf:rommilys-stil",
@@ -1857,15 +1857,15 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rommilys-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "alle"
   },
   {
    "id": "sf:rondras-schutz-stil",
    "label": "Rondras Schutz-Stil",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-schutz-stil.html",
-   "ap": "15 AbenteuerpunkteAnmerkung: Dieser Stil und seine erweiterten Kampfsonderfertigkeiten ist vor allem für Rondrianer gedacht, die neben dem Rondrakamm auch Waffen wie das Langschwert in Kombination mit einem Schild benutzen.",
-   "techniques": "alle NahkampftechnikenAP-Wert: 15 AbenteuerpunkteAnmerkung: Dieser Stil und seine erweiterten Kampfsonderfertigkeiten ist vor allem für Rondrianer gedacht, die neben dem Rondrakamm auch Waffen wie das Langschwert in Kombination mit einem Schild benutzen."
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
   },
   {
    "id": "sf:rondras-trutz-stil",
@@ -1873,7 +1873,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-trutz-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Zweihandschwerter (nur Rondrakamm)"
   },
   {
    "id": "sf:rosenritter-stil",
@@ -1913,7 +1913,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sappeur-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "alle"
   },
   {
    "id": "sf:sarvinio-della-monte-stil",
@@ -1921,7 +1921,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sarvinio-della-monte-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "Fechtwaffen, Schilde, SchwerterAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Fechtwaffen, Schilde, Schwerter"
   },
   {
    "id": "sf:scanlail-ni-uinin-stil",
@@ -1929,7 +1929,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/scanlail-ni-uinin-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "Schwerter, SchildeAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Schwerter, Schilde"
   },
   {
    "id": "sf:scharfschuetze:1",
@@ -1952,7 +1952,7 @@
    "label": "Schilddeckung",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESK_Schilddeckung.html",
-   "ap": "5 AbenteuerpunkteAnmerkung: Die beiden anderen Schildkämpfer müssen nicht über die SF Schilddeckung verfügen, um die Vorteile zu erhalten. Sie haben diesen Vorteil aber nur solange sie sich innerhalb der Reichweite von einem halben Schritt aufhalten und ihre Schilde in die gleiche Richtung halten.",
+   "ap": "5 Abenteuerpunkte",
    "techniques": "Schilde"
   },
   {
@@ -2033,7 +2033,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seekrieger-stil.html",
    "ap": "8 Abenteuerpunkte",
-   "techniques": "alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte"
+   "techniques": "alle Kampftechniken (außer Lanzen)"
   },
   {
    "id": "sf:seenritter",
@@ -2073,7 +2073,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sippenkrieger-stil-des-windhags.html",
    "ap": "15 Abenteuerpunkte",
-   "techniques": "Schleudern (nur Windhager Schleuder), Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte"
+   "techniques": "Schleudern (nur Windhager Schleuder), Stangenwaffen (nur Cruaghairm und Spealleagh)"
   },
   {
    "id": "sf:soeldner-stil",
@@ -2175,8 +2175,8 @@
    "label": "Tannhaus-Stil",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tannhaus-stil.html",
-   "ap": "15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar, auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann.",
-   "techniques": "ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar, auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann."
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter"
   },
   {
    "id": "sf:tarisharim-stil-passiv",
@@ -2192,7 +2192,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/thorwal-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "Hiebwaffen, Schilde, Schwerter, Wurfwaffen, Zweihandhiebwaffen, ZweihandschwerterAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Hiebwaffen, Schilde, Schwerter, Wurfwaffen, Zweihandhiebwaffen, Zweihandschwerter"
   },
   {
    "id": "sf:tiefe-wunde",
@@ -2240,7 +2240,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tulamidischer-balayan-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "Schilde, Schwerter, StangenwaffenAP-Wert: 12 Abenteuerpunkte"
+   "techniques": "Schilde, Schwerter, Stangenwaffen"
   },
   {
    "id": "sf:turnierreiterei",
@@ -2272,7 +2272,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/unauer-schule.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "RaufenAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Raufen"
   },
   {
    "id": "sf:ungeheuer-schlaechter-einzelne-spezies",
@@ -2318,7 +2318,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/valaria-stil.html",
    "ap": "15 Abenteuerpunkte",
-   "techniques": "Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte"
+   "techniques": "Bögen (nur Elfenbogen)"
   },
   {
    "id": "sf:verbesserte-aufmerksamkeit",
@@ -2422,7 +2422,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html",
    "ap": "20 Abenteuerpunkte",
-   "techniques": "Armbrüste, Fechtwaffen, ZweihänderAP-Wert: 20 Abenteuerpunkte"
+   "techniques": "Armbrüste, Fechtwaffen, Zweihänder"
   },
   {
    "id": "sf:vollkommener-beschuetzer",
@@ -2563,7 +2563,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/wulfgar-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Wurfwaffen (nur Wurfäxte)"
   },
   {
    "id": "sf:wurf",
@@ -2579,7 +2579,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/xorlosch-stil.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "alle"
   },
   {
    "id": "sf:yppolitaner-stil-passiv",
@@ -2651,7 +2651,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/zyklopaeisches-ringen.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "RaufenAP-Wert: 10 Abenteuerpunkte"
+   "techniques": "Raufen"
   },
   {
    "id": "sfext:anfuehrer",
@@ -2662,24 +2662,6 @@
   {
    "id": "sfext:anfuehrer-und-formation",
    "label": "Sonderfertigkeit Anführer und Formation",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:anfuehrerkampftechniken-alleap-wert-10-abenteuerpunkte",
-   "label": "AnführerKampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:auch-wenn-sie-ueblicherweise-nicht-mit-der-kampftechnik-zweihandschwerter-eingesetzt-werden-kann",
-   "label": "auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
-   "label": "Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -2702,86 +2684,8 @@
    "external": true
   },
   {
-   "id": "sfext:eisenwalder-und-leichte-armbrust-ap-wert-12-abenteuerpunkte",
-   "label": "Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:fechtwaffen",
-   "label": "Fechtwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:fechtwaffenap-wert-20-abenteuerpunkte",
-   "label": "FechtwaffenAP-Wert: 20 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ff-13kampftechniken-boegenap-wert-12-abenteuerpunkte",
-   "label": "FF 13Kampftechniken: BögenAP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfaexte-ap-wert-10-abenteuerpunkte",
-   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfdolche-und-wurfsterne-scheiben-ringe-ap-wert-10-abenteuerpunkte",
-   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:ge-13-und-kk-13",
    "label": "GE 13 und KK 13",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-alle-kampftechniken-ausser-lanzen-ap-wert-8-abenteuerpunkte",
-   "label": "GE 13Kampftechniken: alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-armbrueste",
-   "label": "GE 13Kampftechniken: Armbrüste",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-dolche",
-   "label": "GE 13Kampftechniken: Dolche",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-schilde",
-   "label": "GE 13Kampftechniken: Schilde",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-schleudern-nur-windhager-schleuder",
-   "label": "GE 13Kampftechniken: Schleudern (nur Windhager Schleuder)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-schwerter",
-   "label": "GE 13Kampftechniken: Schwerter",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13kampftechniken-zweihandschwerterap-wert-15-abenteuerpunkteanmerkung-die-sf-binden-ist-anwendbar",
-   "label": "GE 13Kampftechniken: ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar",
    "type": "external",
    "external": true
   },
@@ -2792,26 +2696,8 @@
    "external": true
   },
   {
-   "id": "sfext:hiebwaffen",
-   "label": "Hiebwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:in-13-stufe-ii-in-15",
    "label": "IN 13; Stufe II; IN 15",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:in-13kampftechniken-alleap-wert-10-abenteuerpunkte",
-   "label": "IN 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:in-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
-   "label": "IN 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -2822,86 +2708,14 @@
    "external": true
   },
   {
-   "id": "sfext:keinekampftechniken-raufenap-wert-8-abenteuerpunkte",
-   "label": "keineKampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-alle-nur-improvisierte-waffen-ap-wert-10-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-alleap-wert-10-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-hiebwaffen",
-   "label": "KK 13Kampftechniken: Hiebwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-raufenap-wert-15-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 15 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-raufenap-wert-8-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-wurfwaffen-nur-wurfspeere",
-   "label": "KK 13Kampftechniken: Wurfwaffen (nur Wurfspeere)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:kk-13kampftechniken-zweihandschwerter-nur-rondrakamm-ap-wert-10-abenteuerpunkte",
-   "label": "KK 13Kampftechniken: Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:kk15",
    "label": "KK15",
    "type": "external",
    "external": true
   },
   {
-   "id": "sfext:klingenfaengerkampftechniken-faecher",
-   "label": "Sonderfertigkeit KlingenfängerKampftechniken: Fächer",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:ko-13-stufe",
    "label": "KO 13; Stufe II",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:lanzenangriffkampftechniken-lanzenap-wert-10-abenteuerpunkte",
-   "label": "LanzenangriffKampftechniken: LanzenAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:mu-13kampftechniken-fechtwaffen",
-   "label": "MU 13Kampftechniken: Fechtwaffen",
    "type": "external",
    "external": true
   },
@@ -2920,12 +2734,6 @@
   {
    "id": "sfext:passende-kampfstilsonderfertigkeit",
    "label": "passende Kampfstilsonderfertigkeit",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:passende-kampfstilsonderfertigkeitkampftechniken-dolche",
-   "label": "passende KampfstilsonderfertigkeitKampftechniken: Dolche",
    "type": "external",
    "external": true
   },
@@ -2954,50 +2762,8 @@
    "external": true
   },
   {
-   "id": "sfext:raufen",
-   "label": "Raufen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schilde",
-   "label": "Schilde",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schildeap-wert-12-abenteuerpunkte",
-   "label": "SchildeAP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:schnellladen-der-jeweiligen-kampftechnik",
    "label": "Schnellladen (der jeweiligen Kampftechnik)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schwerter",
-   "label": "Schwerter",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schwerter-nur-brillantzwergisches-kurzschwert-ap-wert-12-abenteuerpunkte",
-   "label": "Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schwerterap-wert-10-abenteuerpunkte",
-   "label": "SchwerterAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schwerterap-wert-15-abenteuerpunkte",
-   "label": "SchwerterAP-Wert: 15 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -3010,12 +2776,6 @@
   {
    "id": "sfext:sf-berittener-kampf",
    "label": "SF Berittener Kampf",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
-   "label": "SF Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -3068,14 +2828,8 @@
    "external": true
   },
   {
-   "id": "sfext:spezies-elfkampftechniken-alle-elfenwaffenap-wert-12-abenteuerpunkte",
-   "label": "Spezies ElfKampftechniken: alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:spezies-elfkampftechniken-boegen-nur-elfenbogen-ap-wert-15-abenteuerpunkte",
-   "label": "Spezies ElfKampftechniken: Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte",
+   "id": "sfext:spezies-elf",
+   "label": "Spezies Elf",
    "type": "external",
    "external": true
   },
@@ -3088,48 +2842,6 @@
   {
    "id": "sfext:spezies-zwerg",
    "label": "Spezies Zwerg",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:spezies-zwergkampftechniken-alleap-wert-10-abenteuerpunkte",
-   "label": "Spezies ZwergKampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:spezies-zwergkampftechniken-armbrueste-nur-ballaester",
-   "label": "Spezies ZwergKampftechniken: Armbrüste (nur Balläster",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:spezies-zwergkampftechniken-hiebwaffen",
-   "label": "Spezies ZwergKampftechniken: Hiebwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:spezies-zwergkampftechniken-schilde-nur-brillantzwergischer-buckler",
-   "label": "Spezies ZwergKampftechniken: Schilde (nur brillantzwergischer Buckler)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:stangenwaffen-nur-cruaghairm-und-spealleagh-ap-wert-15-abenteuerpunkte",
-   "label": "Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:stangenwaffenap-wert-12-abenteuerpunkte",
-   "label": "StangenwaffenAP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:stangenwaffenap-wert-8-abenteuerpunkte",
-   "label": "StangenwaffenAP-Wert: 8 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -3166,36 +2878,6 @@
   {
    "id": "sfext:wesenszug-zholochai",
    "label": "Wesenszug Zholochai",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:wurfwaffen",
-   "label": "Wurfwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:zweihaenderap-wert-20-abenteuerpunkte",
-   "label": "ZweihänderAP-Wert: 20 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:zweihandhiebwaffen",
-   "label": "Zweihandhiebwaffen",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:zweihandschwerterap-wert-12-abenteuerpunkte",
-   "label": "ZweihandschwerterAP-Wert: 12 Abenteuerpunkte",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:zweihandschwerterap-wert-20-abenteuerpunkte",
-   "label": "ZweihandschwerterAP-Wert: 20 Abenteuerpunkte",
    "type": "external",
    "external": true
   },
@@ -3414,46 +3096,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeitkampftechniken-dolche",
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
    "target": "sf:angriff-nach-hinten",
    "kind": "sf",
    "mode": "and",
-   "label": "passende KampfstilsonderfertigkeitKampftechniken: Dolche"
-  },
-  {
-   "source": "sfext:fechtwaffen",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Fechtwaffen"
-  },
-  {
-   "source": "sfext:hiebwaffen",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Hiebwaffen"
-  },
-  {
-   "source": "sfext:schwerter",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter"
-  },
-  {
-   "source": "sfext:zweihandhiebwaffen",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Zweihandhiebwaffen"
-  },
-  {
-   "source": "sfext:zweihandschwerterap-wert-20-abenteuerpunkte",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "ZweihandschwerterAP-Wert: 20 Abenteuerpunkte"
+   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:finte",
@@ -5745,11 +5392,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfdolche-und-wurfsterne-scheiben-ringe-ap-wert-10-abenteuerpunkte",
+   "source": "attr:FF:13",
    "target": "sf:ayshara-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte"
+   "label": "FF 13"
   },
   {
    "source": "sfext:keine",
@@ -5780,18 +5427,11 @@
    "label": "Beidhändiger Kampf I"
   },
   {
-   "source": "sfext:spezies-zwergkampftechniken-schilde-nur-brillantzwergischer-buckler",
+   "source": "sfext:spezies-zwerg",
    "target": "sf:balboram-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ZwergKampftechniken: Schilde (nur brillantzwergischer Buckler)"
-  },
-  {
-   "source": "sfext:schwerter-nur-brillantzwergisches-kurzschwert-ap-wert-12-abenteuerpunkte",
-   "target": "sf:balboram-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte"
+   "label": "Spezies Zwerg"
   },
   {
    "source": "attr:MU:13",
@@ -5962,11 +5602,11 @@
    "label": "IN 13"
   },
   {
-   "source": "sfext:spezies-elfkampftechniken-alle-elfenwaffenap-wert-12-abenteuerpunkte",
+   "source": "sfext:spezies-elf",
    "target": "sf:ederion-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ElfKampftechniken: alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte"
+   "label": "Spezies Elf"
   },
   {
    "source": "attr:GE:13",
@@ -6088,39 +5728,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:mu-13kampftechniken-fechtwaffen",
+   "source": "attr:MU:13",
    "target": "sf:gardisten-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "MU 13Kampftechniken: Fechtwaffen"
-  },
-  {
-   "source": "sfext:hiebwaffen",
-   "target": "sf:gardisten-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Hiebwaffen"
-  },
-  {
-   "source": "sfext:schilde",
-   "target": "sf:gardisten-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schilde"
-  },
-  {
-   "source": "sfext:schwerter",
-   "target": "sf:gardisten-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter"
-  },
-  {
-   "source": "sfext:stangenwaffenap-wert-8-abenteuerpunkte",
-   "target": "sf:gardisten-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "StangenwaffenAP-Wert: 8 Abenteuerpunkte"
+   "label": "MU 13"
   },
   {
    "source": "attr:GE:13",
@@ -6130,11 +5742,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:lanzenangriffkampftechniken-lanzenap-wert-10-abenteuerpunkte",
+   "source": "sf:lanzenangriff",
    "target": "sf:gareth-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "LanzenangriffKampftechniken: LanzenAP-Wert: 10 Abenteuerpunkte"
+   "label": "Lanzenangriff"
   },
   {
    "source": "attr:MU:13",
@@ -6179,25 +5791,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sfext:spezies-zwergkampftechniken-hiebwaffen",
+   "source": "sfext:spezies-zwerg",
    "target": "sf:hardas-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ZwergKampftechniken: Hiebwaffen"
-  },
-  {
-   "source": "sfext:raufen",
-   "target": "sf:hardas-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Raufen"
-  },
-  {
-   "source": "sfext:zweihandhiebwaffen",
-   "target": "sf:hardas-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Zweihandhiebwaffen"
+   "label": "Spezies Zwerg"
   },
   {
    "source": "attr:MU:13",
@@ -6249,18 +5847,11 @@
    "label": "FF 13"
   },
   {
-   "source": "sfext:spezies-zwergkampftechniken-armbrueste-nur-ballaester",
+   "source": "sfext:spezies-zwerg",
    "target": "sf:irbrasch-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ZwergKampftechniken: Armbrüste (nur Balläster"
-  },
-  {
-   "source": "sfext:eisenwalder-und-leichte-armbrust-ap-wert-12-abenteuerpunkte",
-   "target": "sf:irbrasch-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte"
+   "label": "Spezies Zwerg"
   },
   {
    "source": "attr:GE:13",
@@ -6270,18 +5861,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:klingenfaengerkampftechniken-faecher",
+   "source": "sf:klingenfaenger",
    "target": "sf:ishannah-al-kira-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit KlingenfängerKampftechniken: Fächer"
-  },
-  {
-   "source": "sfext:schwerterap-wert-15-abenteuerpunkte",
-   "target": "sf:ishannah-al-kira-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "SchwerterAP-Wert: 15 Abenteuerpunkte"
+   "label": "Sonderfertigkeit Klingenfänger"
   },
   {
    "source": "attr:MU:13",
@@ -6326,18 +5910,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:ge-13kampftechniken-dolche",
+   "source": "attr:GE:13",
    "target": "sf:metessa-galora-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Dolche"
-  },
-  {
-   "source": "sfext:fechtwaffenap-wert-20-abenteuerpunkte",
-   "target": "sf:metessa-galora-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "FechtwaffenAP-Wert: 20 Abenteuerpunkte"
+   "label": "GE 13"
   },
   {
    "source": "attr:MU:13",
@@ -6375,11 +5952,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:neersand-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "or",
-   "label": "KK 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
    "source": "attr:MU:13",
@@ -6389,18 +5966,18 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:sf-berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "source": "sfext:sf-berittener-kampf",
    "target": "sf:neetha-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+   "label": "SF Berittener Kampf"
   },
   {
-   "source": "sfext:ff-13kampftechniken-boegenap-wert-12-abenteuerpunkte",
+   "source": "attr:FF:13",
    "target": "sf:odilmar-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "FF 13Kampftechniken: BögenAP-Wert: 12 Abenteuerpunkte"
+   "label": "FF 13"
   },
   {
    "source": "attr:MU:13",
@@ -6445,11 +6022,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-wurfwaffen-nur-wurfspeere",
+   "source": "attr:KK:13",
    "target": "sf:pelleas-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "KK 13Kampftechniken: Wurfwaffen (nur Wurfspeere)"
+   "label": "KK 13"
   },
   {
    "source": "attr:MU:13",
@@ -6543,11 +6120,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "source": "sf:berittener-kampf",
    "target": "sf:ritter-des-neuen-pfades-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+   "label": "Berittener Kampf"
   },
   {
    "source": "attr:MU:13",
@@ -6557,11 +6134,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:anfuehrerkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "source": "sfext:anfuehrer",
    "target": "sf:rommilys-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "AnführerKampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+   "label": "Anführer"
   },
   {
    "source": "attr:GE:13",
@@ -6585,11 +6162,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-zweihandschwerter-nur-rondrakamm-ap-wert-10-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:rondras-trutz-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "or",
-   "label": "KK 13Kampftechniken: Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
    "source": "attr:MU:13",
@@ -6599,53 +6176,32 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:in-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "source": "attr:IN:13",
    "target": "sf:sappeur-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "IN 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+   "label": "IN 13"
   },
   {
-   "source": "sfext:mu-13kampftechniken-fechtwaffen",
+   "source": "attr:MU:13",
    "target": "sf:sarvinio-della-monte-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "MU 13Kampftechniken: Fechtwaffen"
+   "label": "MU 13"
   },
   {
-   "source": "sfext:schilde",
-   "target": "sf:sarvinio-della-monte-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schilde"
-  },
-  {
-   "source": "sfext:schwerterap-wert-10-abenteuerpunkte",
-   "target": "sf:sarvinio-della-monte-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "SchwerterAP-Wert: 10 Abenteuerpunkte"
-  },
-  {
-   "source": "sfext:ge-13kampftechniken-schwerter",
+   "source": "attr:GE:13",
    "target": "sf:scanlail-ni-uinin-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Schwerter"
+   "label": "GE 13"
   },
   {
-   "source": "sfext:schildeap-wert-12-abenteuerpunkte",
-   "target": "sf:scanlail-ni-uinin-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "SchildeAP-Wert: 12 Abenteuerpunkte"
-  },
-  {
-   "source": "sfext:ge-13kampftechniken-alle-kampftechniken-ausser-lanzen-ap-wert-8-abenteuerpunkte",
+   "source": "attr:GE:13",
    "target": "sf:seekrieger-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte"
+   "label": "GE 13"
   },
   {
    "source": "attr:MU:13",
@@ -6683,18 +6239,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:ge-13kampftechniken-schleudern-nur-windhager-schleuder",
+   "source": "attr:GE:13",
    "target": "sf:sippenkrieger-stil-des-windhags",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Schleudern (nur Windhager Schleuder)"
-  },
-  {
-   "source": "sfext:stangenwaffen-nur-cruaghairm-und-spealleagh-ap-wert-15-abenteuerpunkte",
-   "target": "sf:sippenkrieger-stil-des-windhags",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte"
+   "label": "GE 13"
   },
   {
    "source": "attr:MU:13",
@@ -6739,18 +6288,11 @@
    "label": "Drohgebärden"
   },
   {
-   "source": "sfext:ge-13kampftechniken-zweihandschwerterap-wert-15-abenteuerpunkteanmerkung-die-sf-binden-ist-anwendbar",
+   "source": "attr:GE:13",
    "target": "sf:tannhaus-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar"
-  },
-  {
-   "source": "sfext:auch-wenn-sie-ueblicherweise-nicht-mit-der-kampftechnik-zweihandschwerter-eingesetzt-werden-kann",
-   "target": "sf:tannhaus-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann."
+   "label": "GE 13"
   },
   {
    "source": "attr:GE:13",
@@ -6760,46 +6302,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-hiebwaffen",
+   "source": "attr:KK:13",
    "target": "sf:thorwal-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "KK 13Kampftechniken: Hiebwaffen"
-  },
-  {
-   "source": "sfext:schilde",
-   "target": "sf:thorwal-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schilde"
-  },
-  {
-   "source": "sfext:schwerter",
-   "target": "sf:thorwal-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter"
-  },
-  {
-   "source": "sfext:wurfwaffen",
-   "target": "sf:thorwal-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Wurfwaffen"
-  },
-  {
-   "source": "sfext:zweihandhiebwaffen",
-   "target": "sf:thorwal-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Zweihandhiebwaffen"
-  },
-  {
-   "source": "sfext:zweihandschwerterap-wert-12-abenteuerpunkte",
-   "target": "sf:thorwal-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "ZweihandschwerterAP-Wert: 12 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
    "source": "attr:GE:13",
@@ -6823,25 +6330,11 @@
    "label": "Tradition (Animisten in der Ausprägung Tierkrieger)"
   },
   {
-   "source": "sfext:ge-13kampftechniken-schilde",
+   "source": "attr:GE:13",
    "target": "sf:tulamidischer-balayan-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Schilde"
-  },
-  {
-   "source": "sfext:schwerter",
-   "target": "sf:tulamidischer-balayan-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter"
-  },
-  {
-   "source": "sfext:stangenwaffenap-wert-12-abenteuerpunkte",
-   "target": "sf:tulamidischer-balayan-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "StangenwaffenAP-Wert: 12 Abenteuerpunkte"
+   "label": "GE 13"
   },
   {
    "source": "attr:IN:15",
@@ -6858,32 +6351,18 @@
    "label": "FF 13"
   },
   {
-   "source": "sfext:spezies-elfkampftechniken-boegen-nur-elfenbogen-ap-wert-15-abenteuerpunkte",
+   "source": "sfext:spezies-elf",
    "target": "sf:valaria-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ElfKampftechniken: Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte"
+   "label": "Spezies Elf"
   },
   {
-   "source": "sfext:ge-13kampftechniken-armbrueste",
+   "source": "attr:GE:13",
    "target": "sf:vinsalt-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Armbrüste"
-  },
-  {
-   "source": "sfext:fechtwaffen",
-   "target": "sf:vinsalt-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Fechtwaffen"
-  },
-  {
-   "source": "sfext:zweihaenderap-wert-20-abenteuerpunkte",
-   "target": "sf:vinsalt-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "ZweihänderAP-Wert: 20 Abenteuerpunkte"
+   "label": "GE 13"
   },
   {
    "source": "attr:MU:13",
@@ -6900,25 +6379,18 @@
    "label": "Berittener Kampf"
   },
   {
-   "source": "sfext:ge-13kampftechniken-schilde",
+   "source": "attr:GE:13",
    "target": "sf:winhall-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "GE 13Kampftechniken: Schilde"
+   "label": "GE 13"
   },
   {
-   "source": "sfext:schwerter",
-   "target": "sf:winhall-stil",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schwerter"
-  },
-  {
-   "source": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfaexte-ap-wert-10-abenteuerpunkte",
+   "source": "attr:FF:13",
    "target": "sf:wulfgar-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte"
+   "label": "FF 13"
   },
   {
    "source": "attr:KK:13",
@@ -6928,11 +6400,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sfext:spezies-zwergkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "source": "sfext:spezies-zwerg",
    "target": "sf:xorlosch-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Spezies ZwergKampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+   "label": "Spezies Zwerg"
   },
   {
    "source": "attr:KK:13",
@@ -6977,18 +6449,18 @@
    "label": "KK 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-raufenap-wert-15-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:boxer-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 15 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
-   "source": "sfext:keinekampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "source": "sfext:keine",
    "target": "sf:garether-gossen-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "keineKampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte"
+   "label": "keine"
   },
   {
    "source": "attr:GE:13",
@@ -7019,11 +6491,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:mercenario-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
    "source": "attr:GE:13",
@@ -7033,25 +6505,25 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-alle-nur-improvisierte-waffen-ap-wert-10-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:phexcaer-gossen-stil",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "or",
-   "label": "KK 13Kampftechniken: alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
-   "source": "sfext:in-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "source": "attr:IN:13",
    "target": "sf:unauer-schule",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "IN 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte"
+   "label": "IN 13"
   },
   {
-   "source": "sfext:kk-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "source": "attr:KK:13",
    "target": "sf:zyklopaeisches-ringen",
-   "kind": "sf",
+   "kind": "attribute",
    "mode": "and",
-   "label": "KK 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte"
+   "label": "KK 13"
   },
   {
    "source": "sfext:sf-praeziser-schuss-wurf",

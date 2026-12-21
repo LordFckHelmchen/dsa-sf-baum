@@ -1,0 +1,7295 @@
+{
+ "meta": {
+  "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
+  "detail_pages": 286,
+  "nodes": 452,
+  "edges": 570
+ },
+ "nodes": [
+  {
+   "id": "attr:FF:13",
+   "label": "FF ≥13",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:FF:15",
+   "label": "FF ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:FF:17",
+   "label": "FF ≥17",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:GE:13",
+   "label": "GE ≥13",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:GE:14",
+   "label": "GE ≥14",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:GE:15",
+   "label": "GE ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:GE:17",
+   "label": "GE ≥17",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:IN:13",
+   "label": "IN ≥13",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:IN:15",
+   "label": "IN ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:IN:17",
+   "label": "IN ≥17",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KK:13",
+   "label": "KK ≥13",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KK:15",
+   "label": "KK ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KK:17",
+   "label": "KK ≥17",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KL:12",
+   "label": "KL ≥12",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KO:14",
+   "label": "KO ≥14",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KO:15",
+   "label": "KO ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:MU:13",
+   "label": "MU ≥13",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:MU:15",
+   "label": "MU ≥15",
+   "type": "attribute"
+  },
+  {
+   "id": "sf:achazschleicher-stil",
+   "label": "Achazschleicher-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/achazschleicher-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Armbrüste, Bögen, Dolche, Raufen, Schwerter, Wurfwaffen"
+  },
+  {
+   "id": "sf:adersin-stil",
+   "label": "Adersin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adersin-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter (nur Anderthalbhänder)"
+  },
+  {
+   "id": "sf:adoru-stil",
+   "label": "Adoru-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adoru-stil-schule-der-ersten-schwinge.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:al-drakorhim-stil",
+   "label": "Al’Drakorhim-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/al-drakorhim-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:alter-adersin-stil",
+   "label": "Alter Adersin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/alter-adersin-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche (nur Linkhand), Schilde (nur Holzschild), Schwert (nur Langschwert)"
+  },
+  {
+   "id": "sf:amazonen-stil",
+   "label": "Amazonen-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/amazonen-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Schwerter (nur Amazonensäbel)"
+  },
+  {
+   "id": "sf:angriff-nach-hinten",
+   "label": "Angriff nach Hinten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Angriff_nach_Hinten.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schwerter, Zweihandhiebwaffen, ZweihandschwerterAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:animisten-stil-der-tapo-tikaute",
+   "label": "Animisten-Stil der Tapo-Tikaute",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/animisten-stil-der-tapo-tikaute.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Schilde"
+  },
+  {
+   "id": "sf:antaeuschen",
+   "label": "Antäuschen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html",
+   "ap": "15 AbenteuerpunkteAnmerkung: Die Erschwernis für die nächste KR kann durch weitere Antäuschen- oder Finten-Manöver weiter erhöht werden.",
+   "techniques": "Fechtwaffen, Schwerter"
+  },
+  {
+   "id": "sf:aranischer-sippenkrieger-stil",
+   "label": "Aranischer Sippenkrieger-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/aranischer-sippenkrieger-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:ardariten-stil-passiv",
+   "label": "Ardariten-Stil (passiv)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ardariten-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:armbrust-ueberdrehen",
+   "label": "Armbrust überdrehen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Armbrist%C3%BCberdrehen.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Armbrüste"
+  },
+  {
+   "id": "sf:auf-distanz-halten:1",
+   "label": "Auf Distanz halten I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_AufDistanzhalten.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:auf-distanz-halten:2",
+   "label": "Auf Distanz halten II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_AufDistanzhalten.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:auflaufen",
+   "label": "Auflaufen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Auflaufen.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Lanzen, Spießwaffen"
+  },
+  {
+   "id": "sf:aufliegende-klinge",
+   "label": "Aufliegende Klinge",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Aufliegende_Klinge.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Schwerter"
+  },
+  {
+   "id": "sf:aufmerksamkeit",
+   "label": "Aufmerksamkeit",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Aufmerksamkeit.html",
+   "ap": "10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:aufspiessen",
+   "label": "Aufspießen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/EKS_Aufspie%C3%9Fen.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Stangenwaffen"
+  },
+  {
+   "id": "sf:ausfall",
+   "label": "Ausfall",
+   "type": "sf"
+  },
+  {
+   "id": "sf:ausfall:1",
+   "label": "Ausfall I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ausfall.html",
+   "ap": "Stufe I/II: 25/35 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:ausfall:2",
+   "label": "Ausfall II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ausfall.html",
+   "ap": "Stufe I/II: 25/35 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:ayshara-stil",
+   "label": "Ayshara-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ayshara-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:azilajid-stil",
+   "label": "Azilajid-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/azilajid-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:baburin-stil",
+   "label": "Baburin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/baburin-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:balboram-stil",
+   "label": "Balboram-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/balboram-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schilde (nur brillantzwergischer Buckler), Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:baliho-stil",
+   "label": "Baliho-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/baliho-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:ballistischer-schuss",
+   "label": "Ballistischer Schuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_BallistischerSchuss.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Bögen"
+  },
+  {
+   "id": "sf:bannstrahler-stil",
+   "label": "Bannstrahler-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bannstrahler-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:beidhaendiger-kampf:1",
+   "label": "Beidhändiger Kampf I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Beih%C3%A4ndigerKampf.html",
+   "ap": "Stufe I/II: 20/35 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Raufen, Schilde, Schwerter"
+  },
+  {
+   "id": "sf:beidhaendiger-kampf:2",
+   "label": "Beidhändiger Kampf II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Beih%C3%A4ndigerKampf.html",
+   "ap": "Stufe I/II: 20/35 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Raufen, Schilde, Schwerter"
+  },
+  {
+   "id": "sf:belastungsgewoehnung:1",
+   "label": "Belastungsgewöhnung I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html",
+   "ap": "Stufe I/II: 20/35 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:beni-uchak-ni-stil",
+   "label": "Beni Uchakâni-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/beni-uchakani-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Zweihandschwerter"
+  },
+  {
+   "id": "sf:berittene-lanzenformation",
+   "label": "Berittene Lanzenformation",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Berittene_Lanzenformation.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:berittener-flugkampf",
+   "label": "Berittener Flugkampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_BerittenerFlugkampf.html",
+   "ap": "10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:berittener-kampf",
+   "label": "Berittener Kampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_BerittenerKampf.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:berittener-schuetze",
+   "label": "Berittener Schütze",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_BerittenerSch%C3%BCtze.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:berserkerangriff",
+   "label": "Berserkerangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/eKSF_Berserkerangriff.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:beschuetzer",
+   "label": "Beschützer",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Besch%C3%BCtzer.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:betaeubendes-geschoss",
+   "label": "Betäubendes Geschoss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/betaeubendes-geschoss.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:betaeubungsschlag",
+   "label": "Betäubungsschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Bet%C3%A4ubungsschlag.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampfwaffen"
+  },
+  {
+   "id": "sf:betaeubungswurf",
+   "label": "Betäubungswurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/betaeubungswurf.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur solche mit wenigstens einer stumpfen Seite)"
+  },
+  {
+   "id": "sf:binden",
+   "label": "Binden",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/EKS_Binden.html",
+   "ap": "25 AbenteuerpunkteAnmerkung: Wie üblich, darf pro Handlung maximal ein Basismanöver mit einem Spezialmanöver kombiniert werden. Ob das Spezialmanöver eine PA oder AT ist, ist hierbei egal. Das Binden unterliegt somit auch als ein Spezialmanöver mit PA den üblichen Voraussetzungen.",
+   "techniques": "Dolche, Fechtwaffen, Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:birkholt-stil",
+   "label": "Birkholt-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/birkholt-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Schwerter, Hiebwaffen, Schilde"
+  },
+  {
+   "id": "sf:blattschuss",
+   "label": "Blattschuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Blattschuss.html",
+   "ap": "15 AbenteuerpunkteAnmerkung: Falls du die Fokusregel Stufe I zur Jagd benutzt, erhöht diese SF die TP der Jagdwaffe um +2 (wenn es um die Berechnung der Modifikatoren geht).",
+   "techniques": "Armbrüste, Bögen, Wurfwaffen (nur Wurfspeere)"
+  },
+  {
+   "id": "sf:blindkampf:1",
+   "label": "Blindkampf I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/blindkampf-i-iii.html",
+   "ap": "Stufe I/II: 10/20 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:blindkampf:2",
+   "label": "Blindkampf II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/blindkampf-i-iii.html",
+   "ap": "Stufe I/II: 10/20 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:blitzreflexe",
+   "label": "Blitzreflexe",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Blitzreflexe.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:blutgraetsche",
+   "label": "Blutgrätsche",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Blutgraetsche.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:bornlaendisches-raufen",
+   "label": "Bornländisches Raufen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/bornlaendisches-raufen.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:boxer-stil",
+   "label": "Boxer-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/boxer-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "RaufenAP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:breschenangriff",
+   "label": "Breschenangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/EKS_Breschenangriff.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:bruthueter-stil",
+   "label": "Bruthüter-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bruthueter-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:cendrasch-stil",
+   "label": "Cendrasch-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/cendrasch-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Zweihandhiebwaffen"
+  },
+  {
+   "id": "sf:cerrano-stil",
+   "label": "Cerrano-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/cerrano-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Schilde"
+  },
+  {
+   "id": "sf:chaz-zchakrr-stil",
+   "label": "Chaz’Zchakrr-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/chaz-zchakrr-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:comante-stil",
+   "label": "Comante-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/comante-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter"
+  },
+  {
+   "id": "sf:dajin-stil",
+   "label": "Dajin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/dajin-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter"
+  },
+  {
+   "id": "sf:defensives-verhalten",
+   "label": "Defensives Verhalten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Defensives_Verhalten.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:distelritter",
+   "label": "Distelritter",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/distelritter-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:doppelangriff",
+   "label": "Doppelangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Doppelangriff.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:drachenkampf-taktik",
+   "label": "Drachenkampf-Taktik",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_DrachenkampfTaktik.html",
+   "ap": "10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:drachentod",
+   "label": "Drachentod",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Drachentod.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Spießwaffen (nur Drachentöter)"
+  },
+  {
+   "id": "sf:drehwurf",
+   "label": "Drehwurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Drehwurf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfäxte)"
+  },
+  {
+   "id": "sf:dschungelschleicher-stil",
+   "label": "Dschungelschleicher-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/dschungelschleicher-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:durchbohrung",
+   "label": "Durchbohrung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/durchbohrung.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Lanzen (nur Kriegslanzen)"
+  },
+  {
+   "id": "sf:durchgezogener-tritt:1",
+   "label": "Durchgezogener Tritt I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Durchgezogener_Tritt.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:durchgezogener-tritt:2",
+   "label": "Durchgezogener Tritt II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Durchgezogener_Tritt.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:durchgezogener-tritt:3",
+   "label": "Durchgezogener Tritt III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Durchgezogener_Tritt.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:echsenreiter-stil",
+   "label": "Echsenreiter-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/echsenreiter-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:ederion-stil",
+   "label": "Ederion-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:efferdanez-stil",
+   "label": "Efferdanez-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/efferdanez-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Schilde"
+  },
+  {
+   "id": "sf:eidechsenkrieger-stil",
+   "label": "eidechsenkrieger-stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eidechsenkrieger-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche"
+  },
+  {
+   "id": "sf:einhaendiger-kampf",
+   "label": "Einhändiger Kampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Einh%C3%A4ndigerKampf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:eisenfaust",
+   "label": "Eisenfaust",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Eisenfaust.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:eisenhagel:1",
+   "label": "Eisenhagel I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Eisenhagel.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "Diskusse (nur Stufe I), Wurfwaffen"
+  },
+  {
+   "id": "sf:eisenhagel:2",
+   "label": "Eisenhagel II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Eisenhagel.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "Diskusse (nur Stufe I), Wurfwaffen"
+  },
+  {
+   "id": "sf:eiserner-widerstand",
+   "label": "Eiserner Widerstand",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/eiserner-widerstand.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:elenvina-stil",
+   "label": "Elenvina-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/elenvina-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:ellbogenangriff:1",
+   "label": "Ellbogenangriff I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ellbogenangriff.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:ellbogenangriff:2",
+   "label": "Ellbogenangriff II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ellbogenangriff.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:ellbogenangriff:3",
+   "label": "Ellbogenangriff III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ellbogenangriff.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:endijian-stil",
+   "label": "Endijian-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/endijian-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter"
+  },
+  {
+   "id": "sf:entwaffnen",
+   "label": "Entwaffnen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSDF_Entwaffnen.html",
+   "ap": "40 Abenteuerpunkte",
+   "techniques": "Fächer, Fechtwaffen, Hiebwaffen, Peitschen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:eroscham-stil",
+   "label": "Eroscham-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eroscham-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schilde (nur brillantzwergischer Buckler), Hiebwaffen (nur einhändig geführte, zwergische Äxte), Schwerter (nur brillantzwergisches Kurzschwert)"
+  },
+  {
+   "id": "sf:erweiterte-drachenkampf-taktik",
+   "label": "Erweiterte Drachenkampf-Taktik",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Erweiterte_Drachenkampf_Taktik.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "label": "Erweiterte Ungeheuer-Taktik (einzelne Spezies)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-ungeheuer-taktik-einzelne-spezies.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:eslamsgrund-stil",
+   "label": "Eslamsgrund-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eslamsgrund-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:extremschuss",
+   "label": "Extremschuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Extremschuss.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:fahrender-schuetze",
+   "label": "Fahrender Schütze",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/EKS_FahrenderSch%C3%BCtze.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:fasarer-blutgruben-stil",
+   "label": "Fasarer Blutgruben-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/fasarer-blutgruben-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:fedorino-stil",
+   "label": "Fedorino-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/fedorino-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen"
+  },
+  {
+   "id": "sf:feindgespuer",
+   "label": "Feindgespür",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html",
+   "ap": "10 Abenteuerpunke"
+  },
+  {
+   "id": "sf:ferdoker-lanzerinnen-stil",
+   "label": "Ferdoker Lanzerinnen-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ferdoker-lanzerinnen-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:festnageln",
+   "label": "Festnageln",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Festnageln.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Stangenwaffen"
+  },
+  {
+   "id": "sf:festum-stil",
+   "label": "Festum-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/festum-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:finte",
+   "label": "Finte",
+   "type": "sf"
+  },
+  {
+   "id": "sf:finte:1",
+   "label": "Finte I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Finte.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Peitschen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:finte:2",
+   "label": "Finte II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Finte.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Peitschen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:finte:3",
+   "label": "Finte III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Finte.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Peitschen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:fixierungsschuss",
+   "label": "Fixierungsschuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Fixierungsschuss.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Armbrüste, Bögen, Wurfwaffen (nur Wurfdolche und Wurfstern/-ringe/-scheiben)"
+  },
+  {
+   "id": "sf:formation",
+   "label": "Formation",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Formation.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:formationsattacke",
+   "label": "Formationsattacke",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/formationsattacke.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:formationsparade",
+   "label": "Formationsparade",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/formationsparade.html",
+   "ap": "15 AbenteuerpunkteAnmerkung: *) Die beiden anderen Kämpfer müssen nicht über die SF Formationsparade verfügen, damit der Hauptkämpfer die Vorteile erhält. Er bekommt diesen Vorteil aber nur, solange die anderen Kämpfer sich innerhalb der Reichweite von einem halben Schritt aufhalten und ihre Waffen in die gleiche Richtung halten.",
+   "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:frontalangriff",
+   "label": "Frontalangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html",
+   "ap": "25 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:fussfeger",
+   "label": "Fußfeger",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Fu%C3%9Ffeger.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:gardisten-stil",
+   "label": "Gardisten-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gardisten-stil.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Hiebwaffen, Schilde, Schwerter, StangenwaffenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:gareth-stil",
+   "label": "Gareth-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gareth-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "LanzenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:garether-gossen-stil",
+   "label": "Garether Gossen-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/garether-gossen-stil.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "RaufenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:gefechtsformation",
+   "label": "Gefechtsformation",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Gefechtsformation.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:gegenhalten",
+   "label": "Gegenhalten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen"
+  },
+  {
+   "id": "sf:geisterkrieger-stil",
+   "label": "geisterkrieger-stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/geisterkrieger-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:geschickter-wurf",
+   "label": "Geschickter Wurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Geschickter_Wurf.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Wurfwaffen"
+  },
+  {
+   "id": "sf:geschossabwehr:1",
+   "label": "Geschossabwehr I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Geschossabwehr.html",
+   "ap": "5 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:geschossabwehr:2",
+   "label": "Geschossabwehr II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Geschossabwehr.html",
+   "ap": "5 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:geschossabwehr:3",
+   "label": "Geschossabwehr III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Geschossabwehr.html",
+   "ap": "5 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:geschuetze-bedienen",
+   "label": "Geschütze bedienen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/geschuetze-bedienen.html",
+   "ap": "12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:gesichtslose-stil",
+   "label": "Gesichtslose-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gesichtslose-stil.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:gezielter-angriff",
+   "label": "Gezielter Angriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_GezielterAngriff.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:gezielter-schuss",
+   "label": "Gezielter Schuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_GezielterSchuss.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:gladiatoren-stil",
+   "label": "Gladiatoren-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/gladiatoren-stil.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:golgariten-stil",
+   "label": "Golgariten-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/golgariten-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Hiebwaffen (nur Rabenschnabel), Schilde (nur Großschild und nur von einem Reittier aus)"
+  },
+  {
+   "id": "sf:graetsche",
+   "label": "Grätsche",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Graetsche.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:haltegriff",
+   "label": "Haltegriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Haltegriff.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:haltegriff-brechen",
+   "label": "Haltegriff brechen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Haltegriffbrechen.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:hammerfaust-stil",
+   "label": "Hammerfaust-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hammerfaust-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:hammerschlag",
+   "label": "Hammerschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Hammerschlag.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Schwerter, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:hand-borons-stil",
+   "label": "Hand Borons-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hand-borons-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche, Raufen"
+  },
+  {
+   "id": "sf:handkantenschlag",
+   "label": "Handkantenschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Handkantenschlag.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:hardas-stil",
+   "label": "Hardas-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hardas-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Raufen, Zweihandhiebwaffen"
+  },
+  {
+   "id": "sf:harpunieren",
+   "label": "Harpunieren",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/harpunieren.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Walspieß)"
+  },
+  {
+   "id": "sf:havena-stil",
+   "label": "Havena-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/havena-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:herunterstossen",
+   "label": "Herunterstoßen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html",
+   "ap": "12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:hohe-klinge",
+   "label": "Hohe Klinge",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_HoheKlinge.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Schwerter, Zweihandschwerter"
+  },
+  {
+   "id": "sf:hornissenschwarm-stil",
+   "label": "Hornissenschwarm-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hornissenschwarm-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:hruruzat-stil",
+   "label": "Hruruzat-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hruruzat-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:hylailos-stil",
+   "label": "Hylailos-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hylailos-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Stangenwaffen"
+  },
+  {
+   "id": "sf:irbrasch-stil",
+   "label": "Irbrasch-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/irbrasch-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Armbrüste (nur Balläster, Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:ishannah-al-kira-stil",
+   "label": "Ishannah al’Kira-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ishannah-al-kira-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Fächer, SchwerterAP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:jaeger-der-verfluchten-stil",
+   "label": "Jäger der Verfluchten-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/jaeger-der-verfluchten-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:kampf-im-wasser",
+   "label": "Kampf im Wasser",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html",
+   "ap": "8 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:kampfreflexe:1",
+   "label": "Kampfreflexe I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kampfreflexe.html",
+   "ap": "Stufe I/II/III: 10/15/20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:kampfreflexe:2",
+   "label": "Kampfreflexe II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kampfreflexe.html",
+   "ap": "Stufe I/II/III: 10/15/20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:kampfreflexe:3",
+   "label": "Kampfreflexe III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kampfreflexe.html",
+   "ap": "Stufe I/II/III: 10/15/20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:kampfstil-kombination",
+   "label": "Kampfstil-Kombination",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_kampfstilKombination.html",
+   "ap": "50 Abenteuerpunkte",
+   "techniques": "je nach Kampfstil; die beiden Kampfstile lassen sich jeweils nur für die entsprechenden Kampftechniken nutzen"
+  },
+  {
+   "id": "sf:kernschuss",
+   "label": "Kernschuss",
+   "type": "sf"
+  },
+  {
+   "id": "sf:kernschuss:1",
+   "label": "Kernschuss I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kernschuss.html",
+   "ap": "12 Abenteuerpunkte pro Stufe",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:kernschuss:2",
+   "label": "Kernschuss II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kernschuss.html",
+   "ap": "12 Abenteuerpunkte pro Stufe",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:kernschuss:3",
+   "label": "Kernschuss III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kernschuss.html",
+   "ap": "12 Abenteuerpunkte pro Stufe",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:kettenkugelkampf",
+   "label": "Kettenkugelkampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ksf_kettenkugelkampf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Kettenwaffen, Wurfwaffen (nur Kettenkugel)"
+  },
+  {
+   "id": "sf:kha-formation",
+   "label": "Kha-Formation",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kha-Formation.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:klinge-drehen",
+   "label": "Klinge drehen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Klinge_drehen.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Schwerter, Stangenwaffen (muss eine spitze Klinge haben)"
+  },
+  {
+   "id": "sf:klingenfaenger",
+   "label": "Klingenfänger",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Klingenf%C3%A4nger.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle Parierwaffen"
+  },
+  {
+   "id": "sf:klingensturm",
+   "label": "Klingensturm",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Klingensturm.html",
+   "ap": "30 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:klingentaenzer",
+   "label": "Klingentänzer",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Klingentaenzer.html",
+   "ap": "40 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:klippag-stil",
+   "label": "Klippag-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/klippag-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Schilde"
+  },
+  {
+   "id": "sf:kopfstoss",
+   "label": "Kopfstoß",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Kopfsto%C3%9F.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:kraftvoller-speerwurf",
+   "label": "Kraftvoller Speerwurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kraftvoller_Speerwurf.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfspeere)"
+  },
+  {
+   "id": "sf:kreuzblock",
+   "label": "Kreuzblock",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Kreuzblock.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:lanzenangriff",
+   "label": "Lanzenangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Lanzenangriff.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:lanzenfuehrung",
+   "label": "Lanzenführung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Lanzenfuehrung.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:leddici-stil",
+   "label": "Leddici-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/leddici-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Schilde"
+  },
+  {
+   "id": "sf:machtvolle-meisterparade",
+   "label": "Machtvolle Meisterparade",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Machtvolle_Meisterparade.html",
+   "ap": "40 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken mit Parade"
+  },
+  {
+   "id": "sf:machtvoller-ausfall",
+   "label": "Machtvoller Ausfall",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/machtvoller-ausfall.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:machtvoller-kernschuss",
+   "label": "Machtvoller Kernschuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Kernschuss.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:machtvoller-sturmangriff",
+   "label": "Machtvoller Sturmangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Sturmangriff.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:machtvoller-wirbelangriff",
+   "label": "Machtvoller Wirbelangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Wirbelangriff.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Raufen"
+  },
+  {
+   "id": "sf:maechtiger-lanzenangriff",
+   "label": "Mächtiger Lanzenangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtigerLanzenangriff.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:maechtiger-rundumschlag",
+   "label": "Mächtiger Rundumschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtgerRundumschlag.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:mantikor-stil",
+   "label": "Mantikor-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/mantikor-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Zweihandhiebwaffen (nur Korspieß)"
+  },
+  {
+   "id": "sf:marwan-sahib-stil",
+   "label": "Marwan Sahib-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/marwan-sahib-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Raufen, Schwerter"
+  },
+  {
+   "id": "sf:meister-der-improvisierten-waffen",
+   "label": "Meister der improvisierten Waffen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_MeisterderimprovisiertenWaffen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:meister-elfischer-waffen",
+   "label": "Meister elfischer Waffen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle - aber nur für Elfenwaffen"
+  },
+  {
+   "id": "sf:meister-zwergischer-waffen",
+   "label": "Meister zwergischer Waffen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle - aber nur für Zwergenwaffen"
+  },
+  {
+   "id": "sf:meisterliche-geschossabwehr:1",
+   "label": "Meisterliche Geschossabwehr I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Meisterliche_Geschossabwehr.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:meisterliche-geschossabwehr:2",
+   "label": "Meisterliche Geschossabwehr II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Meisterliche_Geschossabwehr.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:meisterliche-geschossabwehr:3",
+   "label": "Meisterliche Geschossabwehr III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Meisterliche_Geschossabwehr.html",
+   "ap": "8 Abenteuerpunkte pro Stufe",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:meisterlicher-klingentaenzer",
+   "label": "Meisterlicher Klingentänzer",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Meisterlicher_Klingentaenzer.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:meisterlicher-turnierreiter",
+   "label": "Meisterlicher Turnierreiter",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Meisterlicher_Turnierreiter.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:meisterlicher-wurf",
+   "label": "Meisterlicher Wurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_MeisterlicherWurf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:meisterliches-ausweichen",
+   "label": "Meisterliches Ausweichen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_MeisterlichesAusweichen.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "–"
+  },
+  {
+   "id": "sf:meisterliches-umrennen",
+   "label": "Meisterliches Umrennen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Meisterliches_Umrennen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:meisterparade",
+   "label": "Meisterparade",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Meisterparade.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken mit Parade"
+  },
+  {
+   "id": "sf:mengbilla-stil",
+   "label": "Mengbilla-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/mengbilla-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:mercenario-stil",
+   "label": "Mercenario-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/mercenario-stil.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "RaufenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:metessa-galora-stil",
+   "label": "Metessa Galora-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/metessa-galora-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, FechtwaffenAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:methumis-stil",
+   "label": "Methumis-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/methumis-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:miese-tricks",
+   "label": "Miese Tricks",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Miese_Tricks.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:myrmidonen-stil",
+   "label": "Myrmidonen-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/myrmidonen-stil.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:nachladespezialist-kampftechnik",
+   "label": "Nachladespezialist (Kampftechnik)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html",
+   "ap": "Armbrüste: 10 Abenteuerpunkte; Bögen: 20 Abenteuerpunkte; Wurfwaffen und alle anderen Fernkampftechniken: 15 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:neersand-stil",
+   "label": "Neersand-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neersand-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:neetha-stil",
+   "label": "Neetha-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neetha-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:nervoes-machen",
+   "label": "Nervös machen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Nervoes_machen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:odilmar-stil",
+   "label": "Odilmar-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/odilmar-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "BögenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:offensives-verhalten",
+   "label": "Offensives Verhalten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Offensives_Verhalten.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:olochtai-stil",
+   "label": "Olochtai-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/olochtai-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:oloranthe-della-cerrano-stil",
+   "label": "Oloranthe della Cerrano-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/oloranthe-della-cerrano-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Schwerter (nur Kusliker Säbel), Schilde (nur Buckler)"
+  },
+  {
+   "id": "sf:ottajasko-rekker-stil",
+   "label": "Ottajasko-Rekker-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ottajasko-rekker-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:pelleas-stil",
+   "label": "Pelleas-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/pelleas-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfspeere)"
+  },
+  {
+   "id": "sf:phexcaer-gossen-stil",
+   "label": "Phexcaer Gossen-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/phexcaer-gossen-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:pikenwall",
+   "label": "Pikenwall",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html",
+   "ap": "10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:plaenkler-formation",
+   "label": "Plänkler-Formation",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Plaenkler_Formation.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:plaenkler-stil",
+   "label": "Plänkler-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/plaenkler-stil.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:praeziser-schuss-wurf:1",
+   "label": "Präziser Schuss/Wurf I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:praeziser-schuss-wurf:2",
+   "label": "Präziser Schuss/Wurf II",
+   "type": "sf"
+  },
+  {
+   "id": "sf:praeziser-schuss-wurf:3",
+   "label": "Präziser Schuss/Wurf III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:praeziser-stich:1",
+   "label": "Präziser Stich I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4szierStich.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:praeziser-stich:2",
+   "label": "Präziser Stich II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4szierStich.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:praeziser-stich:3",
+   "label": "Präziser Stich III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4szierStich.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:prem-stil",
+   "label": "Prem-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/prem-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:punin-stil",
+   "label": "Punin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/punin-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Schwerter, Lanzen"
+  },
+  {
+   "id": "sf:querschuss:1",
+   "label": "Querschuss I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Querschuss.html",
+   "ap": "10 Abenteuerpunkte pro Stufe",
+   "techniques": "Bögen"
+  },
+  {
+   "id": "sf:querschuss:2",
+   "label": "Querschuss II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Querschuss.html",
+   "ap": "10 Abenteuerpunkte pro Stufe",
+   "techniques": "Bögen"
+  },
+  {
+   "id": "sf:querschuss:3",
+   "label": "Querschuss III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Querschuss.html",
+   "ap": "10 Abenteuerpunkte pro Stufe",
+   "techniques": "Bögen"
+  },
+  {
+   "id": "sf:rabengarde-stil-passiv",
+   "label": "Rabengarde-Stil (passiv)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rabengarde-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Hiebwaffen"
+  },
+  {
+   "id": "sf:rahjakavalier-stil",
+   "label": "Rahjakavalier-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rahjakavalier-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Schwerter"
+  },
+  {
+   "id": "sf:reissangriff",
+   "label": "Reißangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Rei%C3%9Fangriff.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Kettenwaffen"
+  },
+  {
+   "id": "sf:reizen",
+   "label": "Reizen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Reizen.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:rhodenstein-stil-passiv",
+   "label": "Rhodenstein-Stil (passiv)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rhodenstein-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Zweihandschwerter"
+  },
+  {
+   "id": "sf:riposte",
+   "label": "Riposte",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Riposte.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:riskanter-schuss",
+   "label": "Riskanter Schuss",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Riskanter_Schuss.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen"
+  },
+  {
+   "id": "sf:ritter-des-alten-wegs-stil",
+   "label": "Ritter des alten Wegs-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ritter-des-alten-wegs-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:ritter-des-neuen-pfades-stil",
+   "label": "Ritter des neuen Pfades-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ritter-des-neuen-pfades-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:rommilys-stil",
+   "label": "Rommilys-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rommilys-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:rondras-schutz-stil",
+   "label": "Rondras Schutz-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-schutz-stil.html",
+   "ap": "15 AbenteuerpunkteAnmerkung: Dieser Stil und seine erweiterten Kampfsonderfertigkeiten ist vor allem für Rondrianer gedacht, die neben dem Rondrakamm auch Waffen wie das Langschwert in Kombination mit einem Schild benutzen.",
+   "techniques": "alle NahkampftechnikenAP-Wert: 15 AbenteuerpunkteAnmerkung: Dieser Stil und seine erweiterten Kampfsonderfertigkeiten ist vor allem für Rondrianer gedacht, die neben dem Rondrakamm auch Waffen wie das Langschwert in Kombination mit einem Schild benutzen."
+  },
+  {
+   "id": "sf:rondras-trutz-stil",
+   "label": "Rondras Trutz-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-trutz-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:rosenritter-stil",
+   "label": "Rosenritter-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rosenritter-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:rueckendeckung",
+   "label": "Rückendeckung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Rueckendeckung.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Fernkampftechniken"
+  },
+  {
+   "id": "sf:rundumschlag:1",
+   "label": "Rundumschlag I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Rundumschlag.html",
+   "ap": "Stufe I/II: 25/35 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:rundumschlag:2",
+   "label": "Rundumschlag II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Rundumschlag.html",
+   "ap": "Stufe I/II: 25/35 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:sappeur-stil",
+   "label": "Sappeur-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sappeur-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:sarvinio-della-monte-stil",
+   "label": "Sarvinio della Monte-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sarvinio-della-monte-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Fechtwaffen, Schilde, SchwerterAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:scanlail-ni-uinin-stil",
+   "label": "Scanlail ni Uinin-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/scanlail-ni-uinin-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, SchildeAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:scharfschuetze:1",
+   "label": "Scharfschütze I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Scharfsch%C3%BCtze.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:scharfschuetze:2",
+   "label": "Scharfschütze II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Scharfsch%C3%BCtze.html",
+   "ap": "Stufe I/II: 15/20 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
+  },
+  {
+   "id": "sf:schilddeckung",
+   "label": "Schilddeckung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Schilddeckung.html",
+   "ap": "5 AbenteuerpunkteAnmerkung: Die beiden anderen Schildkämpfer müssen nicht über die SF Schilddeckung verfügen, um die Vorteile zu erhalten. Sie haben diesen Vorteil aber nur solange sie sich innerhalb der Reichweite von einem halben Schritt aufhalten und ihre Schilde in die gleiche Richtung halten.",
+   "techniques": "Schilde"
+  },
+  {
+   "id": "sf:schildschlag",
+   "label": "Schildschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Schildschlag.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Schilde"
+  },
+  {
+   "id": "sf:schildspalter",
+   "label": "Schildspalter",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Schildspalter.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:schildstoss",
+   "label": "Schildstoß",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Schildsto%C3%9F.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "Schilde"
+  },
+  {
+   "id": "sf:schildwall",
+   "label": "Schildwall",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ksf_schildwall.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:schmerzwut",
+   "label": "Schmerzwut",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Schmerzwut.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:schnellladen-kampftechnik",
+   "label": "Schnellladen (Kampftechnik)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html",
+   "ap": "Armbrüste: 5 Abenteuerpunkte; Blasrohre: 5 Abenteuerpunkte; Bögen: 20 Abenteuerpunkte; Diskusse: 5 Abenteuerpunkte; Feuerspeien: 5 Abenteuerpunkte; Schleudern: 5 Abenteuerpunkte; Wurfwaffen: 10 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern oder Wurfwaffen"
+  },
+  {
+   "id": "sf:schnellziehen",
+   "label": "Schnellziehen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellziehen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Kettenwaffen, Peitschen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:schwinger",
+   "label": "Schwinger",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Schwinger.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:schwitzkasten",
+   "label": "Schwitzkasten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Schwitzkasten.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:seekrieger-stil",
+   "label": "Seekrieger-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seekrieger-stil.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:seenritter",
+   "label": "Seenritter",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seenritter-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:seesoldaten-stil",
+   "label": "Seesoldaten-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seesoldaten-stil.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:sefirasab-stil",
+   "label": "Sefirasab-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Schwerter"
+  },
+  {
+   "id": "sf:sippenkrieger-stil",
+   "label": "Sippenkrieger-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sippenkrieger-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:sippenkrieger-stil-des-windhags",
+   "label": "Sippenkrieger-Stil des Windhags",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sippenkrieger-stil-des-windhags.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Schleudern (nur Windhager Schleuder), Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:soeldner-stil",
+   "label": "Söldner-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soeldner-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:soldaten-stil",
+   "label": "Soldaten-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soldaten-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:sonnenlegion-stil",
+   "label": "Sonnenlegion-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sonnenlegion-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schilde (Sonnenschild), Stangenwaffen"
+  },
+  {
+   "id": "sf:spiessgespann",
+   "label": "Spießgespann",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Spie%C3%9Fgespann.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Spießwaffen"
+  },
+  {
+   "id": "sf:sprung-vom-reittier",
+   "label": "Sprung vom Reittier",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html",
+   "ap": "15 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:sprungangriff",
+   "label": "Sprungangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Sprungangriff.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:sprungtritt",
+   "label": "Sprungtritt",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Sprungtritt.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:sprungwurf",
+   "label": "Sprungwurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Sprungwurf.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfspeere)"
+  },
+  {
+   "id": "sf:stammeskrieger-stil",
+   "label": "Stammeskrieger-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/stammeskrieger-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:sturmangriff",
+   "label": "Sturmangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Sturmangriff.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:taktik-durchbrechen",
+   "label": "Taktik durchbrechen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Taktik_durchbrechen.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:taktische-befehle",
+   "label": "Taktische Befehle",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/taktische-befehle.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:tannhaus-stil",
+   "label": "Tannhaus-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tannhaus-stil.html",
+   "ap": "15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar, auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann.",
+   "techniques": "ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar, auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann."
+  },
+  {
+   "id": "sf:tarisharim-stil-passiv",
+   "label": "Tarisharim-Stil (passiv)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tarisharim-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Dolche, Schwerter"
+  },
+  {
+   "id": "sf:thorwal-stil",
+   "label": "Thorwal-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/thorwal-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schilde, Schwerter, Wurfwaffen, Zweihandhiebwaffen, ZweihandschwerterAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:tiefe-wunde",
+   "label": "Tiefe Wunde",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Tiefe_Wunde.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle (Waffe muss über eine spitze Klinge verfügen)"
+  },
+  {
+   "id": "sf:tiefschlag",
+   "label": "Tiefschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Tiefschlag.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:tierkrieger-stil",
+   "label": "Tierkrieger-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tierkrieger-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:tod-von-links",
+   "label": "Tod von Links",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_TodvonLinks.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken, die mit einhändigen Waffen ausgeführt werden"
+  },
+  {
+   "id": "sf:todesstoss",
+   "label": "Todesstoß",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Todessto%C3%9F.html",
+   "ap": "30 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen"
+  },
+  {
+   "id": "sf:tulamidischer-balayan-stil",
+   "label": "Tulamidischer Balayan-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tulamidischer-balayan-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schilde, Schwerter, StangenwaffenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:turnierreiterei",
+   "label": "Turnierreiterei",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Turnierreiterei.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Lanzen"
+  },
+  {
+   "id": "sf:umrennen",
+   "label": "Umrennen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Umrennen.html",
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:umwickeln",
+   "label": "Umwickeln",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Umwickeln.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Kettenwaffen, Peitschen"
+  },
+  {
+   "id": "sf:unauer-schule",
+   "label": "Unauer Schule",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/unauer-schule.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "RaufenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:ungeheuer-schlaechter-einzelne-spezies",
+   "label": "Ungeheuer-Schlächter (einzelne Spezies)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/ungeheuer-schlaechter-einzelne-spezies.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:ungeheuer-taktik-einzelne-spezies",
+   "label": "Ungeheuer-Taktik (einzelne Spezies)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Ungeheuer_Taktik.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:unterlaufen:1",
+   "label": "Unterlaufen I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Unterlaufen.html",
+   "ap": "Stufe I/II: 10/15 Abenteuerpunkte pro Stufe",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Kettenwaffen, Raufen, Schilde, Schwerter, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:unterlaufen:2",
+   "label": "Unterlaufen II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Unterlaufen.html",
+   "ap": "Stufe I/II: 10/15 Abenteuerpunkte pro Stufe",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Kettenwaffen, Raufen, Schilde, Schwerter, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:unterwasserkampf",
+   "label": "Unterwasserkampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KFS_Unterwasserkampf.html"
+  },
+  {
+   "id": "sf:valaria-stil",
+   "label": "Valaria-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/valaria-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:verbesserte-aufmerksamkeit",
+   "label": "Verbesserte Aufmerksamkeit",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Verbesserte_Aufmerksamkeit.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:verbesserter-betaeubungsschlag",
+   "label": "Verbesserter Betäubungsschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Betaeubungsschlag.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampfwaffen"
+  },
+  {
+   "id": "sf:verbesserter-doppelangriff",
+   "label": "Verbesserter Doppelangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Doppelangriff.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:verbesserter-schwitzkasten",
+   "label": "Verbesserter Schwitzkasten",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Schwitzkasten.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Raufen, Stangenwaffen"
+  },
+  {
+   "id": "sf:verbessertes-ausweichen:1",
+   "label": "Verbessertes Ausweichen I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_verbessertesAusweichen.html",
+   "ap": "15/20/25 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:verbessertes-ausweichen:2",
+   "label": "Verbessertes Ausweichen II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_verbessertesAusweichen.html",
+   "ap": "15/20/25 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:verbessertes-ausweichen:3",
+   "label": "Verbessertes Ausweichen III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_verbessertesAusweichen.html",
+   "ap": "15/20/25 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:verbessertes-unterlaufen",
+   "label": "Verbessertes Unterlaufen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_VerbessertesUnterlaufen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Kettenwaffen, Raufen, Schilde, Schwerter, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:verkuerzte-waffenfuehrung",
+   "label": "Verkürzte Waffenführung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Verk%C3%BCrzteWaffenf%C3%BChrung.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:versteckte-klinge",
+   "label": "Versteckte Klinge",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer"
+  },
+  {
+   "id": "sf:verteidigungshaltung",
+   "label": "Verteidigungshaltung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Verteidigungshaltung.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Raufen, Schilde, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:verteilter-eisenhagel",
+   "label": "Verteilter Eisenhagel",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Verteilter_Eisenhagel.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Diskusse, Wurfwaffen"
+  },
+  {
+   "id": "sf:vinsalt-stil",
+   "label": "Vinsalt-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Armbrüste, Fechtwaffen, ZweihänderAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:vollkommener-beschuetzer",
+   "label": "Vollkommener Beschützer",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Vollkommener_Besch%C3%BCtzer.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schilde, Schwerter, Stangenwaffen"
+  },
+  {
+   "id": "sf:vorbeiziehen",
+   "label": "Vorbeiziehen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Vorbeiziehen.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Hiebwaffen, Schwerter"
+  },
+  {
+   "id": "sf:vorstoss",
+   "label": "Vorstoß",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Vorsto%C3%9F.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Hiebwaffen, Kettenwaffen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:waffenwurf",
+   "label": "Waffenwurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Wurfwaffen"
+  },
+  {
+   "id": "sf:waldritter-stil",
+   "label": "Waldritter-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/waldritter-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
+  },
+  {
+   "id": "sf:weiter-schwung",
+   "label": "Weiter Schwung",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_WeiterSchwung.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:weitwurf",
+   "label": "Weitwurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Weitwurf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Wurfwaffen"
+  },
+  {
+   "id": "sf:windmuehle",
+   "label": "Windmühle",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html",
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Schwerter, Stangenwaffen, Zweihandschwerter, Zweihandhiebwaffen"
+  },
+  {
+   "id": "sf:winhall-stil",
+   "label": "Winhall-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/winhall-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Schilde, Schwerter"
+  },
+  {
+   "id": "sf:wirbelangriff",
+   "label": "Wirbelangriff",
+   "type": "sf"
+  },
+  {
+   "id": "sf:wirbelangriff:1",
+   "label": "Wirbelangriff I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wirbelangriff.html",
+   "ap": "Stufe I/II: 20/30 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Raufen"
+  },
+  {
+   "id": "sf:wirbelangriff:2",
+   "label": "Wirbelangriff II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wirbelangriff.html",
+   "ap": "Stufe I/II: 20/30 Abenteuerpunkte",
+   "techniques": "Dolche, Fächer, Fechtwaffen, Raufen"
+  },
+  {
+   "id": "sf:wuchtiger-wurf",
+   "label": "Wuchtiger Wurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "Wurfwaffen"
+  },
+  {
+   "id": "sf:wuchtschlag:1",
+   "label": "Wuchtschlag I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wuchtschlag.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:wuchtschlag:2",
+   "label": "Wuchtschlag II",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wuchtschlag.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:wuchtschlag:3",
+   "label": "Wuchtschlag III",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wuchtschlag.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Raufen, Schwerter, Stangenwaffen, Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:wuergegriff",
+   "label": "Würgegriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:wulfgar-stil",
+   "label": "Wulfgar-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/wulfgar-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:wurf",
+   "label": "Wurf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Wurf.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Raufen"
+  },
+  {
+   "id": "sf:xorlosch-stil",
+   "label": "Xorlosch-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/xorlosch-stil.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sf:yppolitaner-stil-passiv",
+   "label": "Yppolitaner-Stil (passiv)",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/yppolitaner-stil.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Schwerter, Zweihandschwerter"
+  },
+  {
+   "id": "sf:zertruemmern",
+   "label": "Zertrümmern",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Zweihandhiebwaffen"
+  },
+  {
+   "id": "sf:zholochai-stil",
+   "label": "Zholochai-Stil",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/zholochai-stil.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:zu-fall-bringen",
+   "label": "Zu Fall bringen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_ZuFallbringen.html",
+   "ap": "20 Abenteuerpunkte",
+   "techniques": "Peitschen, Stangenwaffen"
+  },
+  {
+   "id": "sf:zweifacher-reiterangriff",
+   "label": "Zweifacher Reiterangriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/ESF_Zweifacher_Angriff.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Hiebwaffen, Kettenwaffen, Schwerter"
+  },
+  {
+   "id": "sf:zweihaendiger-reiterkampf",
+   "label": "Zweihändiger Reiterkampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_zweih%C3%A4ndigerReiterkampf.html",
+   "ap": "5 Abenteuerpunkte",
+   "techniques": "Zweihandhiebwaffen, Zweihandschwerter"
+  },
+  {
+   "id": "sf:zweihandwaffen-doppelschlag",
+   "label": "Zweihandwaffen-Doppelschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/zweihandwaffen-doppelschlag.html",
+   "ap": "30 Abenteuerpunkte",
+   "techniques": "alle Zweihandwaffen"
+  },
+  {
+   "id": "sf:zweihandwaffen-kampf",
+   "label": "Zweihandwaffen-Kampf",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/zweihandwaffen-kampf.html",
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Zweihandwaffen"
+  },
+  {
+   "id": "sf:zyklopaeisches-ringen",
+   "label": "Zyklopäisches Ringen",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/zyklopaeisches-ringen.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "RaufenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "id": "sfext:anfuehrer",
+   "label": "Anführer",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:anfuehrer-und-formation",
+   "label": "Sonderfertigkeit Anführer und Formation",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:anfuehrerkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "label": "AnführerKampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:auch-wenn-sie-ueblicherweise-nicht-mit-der-kampftechnik-zweihandschwerter-eingesetzt-werden-kann",
+   "label": "auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "label": "Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:bindung-der-waffe",
+   "label": "Bindung der Waffe",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:drohgebaerden",
+   "label": "Drohgebärden",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ein-kampfstil-voraussetzungen-fuer-den-zweiten-kampfstil-muessen-erfuellt-sein",
+   "label": "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:eisenwalder-und-leichte-armbrust-ap-wert-12-abenteuerpunkte",
+   "label": "Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:fechtwaffen",
+   "label": "Fechtwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:fechtwaffenap-wert-20-abenteuerpunkte",
+   "label": "FechtwaffenAP-Wert: 20 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ff-13kampftechniken-boegenap-wert-12-abenteuerpunkte",
+   "label": "FF 13Kampftechniken: BögenAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfaexte-ap-wert-10-abenteuerpunkte",
+   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfdolche-und-wurfsterne-scheiben-ringe-ap-wert-10-abenteuerpunkte",
+   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13-und-kk-13",
+   "label": "GE 13 und KK 13",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-alle-kampftechniken-ausser-lanzen-ap-wert-8-abenteuerpunkte",
+   "label": "GE 13Kampftechniken: alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-armbrueste",
+   "label": "GE 13Kampftechniken: Armbrüste",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-dolche",
+   "label": "GE 13Kampftechniken: Dolche",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-schilde",
+   "label": "GE 13Kampftechniken: Schilde",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-schleudern-nur-windhager-schleuder",
+   "label": "GE 13Kampftechniken: Schleudern (nur Windhager Schleuder)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-schwerter",
+   "label": "GE 13Kampftechniken: Schwerter",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ge-13kampftechniken-zweihandschwerterap-wert-15-abenteuerpunkteanmerkung-die-sf-binden-ist-anwendbar",
+   "label": "GE 13Kampftechniken: ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:halbes-jahr-lang-regelmaessig-mit-kettenkugel-geuebt",
+   "label": "halbes Jahr lang regelmäßig mit Kettenkugel geübt",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:hiebwaffen",
+   "label": "Hiebwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:in-13-stufe-ii-in-15",
+   "label": "IN 13; Stufe II; IN 15",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:in-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "label": "IN 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:in-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "label": "IN 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:keine",
+   "label": "keine",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:keinekampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "label": "keineKampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-alle-nur-improvisierte-waffen-ap-wert-10-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-hiebwaffen",
+   "label": "KK 13Kampftechniken: Hiebwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-raufenap-wert-15-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 15 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-wurfwaffen-nur-wurfspeere",
+   "label": "KK 13Kampftechniken: Wurfwaffen (nur Wurfspeere)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk-13kampftechniken-zweihandschwerter-nur-rondrakamm-ap-wert-10-abenteuerpunkte",
+   "label": "KK 13Kampftechniken: Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:kk15",
+   "label": "KK15",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:klingenfaengerkampftechniken-faecher",
+   "label": "Sonderfertigkeit KlingenfängerKampftechniken: Fächer",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:ko-13-stufe",
+   "label": "KO 13; Stufe II",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:lanzenangriffkampftechniken-lanzenap-wert-10-abenteuerpunkte",
+   "label": "LanzenangriffKampftechniken: LanzenAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:mu-13kampftechniken-fechtwaffen",
+   "label": "MU 13Kampftechniken: Fechtwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passende-kampfstil",
+   "label": "passende Kampfstil-",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passende-kampfstil-sf",
+   "label": "passende Kampfstil-SF",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passende-kampfstilsonderfertigkeit",
+   "label": "passende Kampfstilsonderfertigkeit",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passende-kampfstilsonderfertigkeitkampftechniken-dolche",
+   "label": "passende KampfstilsonderfertigkeitKampftechniken: Dolche",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passender-kampf",
+   "label": "passender Kampf-",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:passender-kampfstil",
+   "label": "passender Kampfstil",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:praeziser-schuss",
+   "label": "Präziser Schuss I",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:provozieren",
+   "label": "Provozieren",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:raufen",
+   "label": "Raufen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schilde",
+   "label": "Schilde",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schildeap-wert-12-abenteuerpunkte",
+   "label": "SchildeAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schnellladen-der-jeweiligen-kampftechnik",
+   "label": "Schnellladen (der jeweiligen Kampftechnik)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schwerter",
+   "label": "Schwerter",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schwerter-nur-brillantzwergisches-kurzschwert-ap-wert-12-abenteuerpunkte",
+   "label": "Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schwerterap-wert-10-abenteuerpunkte",
+   "label": "SchwerterAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:schwerterap-wert-15-abenteuerpunkte",
+   "label": "SchwerterAP-Wert: 15 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-anfuehrer",
+   "label": "SF Anführer",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-berittener-kampf",
+   "label": "SF Berittener Kampf",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "label": "SF Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-einhaendiger-kampf",
+   "label": "SF Einhändiger Kampf",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-formation",
+   "label": "SF Formation",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-lanzenangriff",
+   "label": "SF Lanzenangriff",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-praeziser-schuss-wurf",
+   "label": "SF Präziser Schuss/Wurf I",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-tradition-animisten",
+   "label": "SF Tradition (Animisten)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-ungeheuer-taktik",
+   "label": "SF Ungeheuer-Taktik",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:sf-ungeheuer-taktik-gleiche-spezies",
+   "label": "SF Ungeheuer-Taktik (gleiche Spezies)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-achaz",
+   "label": "Spezies Achaz",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-elfkampftechniken-alle-elfenwaffenap-wert-12-abenteuerpunkte",
+   "label": "Spezies ElfKampftechniken: alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-elfkampftechniken-boegen-nur-elfenbogen-ap-wert-15-abenteuerpunkte",
+   "label": "Spezies ElfKampftechniken: Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-ork",
+   "label": "Spezies Ork",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-zwerg",
+   "label": "Spezies Zwerg",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-zwergkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "label": "Spezies ZwergKampftechniken: alleAP-Wert: 10 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-zwergkampftechniken-armbrueste-nur-ballaester",
+   "label": "Spezies ZwergKampftechniken: Armbrüste (nur Balläster",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-zwergkampftechniken-hiebwaffen",
+   "label": "Spezies ZwergKampftechniken: Hiebwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:spezies-zwergkampftechniken-schilde-nur-brillantzwergischer-buckler",
+   "label": "Spezies ZwergKampftechniken: Schilde (nur brillantzwergischer Buckler)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:stangenwaffen-nur-cruaghairm-und-spealleagh-ap-wert-15-abenteuerpunkte",
+   "label": "Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:stangenwaffenap-wert-12-abenteuerpunkte",
+   "label": "StangenwaffenAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:stangenwaffenap-wert-8-abenteuerpunkte",
+   "label": "StangenwaffenAP-Wert: 8 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:talentstilsonderfertigkeit",
+   "label": "Talentstilsonderfertigkeit",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:tradition-animisten",
+   "label": "Tradition (Animisten)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:tradition-animisten-in-der-auspraegung-tierkrieger",
+   "label": "Tradition (Animisten in der Ausprägung Tierkrieger)",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
+   "label": "Wesen verfügt über den Vorteil Wasserlebewesen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:wesenszug-olochtai",
+   "label": "Wesenszug Olochtai",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:wesenszug-zholochai",
+   "label": "Wesenszug Zholochai",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:wurfwaffen",
+   "label": "Wurfwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:zweihaenderap-wert-20-abenteuerpunkte",
+   "label": "ZweihänderAP-Wert: 20 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:zweihandhiebwaffen",
+   "label": "Zweihandhiebwaffen",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:zweihandschwerterap-wert-12-abenteuerpunkte",
+   "label": "ZweihandschwerterAP-Wert: 12 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "sfext:zweihandschwerterap-wert-20-abenteuerpunkte",
+   "label": "ZweihandschwerterAP-Wert: 20 Abenteuerpunkte",
+   "type": "external",
+   "external": true
+  },
+  {
+   "id": "skill:fahrzeuge:10",
+   "label": "Fahrzeuge ≥10",
+   "type": "skill"
+  },
+  {
+   "id": "skill:fliegen:10",
+   "label": "Fliegen ≥10",
+   "type": "skill"
+  },
+  {
+   "id": "skill:koerperbeherrschung:12",
+   "label": "Körperbeherrschung ≥12",
+   "type": "skill"
+  },
+  {
+   "id": "skill:koerperbeherrschung:4",
+   "label": "Körperbeherrschung ≥4",
+   "type": "skill"
+  },
+  {
+   "id": "skill:koerperbeherrschung:8",
+   "label": "Körperbeherrschung ≥8",
+   "type": "skill"
+  },
+  {
+   "id": "skill:kriegskunst:10",
+   "label": "Kriegskunst ≥10",
+   "type": "skill"
+  },
+  {
+   "id": "skill:kriegskunst:4",
+   "label": "Kriegskunst ≥4",
+   "type": "skill"
+  },
+  {
+   "id": "skill:kriegskunst:6",
+   "label": "Kriegskunst ≥6",
+   "type": "skill"
+  },
+  {
+   "id": "skill:kriegskunst:8",
+   "label": "Kriegskunst ≥8",
+   "type": "skill"
+  },
+  {
+   "id": "skill:mechanik:4",
+   "label": "Mechanik ≥4",
+   "type": "skill"
+  },
+  {
+   "id": "skill:reiten:10",
+   "label": "Reiten ≥10",
+   "type": "skill"
+  },
+  {
+   "id": "skill:reiten:14",
+   "label": "Reiten ≥14",
+   "type": "skill"
+  },
+  {
+   "id": "skill:schwimmen:4",
+   "label": "Schwimmen ≥4",
+   "type": "skill"
+  },
+  {
+   "id": "skill:selbstbeherrschung:4",
+   "label": "Selbstbeherrschung ≥4",
+   "type": "skill"
+  },
+  {
+   "id": "skill:sinnesschaerfe:12",
+   "label": "Sinnesschärfe ≥12",
+   "type": "skill"
+  },
+  {
+   "id": "skill:sinnesschaerfe:8",
+   "label": "Sinnesschärfe ≥8",
+   "type": "skill"
+  },
+  {
+   "id": "skill:tierkunde:10",
+   "label": "Tierkunde ≥10",
+   "type": "skill"
+  },
+  {
+   "id": "skill:tierkunde:6",
+   "label": "Tierkunde ≥6",
+   "type": "skill"
+  },
+  {
+   "id": "skill:tierkunde:8",
+   "label": "Tierkunde ≥8",
+   "type": "skill"
+  },
+  {
+   "id": "skill:verbergen:6",
+   "label": "Verbergen ≥6",
+   "type": "skill"
+  }
+ ],
+ "edges": [
+  {
+   "source": "attr:GE:15",
+   "target": "sf:aufspiessen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:aufspiessen",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:festnageln",
+   "target": "sf:aufspiessen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Festnageln"
+  },
+  {
+   "source": "sf:zu-fall-bringen",
+   "target": "sf:aufspiessen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Zu Fall bringen"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:aufspiessen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:binden",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:binden",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:breschenangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:breschenangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:fahrzeuge:10",
+   "target": "sf:fahrender-schuetze",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Fahrzeuge 10"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:fahrender-schuetze",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:frontalangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sf:lanzenangriff",
+   "target": "sf:frontalangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Lanzenangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:frontalangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeitkampftechniken-dolche",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende KampfstilsonderfertigkeitKampftechniken: Dolche"
+  },
+  {
+   "source": "sfext:fechtwaffen",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Fechtwaffen"
+  },
+  {
+   "source": "sfext:hiebwaffen",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Hiebwaffen"
+  },
+  {
+   "source": "sfext:schwerter",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter"
+  },
+  {
+   "source": "sfext:zweihandhiebwaffen",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Zweihandhiebwaffen"
+  },
+  {
+   "source": "sfext:zweihandschwerterap-wert-20-abenteuerpunkte",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "ZweihandschwerterAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "source": "sf:finte",
+   "target": "sf:antaeuschen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte I/II/III (je nach Antäuschen-Stufe)"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:antaeuschen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:aufliegende-klinge",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sf:finte:1",
+   "target": "sf:aufliegende-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte I"
+  },
+  {
+   "source": "sf:wuchtschlag:1",
+   "target": "sf:aufliegende-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wuchtschlag I"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:aufliegende-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:tierkunde:6",
+   "target": "sf:blattschuss",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde 6"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:blattschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:blitzreflexe",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:blitzreflexe",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:defensives-verhalten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:defensives-verhalten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:drachenkampf-taktik",
+   "target": "sf:drachentod",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Drachenkampf-Taktik"
+  },
+  {
+   "source": "sf:spiessgespann",
+   "target": "sf:drachentod",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spießgespann"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:drachentod",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:drehwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:drehwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präzisen Schuss/Wurf I"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:drehwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:eisenfaust",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:eisenfaust",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:eisenfaust",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:tierkunde:10",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde 10"
+  },
+  {
+   "source": "skill:kriegskunst:10",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 10"
+  },
+  {
+   "source": "sf:drachenkampf-taktik",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Drachenkampf-Taktik"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:extremschuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:extremschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:fixierungsschuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:fixierungsschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:geschickter-wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:haltegriff-brechen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:handkantenschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:kernschuss",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Kernschuss"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:sturmangriff",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sturmangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:wirbelangriff",
+   "target": "sf:machtvoller-wirbelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wirbelangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:machtvoller-wirbelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:meister-elfischer-waffen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:meister-zwergischer-waffen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:wurf",
+   "target": "sf:meisterlicher-wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wurf"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:meisterlicher-wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:turnierreiterei",
+   "target": "sf:meisterlicher-turnierreiter",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Turnierreiterei"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:meisterlicher-turnierreiter",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:umrennen",
+   "target": "sf:meisterliches-umrennen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Umrennen"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:meisterliches-umrennen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:miese-tricks",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:miese-tricks",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sfext:schnellladen-der-jeweiligen-kampftechnik",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schnellladen (der jeweiligen Kampftechnik)"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:nervoes-machen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:nervoes-machen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:15",
+   "target": "sf:offensives-verhalten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:offensives-verhalten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:reizen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:reizen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:riskanter-schuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:rueckendeckung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:rueckendeckung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:schmerzwut",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:schmerzwut",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:sprungwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:2",
+   "target": "sf:sprungwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf II"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:sprungwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:kriegskunst:6",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 6"
+  },
+  {
+   "source": "sfext:passende-kampfstil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstil-"
+  },
+  {
+   "source": "sfext:talentstilsonderfertigkeit",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "sf",
+   "mode": "or",
+   "label": "Talentstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:tiefe-wunde",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:aufmerksamkeit",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Aufmerksamkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:betaeubungsschlag",
+   "target": "sf:verbesserter-betaeubungsschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Betäubungsschlag"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:verbesserter-betaeubungsschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:doppelangriff",
+   "target": "sf:verbesserter-doppelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Doppelangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:verbesserter-doppelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:schwitzkasten",
+   "target": "sf:verbesserter-schwitzkasten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwitzkasten"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:verbesserter-schwitzkasten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:verbergen:6",
+   "target": "sf:versteckte-klinge",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Verbergen 6"
+  },
+  {
+   "source": "sf:schnellziehen",
+   "target": "sf:versteckte-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schnellziehen"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:fussfeger",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:fussfeger",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:hohe-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:kopfstoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:rundumschlag:1",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Rundumschlag I"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:lanzenangriff",
+   "target": "sf:maechtiger-lanzenangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Lanzenangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:maechtiger-lanzenangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:schilddeckung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:schildstoss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:schildstoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:schwinger",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:schwinger",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:sprungangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:sprungangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:sprungtritt",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:tiefschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:tod-von-links",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:vollkommener-beschuetzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:vollkommener-beschuetzer",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:vorbeiziehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:vorbeiziehen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:schwitzkasten",
+   "target": "sf:wuergegriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwitzkasten"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:wuergegriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:kk15",
+   "target": "sf:waffenwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:waffenwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:weiter-schwung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:windmuehle",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sfext:kk15",
+   "target": "sf:windmuehle",
+   "kind": "sf",
+   "mode": "or",
+   "label": "KK15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:windmuehle",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:kk15",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:kk15",
+   "target": "sf:zertruemmern",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK15"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:zertruemmern",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
+   "target": "sf:unterwasserkampf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wesen verfügt über den Vorteil Wasserlebewesen"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:entwaffnen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:armbrust-ueberdrehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:auf-distanz-halten:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:auf-distanz-halten:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:auf-distanz-halten:1",
+   "target": "sf:auf-distanz-halten:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Auf Distanz halten I"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:auflaufen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:aufmerksamkeit",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sf:finte:1",
+   "target": "sf:ausfall:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte I"
+  },
+  {
+   "source": "sf:finte:2",
+   "target": "sf:ausfall:2",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte II"
+  },
+  {
+   "source": "sf:ausfall:1",
+   "target": "sf:ausfall:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "implicit": true
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:ballistischer-schuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:ballistischer-schuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:ballistischer-schuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:beidhaendiger-kampf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:beidhaendiger-kampf:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:beidhaendiger-kampf:1",
+   "target": "sf:beidhaendiger-kampf:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Beidhändiger Kampf I"
+  },
+  {
+   "source": "sfext:ko-13-stufe",
+   "target": "sf:belastungsgewoehnung:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KO 13; Stufe II"
+  },
+  {
+   "source": "attr:KO:15",
+   "target": "sf:belastungsgewoehnung:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO 15"
+  },
+  {
+   "source": "sf:belastungsgewoehnung:1",
+   "target": "sf:belastungsgewoehnung:1",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Belastungsgewöhnung I"
+  },
+  {
+   "source": "sf:lanzenangriff",
+   "target": "sf:berittene-lanzenformation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Lanzenangriff"
+  },
+  {
+   "source": "skill:fliegen:10",
+   "target": "sf:berittener-flugkampf",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Fliegen 10"
+  },
+  {
+   "source": "skill:reiten:10",
+   "target": "sf:berittener-flugkampf",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten 10"
+  },
+  {
+   "source": "skill:reiten:10",
+   "target": "sf:berittener-kampf",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten 10"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:berittener-schuetze",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:beschuetzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:betaeubungsschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:blutgraetsche",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "skill:koerperbeherrschung:8",
+   "target": "sf:blutgraetsche",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 8"
+  },
+  {
+   "source": "sf:graetsche",
+   "target": "sf:blutgraetsche",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Grätsche"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:doppelangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:doppelangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sf:beidhaendiger-kampf:1",
+   "target": "sf:doppelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Beidhändiger Kampf I"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:durchgezogener-tritt:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:durchgezogener-tritt:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:durchgezogener-tritt:1",
+   "target": "sf:durchgezogener-tritt:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Durchgezogener Tritt I"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:durchgezogener-tritt:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:durchgezogener-tritt:2",
+   "target": "sf:durchgezogener-tritt:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Durchgezogener Tritt II"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:einhaendiger-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:FF:15",
+   "target": "sf:eisenhagel:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 15"
+  },
+  {
+   "source": "sf:schnellladen-kampftechnik",
+   "target": "sf:eisenhagel:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schnellladen (Wurfwaffen)"
+  },
+  {
+   "source": "attr:FF:17",
+   "target": "sf:eisenhagel:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 17"
+  },
+  {
+   "source": "sf:eisenhagel:1",
+   "target": "sf:eisenhagel:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Eisenhagel I"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:ellbogenangriff:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:ellbogenangriff:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:ellbogenangriff:1",
+   "target": "sf:ellbogenangriff:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Ellbogenangriff I"
+  },
+  {
+   "source": "attr:KK:17",
+   "target": "sf:ellbogenangriff:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 17"
+  },
+  {
+   "source": "sf:ellbogenangriff:2",
+   "target": "sf:ellbogenangriff:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Ellbogenangriff II"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:feindgespuer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:festnageln",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:festnageln",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:finte:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:finte:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:finte:1",
+   "target": "sf:finte:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Finte I"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:finte:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:finte:2",
+   "target": "sf:finte:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Finte II"
+  },
+  {
+   "source": "skill:kriegskunst:6",
+   "target": "sf:formation",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 6"
+  },
+  {
+   "source": "sfext:anfuehrer-und-formation",
+   "target": "sf:gefechtsformation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit Anführer und Formation"
+  },
+  {
+   "source": "attr:MU:15",
+   "target": "sf:gegenhalten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 15"
+  },
+  {
+   "source": "sf:wuchtschlag:2",
+   "target": "sf:gegenhalten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit Wuchtschlag II"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:geschossabwehr:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:FF:15",
+   "target": "sf:geschossabwehr:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 15"
+  },
+  {
+   "source": "sf:geschossabwehr:1",
+   "target": "sf:geschossabwehr:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Geschossabwehr I"
+  },
+  {
+   "source": "attr:FF:17",
+   "target": "sf:geschossabwehr:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 17"
+  },
+  {
+   "source": "sf:geschossabwehr:2",
+   "target": "sf:geschossabwehr:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Geschossabwehr II"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:gezielter-angriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:gezielter-schuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:graetsche",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "skill:koerperbeherrschung:4",
+   "target": "sf:graetsche",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 4"
+  },
+  {
+   "source": "sfext:keine",
+   "target": "sf:haltegriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "keine"
+  },
+  {
+   "source": "attr:MU:15",
+   "target": "sf:hammerschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 15"
+  },
+  {
+   "source": "sf:vorstoss",
+   "target": "sf:hammerschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Vorstoß"
+  },
+  {
+   "source": "sf:wuchtschlag:3",
+   "target": "sf:hammerschlag",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wuchtschlag III"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:herunterstossen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:kampf-im-wasser",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:kampfreflexe:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:kampfreflexe:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "sf:kampfreflexe:1",
+   "target": "sf:kampfreflexe:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Kampfreflexe I"
+  },
+  {
+   "source": "attr:IN:17",
+   "target": "sf:kampfreflexe:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 17"
+  },
+  {
+   "source": "sf:kampfreflexe:2",
+   "target": "sf:kampfreflexe:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Kampfreflexe II"
+  },
+  {
+   "source": "attr:FF:15",
+   "target": "sf:kernschuss:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 15"
+  },
+  {
+   "source": "sf:kernschuss:1",
+   "target": "sf:kernschuss:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Kernschuss I"
+  },
+  {
+   "source": "sf:kernschuss:2",
+   "target": "sf:kernschuss:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Kernschuss II"
+  },
+  {
+   "source": "skill:kriegskunst:10",
+   "target": "sf:kha-formation",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 10"
+  },
+  {
+   "source": "sf:formation",
+   "target": "sf:kha-formation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit Formation"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:klinge-drehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:klingenfaenger",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:klingensturm",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:IN:17",
+   "target": "sf:klingentaenzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 17"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:klingentaenzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:feindgespuer",
+   "target": "sf:klingentaenzer",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Feindgespür"
+  },
+  {
+   "source": "sf:kampfreflexe:1",
+   "target": "sf:klingentaenzer",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Kampfreflexe I"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:kraftvoller-speerwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:kreuzblock",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:lanzenangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:lanzenangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:lanzenfuehrung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:machtvolle-meisterparade",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "attr:KK:17",
+   "target": "sf:machtvolle-meisterparade",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 17"
+  },
+  {
+   "source": "sf:meisterparade",
+   "target": "sf:machtvolle-meisterparade",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Meisterparade"
+  },
+  {
+   "source": "sfext:ge-13-und-kk-13",
+   "target": "sf:meister-der-improvisierten-waffen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13 und KK 13"
+  },
+  {
+   "source": "sf:geschossabwehr:2",
+   "target": "sf:meisterliche-geschossabwehr:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Geschossabwehr II"
+  },
+  {
+   "source": "sf:geschossabwehr:3",
+   "target": "sf:meisterliche-geschossabwehr:2",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Geschossabwehr III"
+  },
+  {
+   "source": "sf:meisterliche-geschossabwehr:1",
+   "target": "sf:meisterliche-geschossabwehr:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Meisterliche Geschossabwehr I"
+  },
+  {
+   "source": "sf:meisterliche-geschossabwehr:2",
+   "target": "sf:meisterliche-geschossabwehr:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Meisterliche Geschossabwehr II"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:meisterlicher-klingentaenzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:klingentaenzer",
+   "target": "sf:meisterlicher-klingentaenzer",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Klingentänzer"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:meisterliches-ausweichen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sf:verbessertes-ausweichen:2",
+   "target": "sf:meisterliches-ausweichen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Verbessertes Ausweichen II"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:meisterparade",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:meisterparade",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:pikenwall",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:keine",
+   "target": "sf:plaenkler-formation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "keine"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:praeziser-stich:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:praeziser-stich:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:praeziser-stich:1",
+   "target": "sf:praeziser-stich:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Präziser Stich I"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:praeziser-stich:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:praeziser-stich:2",
+   "target": "sf:praeziser-stich:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Präziser Stich II"
+  },
+  {
+   "source": "sfext:in-13-stufe-ii-in-15",
+   "target": "sf:praeziser-schuss-wurf:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "IN 13; Stufe II; IN 15"
+  },
+  {
+   "source": "sfext:praeziser-schuss",
+   "target": "sf:praeziser-schuss-wurf:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss I"
+  },
+  {
+   "source": "attr:IN:17",
+   "target": "sf:praeziser-schuss-wurf:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 17"
+  },
+  {
+   "source": "sfext:praeziser-schuss",
+   "target": "sf:praeziser-schuss-wurf:3",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss II"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:praeziser-schuss-wurf:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "implicit": true
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:querschuss:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:querschuss:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:querschuss:1",
+   "target": "sf:querschuss:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Querschuss I"
+  },
+  {
+   "source": "attr:KK:17",
+   "target": "sf:querschuss:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 17"
+  },
+  {
+   "source": "sf:querschuss:2",
+   "target": "sf:querschuss:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Querschuss II"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:reissangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:riposte",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:rundumschlag:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:rundumschlag:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:rundumschlag:1",
+   "target": "sf:rundumschlag:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Rundumschlag I"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:scharfschuetze:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:scharfschuetze:1",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "attr:IN:17",
+   "target": "sf:scharfschuetze:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 17"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:2",
+   "target": "sf:scharfschuetze:2",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf II"
+  },
+  {
+   "source": "sf:scharfschuetze:1",
+   "target": "sf:scharfschuetze:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Scharfschütze I"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:schildschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:schildspalter",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sf:wuchtschlag:1",
+   "target": "sf:schildspalter",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wuchtschlag I"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:schnellladen-kampftechnik",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:schnellziehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:schwitzkasten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sf:haltegriff",
+   "target": "sf:schwitzkasten",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Haltegriff"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:spiessgespann",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:spiessgespann",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:sturmangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:vorstoss",
+   "target": "sf:sturmangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Vorstoß"
+  },
+  {
+   "source": "sf:wuchtschlag:1",
+   "target": "sf:sturmangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wuchtschlag I"
+  },
+  {
+   "source": "attr:MU:15",
+   "target": "sf:todesstoss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 15"
+  },
+  {
+   "source": "sf:praeziser-stich:3",
+   "target": "sf:todesstoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Stich III"
+  },
+  {
+   "source": "sf:vorstoss",
+   "target": "sf:todesstoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Vorstoß"
+  },
+  {
+   "source": "sf:lanzenangriff",
+   "target": "sf:turnierreiterei",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit Lanzenangriff"
+  },
+  {
+   "source": "skill:reiten:14",
+   "target": "sf:turnierreiterei",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten 14"
+  },
+  {
+   "source": "sfext:keine",
+   "target": "sf:umrennen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "keine"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:umwickeln",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "skill:tierkunde:8",
+   "target": "sf:ungeheuer-taktik-einzelne-spezies",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde 8"
+  },
+  {
+   "source": "skill:kriegskunst:8",
+   "target": "sf:ungeheuer-taktik-einzelne-spezies",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 8"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:unterlaufen:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:unterlaufen:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "sf:unterlaufen:1",
+   "target": "sf:unterlaufen:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Unterlaufen I"
+  },
+  {
+   "source": "sf:unterlaufen:1",
+   "target": "sf:verbessertes-unterlaufen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Unterlaufen I"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:verteidigungshaltung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sf:eisenhagel:1",
+   "target": "sf:verteilter-eisenhagel",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Eisenhagel I"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:vorstoss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:weitwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:weitwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:1",
+   "target": "sf:weitwurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:wirbelangriff:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:GE:17",
+   "target": "sf:wirbelangriff:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 17"
+  },
+  {
+   "source": "sf:wirbelangriff:1",
+   "target": "sf:wirbelangriff:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Wirbelangriff I"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:wuchtschlag:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:wuchtschlag:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:wuchtschlag:1",
+   "target": "sf:wuchtschlag:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Wuchtschlag I"
+  },
+  {
+   "source": "attr:KK:17",
+   "target": "sf:wuchtschlag:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 17"
+  },
+  {
+   "source": "sf:wuchtschlag:2",
+   "target": "sf:wuchtschlag:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Wuchtschlag II"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:wurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sf:haltegriff",
+   "target": "sf:wurf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Haltegriff"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:zu-fall-bringen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:ein-kampfstil-voraussetzungen-fuer-den-zweiten-kampfstil-muessen-erfuellt-sein",
+   "target": "sf:kampfstil-kombination",
+   "kind": "sf",
+   "mode": "and",
+   "label": "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein"
+  },
+  {
+   "source": "skill:koerperbeherrschung:4",
+   "target": "sf:verbessertes-ausweichen:1",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 4"
+  },
+  {
+   "source": "skill:koerperbeherrschung:8",
+   "target": "sf:verbessertes-ausweichen:2",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 8"
+  },
+  {
+   "source": "sf:verbessertes-ausweichen:1",
+   "target": "sf:verbessertes-ausweichen:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Verbessertes Ausweichen I"
+  },
+  {
+   "source": "skill:koerperbeherrschung:12",
+   "target": "sf:verbessertes-ausweichen:3",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 12"
+  },
+  {
+   "source": "sf:verbessertes-ausweichen:2",
+   "target": "sf:verbessertes-ausweichen:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Verbessertes Ausweichen II"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:zweihaendiger-reiterkampf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "skill:tierkunde:8",
+   "target": "sf:drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde 8"
+  },
+  {
+   "source": "skill:kriegskunst:8",
+   "target": "sf:drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 8"
+  },
+  {
+   "source": "attr:KO:14",
+   "target": "sf:eiserner-widerstand",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO 14"
+  },
+  {
+   "source": "sfext:passender-kampfstil",
+   "target": "sf:eiserner-widerstand",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampfstil"
+  },
+  {
+   "source": "skill:kriegskunst:10",
+   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 10"
+  },
+  {
+   "source": "sfext:sf-ungeheuer-taktik",
+   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Ungeheuer-Taktik"
+  },
+  {
+   "source": "sfext:passender-kampfstil",
+   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampfstil"
+  },
+  {
+   "source": "sf:ausfall",
+   "target": "sf:machtvoller-ausfall",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Ausfall"
+  },
+  {
+   "source": "sfext:passender-kampfstil",
+   "target": "sf:machtvoller-ausfall",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampfstil"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:achazschleicher-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:adersin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:adoru-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:adoru-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:al-drakorhim-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:alter-adersin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:amazonen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:animisten-stil-der-tapo-tikaute",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sfext:tradition-animisten",
+   "target": "sf:animisten-stil-der-tapo-tikaute",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Tradition (Animisten)"
+  },
+  {
+   "source": "sfext:bindung-der-waffe",
+   "target": "sf:animisten-stil-der-tapo-tikaute",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Bindung der Waffe"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:aranischer-sippenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:ardariten-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfdolche-und-wurfsterne-scheiben-ringe-ap-wert-10-abenteuerpunkte",
+   "target": "sf:ayshara-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfdolche und Wurfsterne/-scheiben/-ringe)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:keine",
+   "target": "sf:azilajid-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "keine"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:baburin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:balboram-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sf:beidhaendiger-kampf:1",
+   "target": "sf:balboram-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Beidhändiger Kampf I"
+  },
+  {
+   "source": "sfext:spezies-zwergkampftechniken-schilde-nur-brillantzwergischer-buckler",
+   "target": "sf:balboram-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ZwergKampftechniken: Schilde (nur brillantzwergischer Buckler)"
+  },
+  {
+   "source": "sfext:schwerter-nur-brillantzwergisches-kurzschwert-ap-wert-12-abenteuerpunkte",
+   "target": "sf:balboram-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter (nur brillantzwergisches Kurzschwert)AP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:baliho-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:baliho-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:bannstrahler-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:beni-uchak-ni-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:birkholt-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:bruthueter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:bruthueter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:spezies-achaz",
+   "target": "sf:bruthueter-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies Achaz"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:cendrasch-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:spezies-zwerg",
+   "target": "sf:cendrasch-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies Zwerg"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:cerrano-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:chaz-zchakrr-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:drohgebaerden",
+   "target": "sf:chaz-zchakrr-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Drohgebärden"
+  },
+  {
+   "source": "sfext:spezies-achaz",
+   "target": "sf:chaz-zchakrr-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies Achaz"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:comante-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:dajin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:dajin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:distelritter",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:dschungelschleicher-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:echsenreiter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:echsenreiter-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sf:berittener-flugkampf",
+   "target": "sf:echsenreiter-stil",
+   "kind": "sf",
+   "mode": "or",
+   "label": "Berittener Flugkampf"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:ederion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:ederion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "sfext:spezies-elfkampftechniken-alle-elfenwaffenap-wert-12-abenteuerpunkte",
+   "target": "sf:ederion-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ElfKampftechniken: alle ElfenwaffenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:efferdanez-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:eidechsenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:sf-einhaendiger-kampf",
+   "target": "sf:eidechsenkrieger-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Einhändiger Kampf"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:elenvina-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:anfuehrer",
+   "target": "sf:elenvina-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Anführer"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:endijian-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "skill:selbstbeherrschung:4",
+   "target": "sf:endijian-stil",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Selbstbeherrschung 4"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:eroscham-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:eslamsgrund-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:IN:13",
+   "target": "sf:eslamsgrund-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:fasarer-blutgruben-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:fasarer-blutgruben-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:fasarer-blutgruben-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:fedorino-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:ferdoker-lanzerinnen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:sf-lanzenangriff",
+   "target": "sf:ferdoker-lanzerinnen-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Lanzenangriff"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:festum-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:mu-13kampftechniken-fechtwaffen",
+   "target": "sf:gardisten-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "MU 13Kampftechniken: Fechtwaffen"
+  },
+  {
+   "source": "sfext:hiebwaffen",
+   "target": "sf:gardisten-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Hiebwaffen"
+  },
+  {
+   "source": "sfext:schilde",
+   "target": "sf:gardisten-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schilde"
+  },
+  {
+   "source": "sfext:schwerter",
+   "target": "sf:gardisten-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter"
+  },
+  {
+   "source": "sfext:stangenwaffenap-wert-8-abenteuerpunkte",
+   "target": "sf:gardisten-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "StangenwaffenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:gareth-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:lanzenangriffkampftechniken-lanzenap-wert-10-abenteuerpunkte",
+   "target": "sf:gareth-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "LanzenangriffKampftechniken: LanzenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:geisterkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:sf-tradition-animisten",
+   "target": "sf:geisterkrieger-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Tradition (Animisten)"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:gesichtslose-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:golgariten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:hand-borons-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:hardas-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:spezies-zwergkampftechniken-hiebwaffen",
+   "target": "sf:hardas-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ZwergKampftechniken: Hiebwaffen"
+  },
+  {
+   "source": "sfext:raufen",
+   "target": "sf:hardas-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Raufen"
+  },
+  {
+   "source": "sfext:zweihandhiebwaffen",
+   "target": "sf:hardas-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Zweihandhiebwaffen"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:havena-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:KL:12",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL 12"
+  },
+  {
+   "source": "sfext:sf-anfuehrer",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Anführer"
+  },
+  {
+   "source": "sfext:sf-formation",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Formation"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:hylailos-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:irbrasch-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "sfext:spezies-zwergkampftechniken-armbrueste-nur-ballaester",
+   "target": "sf:irbrasch-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ZwergKampftechniken: Armbrüste (nur Balläster"
+  },
+  {
+   "source": "sfext:eisenwalder-und-leichte-armbrust-ap-wert-12-abenteuerpunkte",
+   "target": "sf:irbrasch-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Eisenwalder und Leichte Armbrust)AP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:ishannah-al-kira-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:klingenfaengerkampftechniken-faecher",
+   "target": "sf:ishannah-al-kira-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit KlingenfängerKampftechniken: Fächer"
+  },
+  {
+   "source": "sfext:schwerterap-wert-15-abenteuerpunkte",
+   "target": "sf:ishannah-al-kira-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SchwerterAP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:jaeger-der-verfluchten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:klippag-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:leddici-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:mantikor-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:marwan-sahib-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:mengbilla-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-dolche",
+   "target": "sf:metessa-galora-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Dolche"
+  },
+  {
+   "source": "sfext:fechtwaffenap-wert-20-abenteuerpunkte",
+   "target": "sf:metessa-galora-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "FechtwaffenAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:methumis-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:KL:12",
+   "target": "sf:methumis-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL 12"
+  },
+  {
+   "source": "attr:GE:14",
+   "target": "sf:myrmidonen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 14"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:neersand-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:neersand-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "target": "sf:neersand-stil",
+   "kind": "sf",
+   "mode": "or",
+   "label": "KK 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:neetha-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:sf-berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "target": "sf:neetha-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:ff-13kampftechniken-boegenap-wert-12-abenteuerpunkte",
+   "target": "sf:odilmar-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "FF 13Kampftechniken: BögenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:olochtai-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:spezies-ork",
+   "target": "sf:olochtai-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies Ork"
+  },
+  {
+   "source": "sfext:wesenszug-olochtai",
+   "target": "sf:olochtai-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wesenszug Olochtai"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:oloranthe-della-cerrano-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:ottajasko-rekker-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:ottajasko-rekker-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-wurfwaffen-nur-wurfspeere",
+   "target": "sf:pelleas-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK 13Kampftechniken: Wurfwaffen (nur Wurfspeere)"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:plaenkler-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:provozieren",
+   "target": "sf:plaenkler-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Provozieren"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:prem-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "skill:koerperbeherrschung:4",
+   "target": "sf:prem-stil",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Körperbeherrschung 4"
+  },
+  {
+   "source": "skill:schwimmen:4",
+   "target": "sf:prem-stil",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Schwimmen 4"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:punin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:sf-berittener-kampf",
+   "target": "sf:punin-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Berittener Kampf"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:rabengarde-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:rahjakavalier-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:rhodenstein-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:ritter-des-alten-wegs-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:ritter-des-alten-wegs-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:ritter-des-neuen-pfades-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:berittener-kampfkampftechniken-alle-nahkampftechnikenap-wert-12-abenteuerpunkte",
+   "target": "sf:ritter-des-neuen-pfades-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener KampfKampftechniken: alle NahkampftechnikenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:rommilys-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:anfuehrerkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "target": "sf:rommilys-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "AnführerKampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:rondras-schutz-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:rondras-schutz-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:rondras-trutz-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-zweihandschwerter-nur-rondrakamm-ap-wert-10-abenteuerpunkte",
+   "target": "sf:rondras-trutz-stil",
+   "kind": "sf",
+   "mode": "or",
+   "label": "KK 13Kampftechniken: Zweihandschwerter (nur Rondrakamm)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:rosenritter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:in-13kampftechniken-alleap-wert-10-abenteuerpunkte",
+   "target": "sf:sappeur-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "IN 13Kampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:mu-13kampftechniken-fechtwaffen",
+   "target": "sf:sarvinio-della-monte-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "MU 13Kampftechniken: Fechtwaffen"
+  },
+  {
+   "source": "sfext:schilde",
+   "target": "sf:sarvinio-della-monte-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schilde"
+  },
+  {
+   "source": "sfext:schwerterap-wert-10-abenteuerpunkte",
+   "target": "sf:sarvinio-della-monte-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SchwerterAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-schwerter",
+   "target": "sf:scanlail-ni-uinin-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Schwerter"
+  },
+  {
+   "source": "sfext:schildeap-wert-12-abenteuerpunkte",
+   "target": "sf:scanlail-ni-uinin-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SchildeAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-alle-kampftechniken-ausser-lanzen-ap-wert-8-abenteuerpunkte",
+   "target": "sf:seekrieger-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: alle Kampftechniken (außer Lanzen)AP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:seenritter",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:seenritter",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:seesoldaten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:sefirasab-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:sefirasab-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-schleudern-nur-windhager-schleuder",
+   "target": "sf:sippenkrieger-stil-des-windhags",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Schleudern (nur Windhager Schleuder)"
+  },
+  {
+   "source": "sfext:stangenwaffen-nur-cruaghairm-und-spealleagh-ap-wert-15-abenteuerpunkte",
+   "target": "sf:sippenkrieger-stil-des-windhags",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Stangenwaffen (nur Cruaghairm und Spealleagh)AP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:sippenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:soeldner-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:soldaten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:sonnenlegion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:stammeskrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:drohgebaerden",
+   "target": "sf:stammeskrieger-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Drohgebärden"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-zweihandschwerterap-wert-15-abenteuerpunkteanmerkung-die-sf-binden-ist-anwendbar",
+   "target": "sf:tannhaus-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: ZweihandschwerterAP-Wert: 15 AbenteuerpunkteAnmerkung: Die SF Binden ist anwendbar"
+  },
+  {
+   "source": "sfext:auch-wenn-sie-ueblicherweise-nicht-mit-der-kampftechnik-zweihandschwerter-eingesetzt-werden-kann",
+   "target": "sf:tannhaus-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "auch wenn sie üblicherweise nicht mit der Kampftechnik Zweihandschwerter eingesetzt werden kann."
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:tarisharim-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-hiebwaffen",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK 13Kampftechniken: Hiebwaffen"
+  },
+  {
+   "source": "sfext:schilde",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schilde"
+  },
+  {
+   "source": "sfext:schwerter",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter"
+  },
+  {
+   "source": "sfext:wurfwaffen",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wurfwaffen"
+  },
+  {
+   "source": "sfext:zweihandhiebwaffen",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Zweihandhiebwaffen"
+  },
+  {
+   "source": "sfext:zweihandschwerterap-wert-12-abenteuerpunkte",
+   "target": "sf:thorwal-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "ZweihandschwerterAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:tierkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:tierkrieger-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:tradition-animisten-in-der-auspraegung-tierkrieger",
+   "target": "sf:tierkrieger-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Tradition (Animisten in der Ausprägung Tierkrieger)"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-schilde",
+   "target": "sf:tulamidischer-balayan-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Schilde"
+  },
+  {
+   "source": "sfext:schwerter",
+   "target": "sf:tulamidischer-balayan-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter"
+  },
+  {
+   "source": "sfext:stangenwaffenap-wert-12-abenteuerpunkte",
+   "target": "sf:tulamidischer-balayan-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "StangenwaffenAP-Wert: 12 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:valaria-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:valaria-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "sfext:spezies-elfkampftechniken-boegen-nur-elfenbogen-ap-wert-15-abenteuerpunkte",
+   "target": "sf:valaria-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ElfKampftechniken: Bögen (nur Elfenbogen)AP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-armbrueste",
+   "target": "sf:vinsalt-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Armbrüste"
+  },
+  {
+   "source": "sfext:fechtwaffen",
+   "target": "sf:vinsalt-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Fechtwaffen"
+  },
+  {
+   "source": "sfext:zweihaenderap-wert-20-abenteuerpunkte",
+   "target": "sf:vinsalt-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "ZweihänderAP-Wert: 20 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:waldritter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:waldritter-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sfext:ge-13kampftechniken-schilde",
+   "target": "sf:winhall-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "GE 13Kampftechniken: Schilde"
+  },
+  {
+   "source": "sfext:schwerter",
+   "target": "sf:winhall-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schwerter"
+  },
+  {
+   "source": "sfext:ff-13kampftechniken-wurfwaffen-nur-wurfaexte-ap-wert-10-abenteuerpunkte",
+   "target": "sf:wulfgar-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "FF 13Kampftechniken: Wurfwaffen (nur Wurfäxte)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:xorlosch-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:spezies-zwergkampftechniken-alleap-wert-10-abenteuerpunkte",
+   "target": "sf:xorlosch-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies ZwergKampftechniken: alleAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:yppolitaner-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:zholochai-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:spezies-ork",
+   "target": "sf:zholochai-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Spezies Ork"
+  },
+  {
+   "source": "sfext:wesenszug-zholochai",
+   "target": "sf:zholochai-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wesenszug Zholochai"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:bornlaendisches-raufen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:bornlaendisches-raufen",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-raufenap-wert-15-abenteuerpunkte",
+   "target": "sf:boxer-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 15 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:keinekampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "target": "sf:garether-gossen-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "keineKampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:gladiatoren-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:gladiatoren-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:hammerfaust-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:hruruzat-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-raufenap-wert-8-abenteuerpunkte",
+   "target": "sf:mercenario-stil",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 8 Abenteuerpunkte"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:phexcaer-gossen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-alle-nur-improvisierte-waffen-ap-wert-10-abenteuerpunkte",
+   "target": "sf:phexcaer-gossen-stil",
+   "kind": "sf",
+   "mode": "or",
+   "label": "KK 13Kampftechniken: alle (nur improvisierte Waffen)AP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:in-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "target": "sf:unauer-schule",
+   "kind": "sf",
+   "mode": "and",
+   "label": "IN 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:kk-13kampftechniken-raufenap-wert-10-abenteuerpunkte",
+   "target": "sf:zyklopaeisches-ringen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "KK 13Kampftechniken: RaufenAP-Wert: 10 Abenteuerpunkte"
+  },
+  {
+   "source": "sfext:sf-praeziser-schuss-wurf",
+   "target": "sf:betaeubendes-geschoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "sfext:passende-kampfstil-sf",
+   "target": "sf:betaeubendes-geschoss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstil-SF"
+  },
+  {
+   "source": "sf:lanzenangriff",
+   "target": "sf:durchbohrung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Lanzenangriff"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:durchbohrung",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "attr:MU:13",
+   "target": "sf:berserkerangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU 13"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:berserkerangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:aufmerksamkeit",
+   "target": "sf:formationsattacke",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Aufmerksamkeit"
+  },
+  {
+   "source": "sfext:passender-kampfstil",
+   "target": "sf:formationsattacke",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampfstil"
+  },
+  {
+   "source": "sf:aufmerksamkeit",
+   "target": "sf:formationsparade",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Aufmerksamkeit"
+  },
+  {
+   "source": "sfext:passender-kampfstil",
+   "target": "sf:formationsparade",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampfstil"
+  },
+  {
+   "source": "skill:mechanik:4",
+   "target": "sf:geschuetze-bedienen",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Mechanik 4"
+  },
+  {
+   "source": "attr:FF:13",
+   "target": "sf:kettenkugelkampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:kettenkugelkampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:kettenkugelkampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "sfext:halbes-jahr-lang-regelmaessig-mit-kettenkugel-geuebt",
+   "target": "sf:kettenkugelkampf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "halbes Jahr lang regelmäßig mit Kettenkugel geübt"
+  },
+  {
+   "source": "skill:kriegskunst:4",
+   "target": "sf:schildwall",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 4"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:betaeubungswurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:blindkampf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "skill:sinnesschaerfe:8",
+   "target": "sf:blindkampf:1",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Sinnesschärfe 8"
+  },
+  {
+   "source": "attr:IN:17",
+   "target": "sf:blindkampf:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 17"
+  },
+  {
+   "source": "skill:sinnesschaerfe:12",
+   "target": "sf:blindkampf:2",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Sinnesschärfe 12"
+  },
+  {
+   "source": "sf:blindkampf:1",
+   "target": "sf:blindkampf:2",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Blindkampf I"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:harpunieren",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sfext:sf-ungeheuer-taktik-gleiche-spezies",
+   "target": "sf:ungeheuer-schlaechter-einzelne-spezies",
+   "kind": "sf",
+   "mode": "and",
+   "label": "SF Ungeheuer-Taktik (gleiche Spezies)"
+  },
+  {
+   "source": "attr:GE:15",
+   "target": "sf:zweihandwaffen-doppelschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:zweihandwaffen-doppelschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:zweihandwaffen-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:zweihandwaffen-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 15"
+  },
+  {
+   "source": "sf:berittener-kampf",
+   "target": "sf:sprung-vom-reittier",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Berittener Kampf"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:sprung-vom-reittier",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
+  },
+  {
+   "source": "skill:kriegskunst:8",
+   "target": "sf:taktische-befehle",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst 8"
+  },
+  {
+   "source": "sfext:anfuehrer",
+   "target": "sf:taktische-befehle",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Anführer"
+  },
+  {
+   "source": "sfext:passender-kampf",
+   "target": "sf:taktische-befehle",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passender Kampf-"
+  },
+  {
+   "source": "sfext:talentstilsonderfertigkeit",
+   "target": "sf:taktische-befehle",
+   "kind": "sf",
+   "mode": "or",
+   "label": "Talentstilsonderfertigkeit"
+  }
+ ]
+}

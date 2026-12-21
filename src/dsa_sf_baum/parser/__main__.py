@@ -362,6 +362,41 @@ def main() -> None:
                         edges.append({"source": source_id, "target": target_id,
                                       "kind": "enables", "mode": "and", "label": label})
 
+    # Generic style placeholders (e.g. "passende Kampfstilsonderfertigkeit")
+    # are redundant where a concrete "enables" edge from a fighting style
+    # already exists. Drop those edges, keep the others and note them in the
+    # review list so no information is silently lost.
+    enables_targets = {e["target"] for e in edges if e["kind"] == "enables"}
+
+    def is_generic_style_placeholder(node_id: str) -> bool:
+        node = nodes.get(node_id)
+        if not node or node["type"] != "external":
+            return False
+        label = node["label"].lower()
+        return ("kampfstil" in label or "kampf-" in label) and (
+            "passend" in label or "ein kampfstil" in label
+        )
+
+    kept_edges = []
+    for edge in edges:
+        source = edge["source"]
+        if is_generic_style_placeholder(source):
+            if edge["target"] in enables_targets:
+                continue  # redundant: a concrete style link already exists
+            review.append(
+                f"Generic style prerequisite without concrete style link: "
+                f"'{nodes[source]['label']}' -> {nodes[edge['target']]['label']}"
+            )
+        kept_edges.append(edge)
+    edges = kept_edges
+
+    connected = {e["source"] for e in edges} | {e["target"] for e in edges}
+    nodes = {
+        node_id: node
+        for node_id, node in nodes.items()
+        if not (is_generic_style_placeholder(node_id) and node_id not in connected)
+    }
+
     graph = {
         "meta": {
             "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",

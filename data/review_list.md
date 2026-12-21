@@ -9,3 +9,5 @@ Items not processed automatically:
 - Ambiguous stage reference without stage number: 'Ausfall' (on ausfall)
 - Extended ability target not in crawled pages: 'Angetäuschter Angriff' (https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html)
 - Extended ability target not in crawled pages: 'Drehschlag' (https://dsa.ulisses-regelwiki.de/drehschlag.html)
+- Generic style prerequisite without concrete style link: 'passende Kampfstilsonderfertigkeit' -> Geschickter Wurf
+- Generic style prerequisite without concrete style link: 'ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein' -> Kampfstil-Kombination

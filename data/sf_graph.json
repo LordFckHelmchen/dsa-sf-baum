@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 400,
-  "edges": 845
+  "nodes": 396,
+  "edges": 771
  },
  "nodes": [
   {
@@ -2728,32 +2728,8 @@
    "external": true
   },
   {
-   "id": "sfext:passende-kampfstil",
-   "label": "passende Kampfstil-",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:passende-kampfstil-sf",
-   "label": "passende Kampfstil-SF",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:passende-kampfstilsonderfertigkeit",
    "label": "passende Kampfstilsonderfertigkeit",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:passender-kampf",
-   "label": "passender Kampf-",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:passender-kampfstil",
-   "label": "passender Kampfstil",
    "type": "external",
    "external": true
   },
@@ -3020,25 +2996,11 @@
    "label": "Zu Fall bringen"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:aufspiessen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:binden",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:binden",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:berittener-kampf",
@@ -3048,25 +3010,11 @@
    "label": "Berittener Kampf"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:breschenangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "skill:fahrzeuge:10",
    "target": "sf:fahrender-schuetze",
    "kind": "skill",
    "mode": "and",
    "label": "Fahrzeuge 10"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:fahrender-schuetze",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:berittener-kampf",
@@ -3083,13 +3031,6 @@
    "label": "Lanzenangriff"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:frontalangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:IN:15",
    "target": "sf:angriff-nach-hinten",
    "kind": "attribute",
@@ -3104,25 +3045,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:finte",
    "target": "sf:antaeuschen",
    "kind": "sf",
    "mode": "and",
    "label": "Finte I/II/III (je nach Antäuschen-Stufe)"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:antaeuschen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:KK:13",
@@ -3146,25 +3073,11 @@
    "label": "Wuchtschlag I"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:aufliegende-klinge",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "skill:tierkunde:6",
    "target": "sf:blattschuss",
    "kind": "skill",
    "mode": "and",
    "label": "Tierkunde 6"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:blattschuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:GE:13",
@@ -3174,25 +3087,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:blitzreflexe",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:IN:15",
    "target": "sf:defensives-verhalten",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:defensives-verhalten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:drachenkampf-taktik",
@@ -3209,13 +3108,6 @@
    "label": "Spießgespann"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:drachentod",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:KK:15",
    "target": "sf:drehwurf",
    "kind": "attribute",
@@ -3230,13 +3122,6 @@
    "label": "Präzisen Schuss/Wurf I"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:drehwurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:eisenfaust",
    "kind": "attribute",
@@ -3249,13 +3134,6 @@
    "kind": "attribute",
    "mode": "or",
    "label": "KK 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:eisenfaust",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "skill:tierkunde:10",
@@ -3279,25 +3157,11 @@
    "label": "Drachenkampf-Taktik"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:erweiterte-drachenkampf-taktik",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:IN:15",
    "target": "sf:extremschuss",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:extremschuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:FF:13",
@@ -3308,28 +3172,7 @@
   },
   {
    "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:fixierungsschuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
    "target": "sf:geschickter-wurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:haltegriff-brechen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:handkantenschlag",
    "kind": "sf",
    "mode": "and",
    "label": "passende Kampfstilsonderfertigkeit"
@@ -3349,25 +3192,11 @@
    "label": "Präziser Schuss/Wurf I"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:machtvoller-kernschuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:sturmangriff",
    "target": "sf:machtvoller-sturmangriff",
    "kind": "sf",
    "mode": "and",
    "label": "Sturmangriff"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:machtvoller-sturmangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:wirbelangriff",
@@ -3377,39 +3206,11 @@
    "label": "Wirbelangriff"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:machtvoller-wirbelangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:meister-elfischer-waffen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:meister-zwergischer-waffen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:wurf",
    "target": "sf:meisterlicher-wurf",
    "kind": "sf",
    "mode": "and",
    "label": "Wurf"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:meisterlicher-wurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:turnierreiterei",
@@ -3419,13 +3220,6 @@
    "label": "Turnierreiterei"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:meisterlicher-turnierreiter",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:umrennen",
    "target": "sf:meisterliches-umrennen",
    "kind": "sf",
@@ -3433,25 +3227,11 @@
    "label": "Umrennen"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:meisterliches-umrennen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:miese-tricks",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:miese-tricks",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:IN:13",
@@ -3468,25 +3248,11 @@
    "label": "Schnellladen (der jeweiligen Kampftechnik)"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:nachladespezialist-kampftechnik",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:nervoes-machen",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:nervoes-machen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:MU:15",
@@ -3496,32 +3262,11 @@
    "label": "MU 15"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:offensives-verhalten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:reizen",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:reizen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:riskanter-schuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:FF:13",
@@ -3531,25 +3276,11 @@
    "label": "FF 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:rueckendeckung",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:schmerzwut",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:schmerzwut",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:KK:15",
@@ -3566,25 +3297,11 @@
    "label": "Präziser Schuss/Wurf II"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:sprungwurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "skill:kriegskunst:6",
    "target": "sf:taktik-durchbrechen",
    "kind": "skill",
    "mode": "and",
    "label": "Kriegskunst 6"
-  },
-  {
-   "source": "sfext:passende-kampfstil",
-   "target": "sf:taktik-durchbrechen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstil-"
   },
   {
    "source": "sfext:talentstilsonderfertigkeit",
@@ -3594,25 +3311,11 @@
    "label": "Talentstilsonderfertigkeit"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:tiefe-wunde",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:aufmerksamkeit",
    "target": "sf:verbesserte-aufmerksamkeit",
    "kind": "sf",
    "mode": "and",
    "label": "Aufmerksamkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:verbesserte-aufmerksamkeit",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:betaeubungsschlag",
@@ -3622,13 +3325,6 @@
    "label": "Betäubungsschlag"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:verbesserter-betaeubungsschlag",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:doppelangriff",
    "target": "sf:verbesserter-doppelangriff",
    "kind": "sf",
@@ -3636,25 +3332,11 @@
    "label": "Doppelangriff"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:verbesserter-doppelangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:schwitzkasten",
    "target": "sf:verbesserter-schwitzkasten",
    "kind": "sf",
    "mode": "and",
    "label": "Schwitzkasten"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:verbesserter-schwitzkasten",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "skill:verbergen:6",
@@ -3685,39 +3367,11 @@
    "label": "Berittener Kampf"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:fussfeger",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:fussfeger",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:hohe-klinge",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:kopfstoss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:KK:15",
@@ -3734,13 +3388,6 @@
    "label": "Rundumschlag I"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:lanzenangriff",
    "target": "sf:maechtiger-lanzenangriff",
    "kind": "sf",
@@ -3748,32 +3395,11 @@
    "label": "Lanzenangriff"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:maechtiger-lanzenangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:schilddeckung",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:schildstoss",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:schildstoss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:KK:13",
@@ -3783,53 +3409,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:schwinger",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:GE:15",
    "target": "sf:sprungangriff",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:sprungangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:sprungtritt",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:tiefschlag",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:tod-von-links",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:GE:15",
@@ -3839,25 +3423,11 @@
    "label": "GE 15"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:vollkommener-beschuetzer",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "attr:GE:15",
    "target": "sf:vorbeiziehen",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:vorbeiziehen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sf:schwitzkasten",
@@ -3867,32 +3437,11 @@
    "label": "Schwitzkasten"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:wuergegriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sfext:kk15",
    "target": "sf:waffenwurf",
    "kind": "sf",
    "mode": "and",
    "label": "KK15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:waffenwurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:weiter-schwung",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:GE:15",
@@ -3909,13 +3458,6 @@
    "label": "KK15"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:windmuehle",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sfext:kk15",
    "target": "sf:wuchtiger-wurf",
    "kind": "sf",
@@ -3923,25 +3465,11 @@
    "label": "KK15"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sfext:kk15",
    "target": "sf:zertruemmern",
    "kind": "sf",
    "mode": "and",
    "label": "KK15"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:zertruemmern",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
@@ -5253,13 +4781,6 @@
    "label": "KO 14"
   },
   {
-   "source": "sfext:passender-kampfstil",
-   "target": "sf:eiserner-widerstand",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampfstil"
-  },
-  {
    "source": "skill:kriegskunst:10",
    "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
    "kind": "skill",
@@ -5274,25 +4795,11 @@
    "label": "SF Ungeheuer-Taktik"
   },
   {
-   "source": "sfext:passender-kampfstil",
-   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampfstil"
-  },
-  {
    "source": "sf:ausfall",
    "target": "sf:machtvoller-ausfall",
    "kind": "sf",
    "mode": "and",
    "label": "Ausfall"
-  },
-  {
-   "source": "sfext:passender-kampfstil",
-   "target": "sf:machtvoller-ausfall",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampfstil"
   },
   {
    "source": "attr:GE:13",
@@ -8676,25 +8183,11 @@
    "label": "SF Präziser Schuss/Wurf I"
   },
   {
-   "source": "sfext:passende-kampfstil-sf",
-   "target": "sf:betaeubendes-geschoss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstil-SF"
-  },
-  {
    "source": "sf:lanzenangriff",
    "target": "sf:durchbohrung",
    "kind": "sf",
    "mode": "and",
    "label": "Lanzenangriff"
-  },
-  {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:durchbohrung",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "attr:MU:13",
@@ -8704,13 +8197,6 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:berserkerangriff",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "sf:aufmerksamkeit",
    "target": "sf:formationsattacke",
    "kind": "sf",
@@ -8718,25 +8204,11 @@
    "label": "Aufmerksamkeit"
   },
   {
-   "source": "sfext:passender-kampfstil",
-   "target": "sf:formationsattacke",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampfstil"
-  },
-  {
    "source": "sf:aufmerksamkeit",
    "target": "sf:formationsparade",
    "kind": "sf",
    "mode": "and",
    "label": "Aufmerksamkeit"
-  },
-  {
-   "source": "sfext:passender-kampfstil",
-   "target": "sf:formationsparade",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampfstil"
   },
   {
    "source": "skill:mechanik:4",
@@ -8872,13 +8344,6 @@
    "label": "Berittener Kampf"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:sprung-vom-reittier",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
-  },
-  {
    "source": "skill:kriegskunst:8",
    "target": "sf:taktische-befehle",
    "kind": "skill",
@@ -8891,13 +8356,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Anführer"
-  },
-  {
-   "source": "sfext:passender-kampf",
-   "target": "sf:taktische-befehle",
-   "kind": "sf",
-   "mode": "and",
-   "label": "passender Kampf-"
   },
   {
    "source": "sfext:talentstilsonderfertigkeit",

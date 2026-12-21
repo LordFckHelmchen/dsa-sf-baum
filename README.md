@@ -20,7 +20,7 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
    - Attributes & skills (e.g. `GE ≥13`, `Körperbeherrschung ≥4`)
    - OR links (e.g. `GE 15 oder KK 15`)
    - Unresolvable or ambiguous texts end up in the review list
-3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, filter field and a static list as no-JS fallback.
+3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, live search that jumps to matches, selection highlighting of direct neighbors, a force/hierarchical layout toggle (attributes always at the top) and a static list as no-JS fallback.
 
 See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).
 

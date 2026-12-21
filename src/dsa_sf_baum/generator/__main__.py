@@ -15,7 +15,7 @@ GRAPH_IN = ROOT / "data" / "sf_graph.json"
 D3_PATH = ROOT / "vendor" / "d3.min.js"
 OUT = ROOT / "dist" / "sf-baum.html"
 
-TEMPLATE = """<!DOCTYPE html>
+TEMPLATE = r"""<!DOCTYPE html>
 <html lang="de">
 <head>
 <meta charset="utf-8">
@@ -32,6 +32,7 @@ TEMPLATE = """<!DOCTYPE html>
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
   #toolbar { padding: 8px 16px; background: #1d232a; display: flex; gap: 12px; align-items: center; }
   #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 280px; }
+  #layout-toggle { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
   #graph { width: 100%; height: calc(100vh - 190px); background: #14181d; }
   #details { position: fixed; right: 12px; top: 130px; width: 320px; max-height: 70vh; overflow: auto;
              background: #1d232a; border: 1px solid #2c353f; border-radius: 8px; padding: 12px; font-size: 13px; display: none; }
@@ -44,6 +45,9 @@ TEMPLATE = """<!DOCTYPE html>
   .link { stroke: #3a4653; stroke-opacity: 0.7; }
   .link.implicit { stroke-dasharray: 4 3; }
   .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
+  .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
+  .link.dim { stroke-opacity: 0.08; }
+  .link.hl { stroke: #4f9cf9; stroke-opacity: 1; stroke-width: 2px; }
   .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
   #fallback { padding: 16px; font-size: 13px; }
   #fallback li { margin-bottom: 4px; }
@@ -61,7 +65,8 @@ TEMPLATE = """<!DOCTYPE html>
   </div>
 </header>
 <div id="toolbar">
-  <input id="search" type="text" placeholder="Sonderfertigkeit filtern … (Enter: hervorheben, Esc: zurücksetzen)">
+  <button id="layout-toggle">Layout: Force</button>
+  <input id="search" type="text" placeholder="Sonderfertigkeit filtern … (live springen, Enter: weitere Treffer, Esc: zurücksetzen)">
   <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative.</span>
 </div>
 <svg id="graph"></svg>
@@ -75,7 +80,8 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
-svg.call(d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform)));
+const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform));
+svg.call(zoom);
 
 const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
 const links = GRAPH.edges.map(d => Object.assign({}, d));
@@ -95,12 +101,93 @@ node.append("title").text(d => d.label);
 const label = container.append("g").selectAll("text").data(nodes).join("text")
   .attr("class", "label").text(d => d.label);
 
-node.on("click", (event, d) => showDetails(d));
-simulation.on("tick", () => {
+const adj = new Map();
+GRAPH.edges.forEach(e => {
+  if (!adj.has(e.source)) adj.set(e.source, new Set());
+  if (!adj.has(e.target)) adj.set(e.target, new Set());
+  adj.get(e.source).add(e.target);
+  adj.get(e.target).add(e.source);
+});
+let selectedId = null;
+
+function applyStyles() {
+  const rel = selectedId ? new Set([selectedId, ...(adj.get(selectedId) || [])]) : null;
+  const dimNode = n => (rel && !rel.has(n.id)) || (searchMatches && !searchMatches.has(n.id));
+  node.classed("dim", dimNode).classed("selected", n => n.id === selectedId);
+  label.classed("dim", dimNode);
+  link.classed("dim", l => rel && l.source.id !== selectedId && l.target.id !== selectedId)
+      .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId));
+}
+
+node.on("click", (event, d) => {
+  event.stopPropagation();
+  selectedId = selectedId === d.id ? null : d.id;
+  applyStyles();
+  showDetails(d);
+});
+svg.on("click", () => { selectedId = null; applyStyles(); });
+function updatePositions() {
   link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
       .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
   node.attr("cx", d => d.x).attr("cy", d => d.y);
   label.attr("x", d => d.x).attr("y", d => d.y - 12);
+}
+simulation.on("tick", updatePositions);
+
+// Hierarchical layout: layers by node type, attributes always at the top
+function layerOf(d) {
+  if (d.type === "attribute") return 0;
+  if (d.type === "skill") return 1;
+  if (d.type === "external") return 5;
+  const match = d.id.match(/:(\d+)$/);
+  const stage = match ? parseInt(match[1], 10) : 1;
+  return 1 + stage;
+}
+
+const ROW_SIZE = 14, ROW_H = 64, LAYER_PAD = 36, TOP = 50;
+
+function applyHierarchical() {
+  const byLayer = new Map();
+  nodes.forEach(n => {
+    const layer = layerOf(n);
+    if (!byLayer.has(layer)) byLayer.set(layer, []);
+    byLayer.get(layer).push(n);
+  });
+  let y = TOP;
+  [...byLayer.keys()].sort((a, b) => a - b).forEach(layer => {
+    const list = byLayer.get(layer).sort((a, b) => a.label.localeCompare(b.label));
+    const rows = Math.ceil(list.length / ROW_SIZE);
+    list.forEach((n, i) => {
+      const row = Math.floor(i / ROW_SIZE);
+      const col = i % ROW_SIZE;
+      const inRow = Math.min(ROW_SIZE, list.length - row * ROW_SIZE);
+      n.x = (col + 1) * (width / (inRow + 1));
+      n.y = y + row * ROW_H + ROW_H / 2;
+    });
+    y += rows * ROW_H + LAYER_PAD;
+  });
+  updatePositions();
+  const scale = Math.min(1, height / y);
+  svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
+}
+
+let layoutMode = "force";
+
+function setLayout(mode) {
+  layoutMode = mode;
+  document.getElementById("layout-toggle").textContent =
+    "Layout: " + (mode === "force" ? "Force" : "Hierarchisch");
+  if (mode === "hierarchical") {
+    simulation.stop();
+    applyHierarchical();
+  } else {
+    simulation.alpha(0.6).restart();
+  }
+  applyStyles();
+}
+
+document.getElementById("layout-toggle").addEventListener("click", () => {
+  setLayout(layoutMode === "force" ? "hierarchical" : "force");
 });
 
 function prerequisitesOf(id) {
@@ -124,21 +211,41 @@ function showDetails(d) {
   panel.style.display = "block";
 }
 
-document.getElementById("search").addEventListener("keydown", (event) => {
-  const query = event.target.value.trim().toLowerCase();
-  if (event.key === "Escape") { event.target.value = ""; queryReset(); return; }
-  if (event.key !== "Enter" || !query) return;
-  const matches = nodes.filter(n => n.label.toLowerCase().includes(query));
-  node.classed("dim", n => !matches.includes(n));
-  label.classed("dim", n => !matches.includes(n));
-  if (matches.length) {
-    const target = matches[0];
-    svg.transition().call(d3.zoom().transform, d3.zoomIdentity
-      .translate(width / 2, height / 2).scale(1.5).translate(-target.x, -target.y));
+const searchInput = document.getElementById("search");
+let currentMatches = [];
+let matchIndex = 0;
+let searchMatches = null;
+
+function jumpTo(n) {
+  svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity
+    .translate(width / 2, height / 2).scale(1.5).translate(-n.x, -n.y));
+}
+
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.trim().toLowerCase();
+  matchIndex = 0;
+  if (!query) { searchMatches = null; currentMatches = []; applyStyles(); return; }
+  currentMatches = nodes.filter(n => n.label.toLowerCase().includes(query));
+  searchMatches = new Set(currentMatches.map(n => n.id));
+  applyStyles();
+  if (currentMatches.length) jumpTo(currentMatches[0]);
+});
+
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    searchInput.value = "";
+    searchMatches = null;
+    currentMatches = [];
+    applyStyles();
+    return;
+  }
+  if (event.key === "Enter" && currentMatches.length) {
+    matchIndex = (matchIndex + 1) % currentMatches.length;
+    const target = currentMatches[matchIndex];
+    jumpTo(target);
     showDetails(target);
   }
 });
-function queryReset() { node.classed("dim", false); label.classed("dim", false); }
 
 document.getElementById("stats").textContent =
   GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";

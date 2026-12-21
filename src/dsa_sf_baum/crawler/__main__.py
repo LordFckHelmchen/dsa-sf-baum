@@ -16,9 +16,11 @@ from collections import deque
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
 from pathlib import Path
 
+from dsa_sf_baum.paths import find_root
+
 BASE = "https://dsa.ulisses-regelwiki.de"
 HOST = "dsa.ulisses-regelwiki.de"
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = find_root()
 RAW_DIR = ROOT / "data" / "raw"
 MANIFEST = ROOT / "data" / "pages.json"
 UNCLASSIFIED = ROOT / "data" / "unclassified.json"

@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Rohe Crawl-Daten (werden nicht versioniert)
+data/raw/
+
+# Generator-Output
+dist/
+
+# OS
+.DS_Store

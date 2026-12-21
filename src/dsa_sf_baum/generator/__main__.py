@@ -75,7 +75,8 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
-svg.call(d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform)));
+const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform));
+svg.call(zoom);
 
 const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
 const links = GRAPH.edges.map(d => Object.assign({}, d));
@@ -124,21 +125,46 @@ function showDetails(d) {
   panel.style.display = "block";
 }
 
-document.getElementById("search").addEventListener("keydown", (event) => {
-  const query = event.target.value.trim().toLowerCase();
-  if (event.key === "Escape") { event.target.value = ""; queryReset(); return; }
-  if (event.key !== "Enter" || !query) return;
-  const matches = nodes.filter(n => n.label.toLowerCase().includes(query));
-  node.classed("dim", n => !matches.includes(n));
-  label.classed("dim", n => !matches.includes(n));
-  if (matches.length) {
-    const target = matches[0];
-    svg.transition().call(d3.zoom().transform, d3.zoomIdentity
-      .translate(width / 2, height / 2).scale(1.5).translate(-target.x, -target.y));
+const searchInput = document.getElementById("search");
+let currentMatches = [];
+let matchIndex = 0;
+let searchMatches = null;
+
+function jumpTo(n) {
+  svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity
+    .translate(width / 2, height / 2).scale(1.5).translate(-n.x, -n.y));
+}
+
+function applySearchStyles() {
+  node.classed("dim", n => searchMatches && !searchMatches.has(n.id));
+  label.classed("dim", n => searchMatches && !searchMatches.has(n.id));
+}
+
+searchInput.addEventListener("input", () => {
+  const query = searchInput.value.trim().toLowerCase();
+  matchIndex = 0;
+  if (!query) { searchMatches = null; currentMatches = []; applySearchStyles(); return; }
+  currentMatches = nodes.filter(n => n.label.toLowerCase().includes(query));
+  searchMatches = new Set(currentMatches.map(n => n.id));
+  applySearchStyles();
+  if (currentMatches.length) jumpTo(currentMatches[0]);
+});
+
+searchInput.addEventListener("keydown", (event) => {
+  if (event.key === "Escape") {
+    searchInput.value = "";
+    searchMatches = null;
+    currentMatches = [];
+    applySearchStyles();
+    return;
+  }
+  if (event.key === "Enter" && currentMatches.length) {
+    matchIndex = (matchIndex + 1) % currentMatches.length;
+    const target = currentMatches[matchIndex];
+    jumpTo(target);
     showDetails(target);
   }
 });
-function queryReset() { node.classed("dim", false); label.classed("dim", false); }
 
 document.getElementById("stats").textContent =
   GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";

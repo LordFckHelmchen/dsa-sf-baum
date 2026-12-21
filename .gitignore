@@ -1,13 +1,14 @@
 # Python
 __pycache__/
 *.pyc
+*.egg-info/
 .venv/
 venv/
 
-# Rohe Crawl-Daten (werden nicht versioniert)
+# Raw crawl data (not versioned)
 data/raw/
 
-# Generator-Output
+# Generator output
 dist/
 
 # OS

@@ -1,0 +1,236 @@
+"""Crawls the DSA rule wiki overview pages and all linked special ability detail pages.
+
+Usage: python -m crawler
+Result: data/raw/*.html (raw pages, not versioned) and data/pages.json (manifest)
+Resumable: pages already present in the manifest are reused; list pages are always
+re-read from disk so missing detail pages are queued again after an interrupted run.
+"""
+
+import json
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+from collections import deque
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from pathlib import Path
+
+BASE = "https://dsa.ulisses-regelwiki.de"
+HOST = "dsa.ulisses-regelwiki.de"
+ROOT = Path(__file__).resolve().parents[2]
+RAW_DIR = ROOT / "data" / "raw"
+MANIFEST = ROOT / "data" / "pages.json"
+UNCLASSIFIED = ROOT / "data" / "unclassified.json"
+WORKERS = 4
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+}
+
+START_PAGES = [
+    "/sf_kampfsonderfertigkeiten.html",
+    "/SF_Kampfstilsonderfertigkeiten.html",
+    "/SF_Erweitertekampfstilsonderfertigkeiten.html",
+]
+
+# Pages that link to further lists and therefore keep the crawl going
+LIST_PATTERNS = [
+    re.compile(r"^/sf_kampfsonderfertigkeiten\.html$"),
+    re.compile(r"^/SF_Kampfstilsonderfertigkeiten\.html$"),
+    re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten\.html$"),
+    re.compile(r"^/SF_Kampfstilsonderfertigkeiten/(bewaffnete|unbewaffnete)-kampfstile\.html$"),
+    re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten\.html$"),
+    re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-[a-z-]+\.html$"),
+]
+
+# Pages that describe a single special ability (stored as detail pages)
+DETAIL_PATTERNS = [
+    re.compile(r"^/(KSF|KSDF|eKSF|EKS|ESF|ESK|KFS)_", re.IGNORECASE),
+    re.compile(r"^/SF_DrachenkampfTaktik\.html$"),
+    re.compile(r"^/sf_kampfsonderfertigkeiten/.+\.html$"),
+    re.compile(r"^/SF_Kampfstilsonderfertigkeiten/(bewaffnete|unbewaffnete)-kampfstile/.+\.html$"),
+    re.compile(r"^/geschuetze-bedienen\.html$"),
+]
+
+# Navigation and footer pages that are ignored
+NAV_PAGES = {
+    "regeln.html", "spezies.html", "kulturen.html", "professionen.html",
+    "sonderfertigkeiten.html", "vor-und-nachteile.html", "magie.html",
+    "goetterwirken.html", "ruestkammer.html", "bestiarium.html", "herbarium.html",
+    "GifteundKrankheiten.html", "WdV18.html", "frefre.html", "kontakt.html",
+    "impressum.html", "datenschutzerklaerung.html", "index.html", "kampftechnik.html", "",
+}
+
+# Detail pages with plain names (no known prefix) linked from the extended ability lists.
+# Links like anETAeuschter-angriff.html or drehschalg.html are broken in the wiki itself
+# and therefore intentionally not listed here.
+EXTRA_DETAIL_PAGES = {
+    "/betaeubendes-geschoss.html",
+    "/durchbohrung.html",
+    "/formationsattacke.html",
+    "/formationsparade.html",
+    "/sprung-vom-reittier.html",
+    "/taktische-befehle.html",
+}
+
+LINK_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>', re.IGNORECASE)
+BASE_HREF_RE = re.compile(r'<base\s+href="([^"]+)"', re.IGNORECASE)
+H1_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
+TAG_RE = re.compile(r"<[^>]+>")
+
+
+def fetch(url: str) -> str:
+    last_error = None
+    for attempt in range(3):
+        try:
+            request = urllib.request.Request(url, headers=HEADERS)
+            with urllib.request.urlopen(request, timeout=20) as response:
+                return response.read().decode("utf-8", errors="replace")
+        except Exception as error:  # noqa: BLE001 - retry any fetch error
+            last_error = error
+            time.sleep(2 * (attempt + 1))
+    raise RuntimeError(f"failed to fetch {url}: {last_error}")
+
+
+def file_name(url: str) -> str:
+    path = urllib.parse.urlparse(url).path.strip("/")
+    return re.sub(r"[^A-Za-z0-9_.-]+", "_", path)
+
+
+def classify(path: str) -> str:
+    name = path.rsplit("/", 1)[-1]
+    if name in NAV_PAGES:
+        return "navigation"
+    if path in EXTRA_DETAIL_PAGES:
+        return "detail"
+    if any(pattern.match(path) for pattern in LIST_PATTERNS):
+        return "list"
+    if any(pattern.match(path) for pattern in DETAIL_PATTERNS):
+        return "detail"
+    # Subdirectory pages of fighting styles / extended abilities: detail unless it is a list page
+    if path.startswith("/SF_Kampfstilsonderfertigkeiten/") and path.count("/") == 2:
+        return "detail"
+    if path.startswith("/SF_Erweitertekampfstilsonderfertigkeiten/") and path.count("/") == 2:
+        return "detail"
+    return "unknown"
+
+
+def normalize_link(page_url: str, href: str, base_href: str | None) -> str | None:
+    # the wiki sets <base href="https://dsa.ulisses-regelwiki.de/">, so relative
+    # links always resolve from the domain root, not from the page's directory
+    target = urllib.parse.urljoin(base_href or page_url, href)
+    parsed = urllib.parse.urlparse(target)
+    if parsed.netloc != HOST or not parsed.path.endswith(".html"):
+        return None
+    return urllib.parse.urlunparse(("https", parsed.netloc, parsed.path, "", "", ""))
+
+
+def main() -> None:
+    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    manifest: dict[str, dict] = {}
+    if MANIFEST.exists():
+        raw_manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        # normalize entries written by earlier versions of the crawler
+        type_map = {"liste": "list"}
+        manifest = {
+            url: {
+                "file": entry.get("file") or entry.get("datei"),
+                "type": type_map.get(entry.get("type") or entry.get("typ"), entry.get("type") or entry.get("typ")),
+                "title": entry.get("title") or entry.get("titel"),
+            }
+            for url, entry in raw_manifest.items()
+        }
+    unknown: dict[str, list[str]] = {}
+    if UNCLASSIFIED.exists():
+        unknown = json.loads(UNCLASSIFIED.read_text(encoding="utf-8"))
+
+    def save() -> None:
+        MANIFEST.parent.mkdir(parents=True, exist_ok=True)
+        MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+        UNCLASSIFIED.write_text(json.dumps(unknown, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    def has_raw(url: str) -> bool:
+        entry = manifest.get(url)
+        return bool(entry and (ROOT / entry["file"]).exists())
+
+    def store_page(url: str, html: str) -> None:
+        path = urllib.parse.urlparse(url).path
+        name = file_name(url)
+        (RAW_DIR / name).write_text(html, encoding="utf-8")
+        title_match = H1_RE.search(html)
+        manifest[url] = {
+            "file": f"data/raw/{name}",
+            "type": classify(path),
+            "title": TAG_RE.sub("", title_match.group(1)).strip() if title_match else None,
+        }
+        save()
+
+    def collect_links(url: str, html: str, queue: deque, queued: set[str], done_lists: set[str]) -> None:
+        done_lists.add(url)
+        base_match = BASE_HREF_RE.search(html)
+        base_href = base_match.group(1) if base_match else None
+        for link_match in LINK_RE.finditer(html):
+            target = normalize_link(url, link_match.group(1), base_href)
+            if target is None:
+                continue
+            target_type = classify(urllib.parse.urlparse(target).path)
+            if target_type == "list":
+                if target not in done_lists and target not in queued:
+                    queue.append(target)
+                    queued.add(target)
+            elif target_type == "detail":
+                if not has_raw(target) and target not in queued:
+                    queue.append(target)
+                    queued.add(target)
+            elif target_type == "unknown":
+                sources = unknown.setdefault(target, [])
+                if f"linked from {url}" not in sources:
+                    sources.append(f"linked from {url}")
+        save()
+
+    queue: deque[str] = deque(BASE + path for path in START_PAGES)
+    queued = set(queue)
+    done_lists: set[str] = set()
+
+    with ThreadPoolExecutor(max_workers=WORKERS) as pool:
+        futures = {}
+        while queue or futures:
+            # fill the pool; list pages with raw data are processed from disk immediately
+            while queue and len(futures) < WORKERS:
+                url = queue.popleft()
+                page_type = classify(urllib.parse.urlparse(url).path)
+                if page_type != "list" and has_raw(url):
+                    continue
+                if has_raw(url):
+                    html = (ROOT / manifest[url]["file"]).read_text(encoding="utf-8")
+                    if page_type == "list":
+                        collect_links(url, html, queue, queued, done_lists)
+                    continue
+                futures[pool.submit(fetch, url)] = url
+            if not futures:
+                continue
+            done, _ = wait(futures, return_when=FIRST_COMPLETED)
+            for future in done:
+                url = futures.pop(future)
+                try:
+                    html = future.result()
+                except Exception as error:  # noqa: BLE001 - recorded, retried on next run
+                    print(f"  ERROR {url}: {error}", flush=True)
+                    unknown.setdefault(url, []).append(f"fetch error: {error}")
+                    save()
+                    continue
+                page_type = classify(urllib.parse.urlparse(url).path)
+                print(f"  [{page_type:7s}] {url}", flush=True)
+                store_page(url, html)
+                if page_type == "list":
+                    collect_links(url, html, queue, queued, done_lists)
+
+    details = sum(1 for entry in manifest.values() if entry["type"] == "detail")
+    lists = sum(1 for entry in manifest.values() if entry["type"] == "list")
+    print(f"\nDone: {details} detail pages, {lists} list pages, {len(unknown)} unclassified links")
+    if unknown:
+        print("See data/unclassified.json for links that could not be classified.")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

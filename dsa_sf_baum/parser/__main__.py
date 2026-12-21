@@ -1,0 +1,328 @@
+"""Parses crawled special ability detail pages into a dependency graph.
+
+Usage: python -m parser
+Input:  data/pages.json + data/raw/*.html (from the crawler)
+Output: data/sf_graph.json (nodes/edges) and data/review_list.md (unparsed items)
+
+Prerequisite texts are split into stage groups and conditions. Each condition is
+classified as an attribute threshold, a skill threshold, or a reference to another
+special ability. "oder" connections are kept as alternative (or-mode) edges.
+"""
+
+import html as html_lib
+import json
+import re
+import urllib.parse
+from pathlib import Path
+
+BASE = "https://dsa.ulisses-regelwiki.de/"
+ROOT = Path(__file__).resolve().parents[2]
+MANIFEST = ROOT / "data" / "pages.json"
+GRAPH_OUT = ROOT / "data" / "sf_graph.json"
+REVIEW_OUT = ROOT / "data" / "review_list.md"
+
+TAG_RE = re.compile(r"<[^>]+>")
+ANCHOR_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.DOTALL | re.IGNORECASE)
+HEADING_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
+STAGE_RE = re.compile(r"Stufe\s+([IVX]+)\s*:", re.IGNORECASE)
+TITLE_STAGE_RE = re.compile(r"^(.*?)\s+(I{1,3})(?:-(I{1,3}))?$")
+ATTR_RE = re.compile(r"^([A-Z]{2})\s+(\d{1,2})$")
+SKILL_RE = re.compile(r"^([A-Za-zÄÖÜäöü][A-Za-zÄÖÜäöü\s/-]*?)\s+(\d{1,2})$")
+SF_STAGE_RE = re.compile(r"^(.*?)(?:\s+(I{1,3}))?$")
+ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
+
+
+def roman_to_int(roman: str) -> int:
+    values = [ROMAN[c] for c in roman.upper()]
+    total = 0
+    for i, value in enumerate(values):
+        if i + 1 < len(values) and values[i + 1] > value:
+            total -= value
+        else:
+            total += value
+    return total
+
+
+def int_to_roman(number: int) -> str:
+    result = ""
+    for value, numeral in [(10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")]:
+        while number >= value:
+            result += numeral
+            number -= value
+    return result
+
+
+def slugify(text: str) -> str:
+    text = text.lower()
+    for source, target in [("ä", "ae"), ("ö", "oe"), ("ü", "ue"), ("ß", "ss")]:
+        text = text.replace(source, target)
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+
+def strip_tags(fragment: str) -> str:
+    return TAG_RE.sub("", fragment)
+
+
+def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
+    links: dict[str, str] = {}
+
+    def replace_anchor(match: re.Match) -> str:
+        text = re.sub(r"\s+", " ", strip_tags(match.group(2))).strip()
+        if text and text not in links:
+            links[text] = urllib.parse.urljoin(BASE, match.group(1))
+        return text
+
+    fragment = ANCHOR_RE.sub(replace_anchor, fragment)
+    text = html_lib.unescape(strip_tags(fragment))
+    return re.sub(r"\s+", " ", text).strip(), links
+
+
+def extract_field(page_html: str, field: str) -> str | None:
+    pattern = re.compile(
+        r"<strong>\s*" + re.escape(field) + r"\s*:\s*</strong>(.*?)</p>",
+        re.DOTALL | re.IGNORECASE,
+    )
+    match = pattern.search(page_html)
+    if match:
+        return match.group(1)
+    # fallback: plain text search between this field and the next known field
+    text, _ = html_to_text(page_html)
+    next_field = re.search(
+        r"(?:Kampftechniken|AP-Wert|Anmerkung|Errata|Publikation\(en\)|Regel|Erschwernis):",
+        text[text.find(field) + len(field):] if field in text else "",
+    )
+    if field in text and next_field:
+        start = text.find(field) + len(field)
+        return text[start:start + next_field.start()].lstrip(" :")
+    return None
+
+
+def page_title(page_html: str, entry: dict, url: str) -> str:
+    heading = HEADING_RE.search(page_html)
+    if heading:
+        text = strip_tags(heading.group(1)).strip()
+        if text:
+            return html_lib.unescape(text)
+    if entry.get("title"):
+        return html_lib.unescape(entry["title"])
+    # fallback: derive the name from the URL file name (some pages have no heading)
+    name = urllib.parse.unquote(urllib.parse.urlparse(url).path.rsplit("/", 1)[-1])
+    name = re.sub(r"\.html$", "", name)
+    name = re.sub(r"^(KSF|KSDF|eKSF|EKS|ESF|ESK|KFS|SF)_", "", name, flags=re.IGNORECASE)
+    return name.replace("_", " ")
+
+
+def parse_title(title: str) -> tuple[str, list[int]]:
+    match = TITLE_STAGE_RE.match(title.strip())
+    if not match:
+        return title.strip(), []
+    base = match.group(1).strip()
+    first = roman_to_int(match.group(2))
+    last = roman_to_int(match.group(3)) if match.group(3) else first
+    return base, list(range(first, last + 1))
+
+
+def split_stage_groups(text: str) -> list[tuple[str | None, str]]:
+    matches = list(STAGE_RE.finditer(text))
+    if not matches:
+        return [(None, text)]
+    groups = []
+    for i, match in enumerate(matches):
+        start = match.end()
+        end = matches[i + 1].start() if i + 1 < len(matches) else len(text)
+        groups.append((match.group(1).upper(), text[start:end].strip(" ;,")))
+    return groups
+
+
+def main() -> None:
+    manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    detail_pages = {url: entry for url, entry in manifest.items() if entry.get("type") == "detail"}
+
+    # first pass: build the index of all known special abilities
+    sf_index: dict[str, dict] = {}
+    url_to_slug: dict[str, str] = {}
+    for url, entry in detail_pages.items():
+        page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
+        title = page_title(page_html, entry, url)
+        base, stages = parse_title(title)
+        slug = slugify(base)
+        sf_index[slug] = {"slug": slug, "base": base, "stages": stages, "url": url, "title": title}
+        url_to_slug[url] = slug
+
+    nodes: dict[str, dict] = {}
+    edges: list[dict] = []
+    review: list[str] = []
+
+    def add_node(node_id: str, label: str, node_type: str, **extra) -> None:
+        if node_id not in nodes:
+            nodes[node_id] = {"id": node_id, "label": label, "type": node_type}
+        node = nodes[node_id]
+        for key, value in extra.items():
+            if value is not None:
+                node[key] = value
+
+    def resolve_sf_reference(raw: str, links: dict[str, str], current_slug: str) -> tuple[str, str, str]:
+        """Resolve a condition to (node_id, label, edge_kind)."""
+        text = re.sub(r"^Sonderfertigkeit\s+", "", raw).strip()
+        match = SF_STAGE_RE.match(text)
+        base = match.group(1).strip()
+        stage = match.group(2).upper() if match.group(2) else None
+
+        target_url = links.get(raw) or links.get(text) or links.get(base)
+        slug = None
+        stages: list[int] = []
+        if target_url and target_url in url_to_slug:
+            slug = url_to_slug[target_url]
+            stages = sf_index[slug]["stages"]
+        elif slugify(base) in sf_index:
+            slug = slugify(base)
+            stages = sf_index[slug]["stages"]
+        if slug is None:
+            # complex references like "Finte I/II/III (je nach Antäuschen-Stufe)":
+            # resolve by the longest known ability name at the start of the text
+            text_slug = slugify(text)
+            candidates = [s for s in sf_index if text_slug == s or text_slug.startswith(s + "-")]
+            if candidates:
+                slug = max(candidates, key=len)
+                stages = sf_index[slug]["stages"]
+                review.append(f"Komplexer Verweis interpretiert als {slug}: '{raw}'")
+
+        if slug is None:
+            node_id = f"sfext:{slugify(base)}"
+            add_node(node_id, raw, "external", external=True)
+            return node_id, raw, "sf"
+
+        base_label = sf_index[slug]["base"]
+        if stage:
+            node_id = f"sf:{slug}:{roman_to_int(stage)}"
+            label = f"{base_label} {stage}"
+        elif len(stages) > 1:
+            node_id = f"sf:{slug}"
+            label = base_label
+            review.append(f"Mehrdeutiger Stufenverweis ohne Stufenangabe: '{raw}' (auf {slug})")
+        else:
+            node_id = f"sf:{slug}"
+            label = base_label
+        edge_kind = "stage_chain" if slug == current_slug else "sf"
+        return node_id, label, edge_kind
+
+    def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> dict | None:
+        text = raw.strip().rstrip(".;").strip()
+        if not text:
+            return None
+        attr = ATTR_RE.match(text)
+        if attr:
+            key, value = attr.group(1), attr.group(2)
+            node_id = f"attr:{key}:{value}"
+            add_node(node_id, f"{key} ≥{value}", "attribute")
+            return {"node": node_id, "kind": "attribute"}
+        skill = SKILL_RE.match(text)
+        if skill and not re.fullmatch(r"(I|II|III)", skill.group(2)):
+            name, value = skill.group(1).strip(), skill.group(2)
+            node_id = f"skill:{slugify(name)}:{value}"
+            add_node(node_id, f"{name} ≥{value}", "skill")
+            return {"node": node_id, "kind": "skill"}
+        if re.search(r"[A-Za-zÄÖÜäöü]", text):
+            node_id, label, edge_kind = resolve_sf_reference(text, links, current_slug)
+            node_type = "external" if node_id.startswith("sfext:") else "sf"
+            add_node(node_id, label, node_type)
+            return {"node": node_id, "kind": edge_kind}
+        return None
+
+    # second pass: parse every detail page
+    for url, entry in sorted(detail_pages.items()):
+        page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
+        title = page_title(page_html, entry, url)
+        base, stages = parse_title(title)
+        slug = slugify(base)
+
+        prereq_html = extract_field(page_html, "Voraussetzungen") or extract_field(page_html, "Voraussetzung")
+        if prereq_html is None:
+            # still register the ability so it shows up in the graph
+            if stages:
+                for number in stages:
+                    add_node(f"sf:{slug}:{number}", f"{base} {int_to_roman(number)}", "sf", url=url)
+            else:
+                add_node(f"sf:{slug}", base, "sf", url=url)
+            review.append(f"Keine Voraussetzungen angegeben (Feld fehlt): {title} ({url})")
+            continue
+        prereq_text, links = html_to_text(prereq_html)
+
+        ap_html = extract_field(page_html, "AP-Wert")
+        ap_text = html_to_text(ap_html)[0] if ap_html else None
+        tech_html = extract_field(page_html, "Kampftechniken")
+        tech_text = html_to_text(tech_html)[0] if tech_html else None
+
+        groups = split_stage_groups(prereq_text)
+        page_stages = [roman_to_int(g[0]) for g in groups if g[0]] if len(groups) > 1 or groups[0][0] else stages
+
+        def target_node(stage_roman: str | None) -> tuple[str, str]:
+            if stage_roman:
+                number = roman_to_int(stage_roman)
+                return f"sf:{slug}:{number}", f"{base} {stage_roman.upper()}"
+            if len(stages) > 1 and page_stages:
+                # single group without stage marker on a multi-stage page: use first stage
+                number = page_stages[0]
+                return f"sf:{slug}:{number}", f"{base} {int_to_roman(number)}"
+            return f"sf:{slug}", base
+
+        explicit_chains: set[tuple[str, str]] = set()
+        for stage_roman, group_text in groups:
+            node_id, label = target_node(stage_roman)
+            add_node(node_id, label, "sf", url=url, ap=ap_text, techniques=tech_text)
+            for part in re.split(r"\s*,\s*", group_text):
+                part = part.strip()
+                if not part:
+                    continue
+                alternatives = re.split(r"\s+oder\s+", part, flags=re.IGNORECASE)
+                for alt_index, alternative in enumerate(alternatives):
+                    mode = "or" if alt_index > 0 else "and"
+                    condition = classify_condition(alternative, links, slug)
+                    if condition is None and re.search(r"\s+und\s+", alternative, re.IGNORECASE):
+                        # try splitting conjunctive conditions that did not classify as a whole
+                        for sub in re.split(r"\s+und\s+", alternative, flags=re.IGNORECASE):
+                            sub_condition = classify_condition(sub, links, slug)
+                            if sub_condition:
+                                edges.append({"source": sub_condition["node"], "target": node_id,
+                                              "kind": sub_condition["kind"], "mode": "and", "label": sub.strip()})
+                                if sub_condition["kind"] == "stage_chain":
+                                    explicit_chains.add((sub_condition["node"], node_id))
+                        continue
+                    if condition is None:
+                        review.append(f"Nicht parsebar: '{alternative.strip()}' in {title} ({url})")
+                        continue
+                    edges.append({"source": condition["node"], "target": node_id,
+                                  "kind": condition["kind"], "mode": mode, "label": alternative.strip()})
+                    if condition["kind"] == "stage_chain":
+                        explicit_chains.add((condition["node"], node_id))
+
+        # implicit stage chains where the previous stage is not named explicitly
+        if len(page_stages) > 1:
+            for i in range(1, len(page_stages)):
+                prev_id = f"sf:{slug}:{page_stages[i - 1]}"
+                next_id = f"sf:{slug}:{page_stages[i]}"
+                if prev_id in nodes and next_id in nodes and (prev_id, next_id) not in explicit_chains:
+                    edges.append({"source": prev_id, "target": next_id, "kind": "stage_chain",
+                                  "mode": "and", "implicit": True})
+
+    graph = {
+        "meta": {
+            "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
+            "detail_pages": len(detail_pages),
+            "nodes": len(nodes),
+            "edges": len(edges),
+        },
+        "nodes": sorted(nodes.values(), key=lambda n: n["id"]),
+        "edges": edges,
+    }
+    GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
+
+    lines = ["# Prüfliste", "", "Nicht automatisch verarbeitete Punkte:", ""]
+    lines += [f"- {item}" for item in review] or ["- Keine"]
+    REVIEW_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"Graph: {len(nodes)} nodes, {len(edges)} edges from {len(detail_pages)} detail pages")
+    print(f"Review list: {len(review)} items -> {REVIEW_OUT}")
+
+
+if __name__ == "__main__":
+    main()

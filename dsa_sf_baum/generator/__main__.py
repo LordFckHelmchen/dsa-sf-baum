@@ -1,0 +1,178 @@
+"""Generates a self-contained interactive HTML visualization of the dependency graph.
+
+Usage: python -m generator
+Input:  data/sf_graph.json (from the parser), vendor/d3.min.js
+Output: dist/sf-baum.html (single file, works offline)
+"""
+
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+GRAPH_IN = ROOT / "data" / "sf_graph.json"
+D3_PATH = ROOT / "vendor" / "d3.min.js"
+OUT = ROOT / "dist" / "sf-baum.html"
+
+TEMPLATE = """<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSA SF-Baum – Abhängigkeiten der Kampf-Sonderfertigkeiten</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, sans-serif; background: #14181d; color: #e8eaed; }
+  header { padding: 12px 16px; background: #1d232a; border-bottom: 1px solid #2c353f; }
+  h1 { font-size: 18px; margin: 0 0 4px; }
+  .stats, .legend { font-size: 12px; color: #9aa4b0; }
+  .legend span { display: inline-block; margin-right: 14px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+  #toolbar { padding: 8px 16px; background: #1d232a; display: flex; gap: 12px; align-items: center; }
+  #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 280px; }
+  #graph { width: 100%; height: calc(100vh - 190px); background: #14181d; }
+  #details { position: fixed; right: 12px; top: 130px; width: 320px; max-height: 70vh; overflow: auto;
+             background: #1d232a; border: 1px solid #2c353f; border-radius: 8px; padding: 12px; font-size: 13px; display: none; }
+  #details h2 { font-size: 15px; margin: 0 0 8px; }
+  #details .close { float: right; cursor: pointer; color: #9aa4b0; }
+  #details ul { padding-left: 18px; margin: 6px 0; }
+  #details a { color: #7ab7f7; }
+  .node { cursor: pointer; stroke: #14181d; stroke-width: 1.5px; }
+  .node.dim { opacity: 0.15; }
+  .link { stroke: #3a4653; stroke-opacity: 0.7; }
+  .link.implicit { stroke-dasharray: 4 3; }
+  .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
+  .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
+  #fallback { padding: 16px; font-size: 13px; }
+  #fallback li { margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>DSA SF-Baum – Abhängigkeiten der Kampf-Sonderfertigkeiten</h1>
+  <div class="stats" id="stats"></div>
+  <div class="legend">
+    <span><span class="dot" style="background:#4f9cf9"></span>Sonderfertigkeit</span>
+    <span><span class="dot" style="background:#3fb950"></span>Attribut</span>
+    <span><span class="dot" style="background:#d29922"></span>Fertigkeit</span>
+    <span><span class="dot" style="background:#8b949e"></span>Extern / nicht gecrawlt</span>
+  </div>
+</header>
+<div id="toolbar">
+  <input id="search" type="text" placeholder="Sonderfertigkeit filtern … (Enter: hervorheben, Esc: zurücksetzen)">
+  <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative.</span>
+</div>
+<svg id="graph"></svg>
+<div id="details"><span class="close" onclick="document.getElementById('details').style.display='none'">✕</span><div id="details-body"></div></div>
+<noscript><div id="fallback">__FALLBACK__</div></noscript>
+<script>__D3__</script>
+<script>
+const GRAPH = __DATA__;
+const COLORS = { sf: "#4f9cf9", attribute: "#3fb950", skill: "#d29922", external: "#8b949e" };
+const svg = d3.select("#graph");
+const width = document.getElementById("graph").clientWidth;
+const height = document.getElementById("graph").clientHeight;
+const container = svg.append("g");
+svg.call(d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform)));
+
+const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
+const links = GRAPH.edges.map(d => Object.assign({}, d));
+
+const simulation = d3.forceSimulation(nodes)
+  .force("link", d3.forceLink(links).id(d => d.id).distance(d => d.kind === "stage_chain" ? 70 : 110))
+  .force("charge", d3.forceManyBody().strength(-320))
+  .force("center", d3.forceCenter(width / 2, height / 2))
+  .force("collide", d3.forceCollide(28));
+
+const link = container.append("g").selectAll("line").data(links).join("line")
+  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : ""));
+const node = container.append("g").selectAll("circle").data(nodes).join("circle")
+  .attr("class", "node").attr("r", d => d.type === "sf" ? 9 : 6)
+  .attr("fill", d => COLORS[d.type] || "#8b949e");
+node.append("title").text(d => d.label);
+const label = container.append("g").selectAll("text").data(nodes).join("text")
+  .attr("class", "label").text(d => d.label);
+
+node.on("click", (event, d) => showDetails(d));
+simulation.on("tick", () => {
+  link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
+      .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+  node.attr("cx", d => d.x).attr("cy", d => d.y);
+  label.attr("x", d => d.x).attr("y", d => d.y - 12);
+});
+
+function prerequisitesOf(id) {
+  return links.filter(l => l.target.id === id).map(l => ({
+    from: l.source.label, kind: l.kind, mode: l.mode, implicit: !!l.implicit
+  }));
+}
+function showDetails(d) {
+  const panel = document.getElementById("details");
+  const body = document.getElementById("details-body");
+  let html = "<h2>" + d.label + "</h2><div class='stats'>Typ: " + d.type + "</div>";
+  if (d.url) html += "<p><a href='" + d.url + "' target='_blank' rel='noopener'>Quelle im Regel-Wiki</a></p>";
+  if (d.ap) html += "<p><strong>AP:</strong> " + d.ap + "</p>";
+  if (d.techniques) html += "<p><strong>Kampftechniken:</strong> " + d.techniques + "</p>";
+  const prereqs = prerequisitesOf(d.id);
+  if (prereqs.length) {
+    html += "<p><strong>Voraussetzungen:</strong></p><ul>" + prereqs.map(p =>
+      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("") + "</ul>";
+  }
+  body.innerHTML = html;
+  panel.style.display = "block";
+}
+
+document.getElementById("search").addEventListener("keydown", (event) => {
+  const query = event.target.value.trim().toLowerCase();
+  if (event.key === "Escape") { event.target.value = ""; queryReset(); return; }
+  if (event.key !== "Enter" || !query) return;
+  const matches = nodes.filter(n => n.label.toLowerCase().includes(query));
+  node.classed("dim", n => !matches.includes(n));
+  label.classed("dim", n => !matches.includes(n));
+  if (matches.length) {
+    const target = matches[0];
+    svg.transition().call(d3.zoom().transform, d3.zoomIdentity
+      .translate(width / 2, height / 2).scale(1.5).translate(-target.x, -target.y));
+    showDetails(target);
+  }
+});
+function queryReset() { node.classed("dim", false); label.classed("dim", false); }
+
+document.getElementById("stats").textContent =
+  GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";
+</script>
+</body>
+</html>
+"""
+
+
+def fallback_list(graph: dict) -> str:
+    nodes = {n["id"]: n for n in graph["nodes"]}
+    by_target: dict[str, list[dict]] = {}
+    for edge in graph["edges"]:
+        by_target.setdefault(edge["target"], []).append(edge)
+    items = []
+    for target_id in sorted(by_target, key=lambda t: nodes[t]["label"]):
+        target = nodes[target_id]
+        prereqs = ", ".join(
+            f"{nodes[e['source']]['label']}{' (ODER)' if e['mode'] == 'or' else ''}{' (implizit)' if e.get('implicit') else ''}"
+            for e in by_target[target_id]
+        )
+        items.append(f"<li><strong>{target['label']}</strong>: {prereqs}</li>")
+    return "<h2>Abhängigkeiten (Liste)</h2><ul>" + "".join(items) + "</ul>"
+
+
+def main() -> None:
+    graph = json.loads(GRAPH_IN.read_text(encoding="utf-8"))
+    d3_code = D3_PATH.read_text(encoding="utf-8")
+    html = (TEMPLATE
+            .replace("__D3__", d3_code)
+            .replace("__DATA__", json.dumps(graph, ensure_ascii=False))
+            .replace("__FALLBACK__", fallback_list(graph)))
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(html, encoding="utf-8")
+    print(f"Written {OUT} ({OUT.stat().st_size / 1024:.0f} KB)")
+
+
+if __name__ == "__main__":
+    main()

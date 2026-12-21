@@ -323,6 +323,45 @@ def main() -> None:
                     edges.append({"source": prev_id, "target": next_id, "kind": "stage_chain",
                                   "mode": "and", "implicit": True})
 
+        # Extended combat abilities listed on fighting style pages are unlocked
+        # by the style: model them as "enables" edges from the style (the
+        # prerequisite) to the extended ability (the dependent SF).
+        enables_html = extract_field(page_html, "Erweiterte Kampfsonderfertigkeiten")
+        if enables_html:
+            _, enables_links = html_to_text(enables_html)
+            source_ids = [f"sf:{slug}:{number}" for number in stages] if stages else [f"sf:{slug}"]
+            for anchor_text, target_url in enables_links.items():
+                label = anchor_text.replace("++", "").strip()
+                target_slug = url_to_slug.get(target_url)
+                if not target_slug:
+                    # some links point to /articles/ subpages; fall back to the
+                    # top-level page of the same prefix (ESK_X/articles/y -> ESK_X.html)
+                    path = urllib.parse.urlparse(target_url).path.strip("/")
+                    first_segment = path.split("/")[0]
+                    if "/" in path and not first_segment.endswith(".html"):
+                        target_slug = url_to_slug.get(BASE + first_segment + ".html")
+                if target_slug:
+                    target_stages = sf_index[target_slug]["stages"]
+                    target_base = sf_index[target_slug]["base"]
+                    if len(target_stages) > 1:
+                        target_id = f"sf:{target_slug}"
+                        add_node(target_id, target_base, "sf", url=target_url)
+                        review.append(f"Ambiguous extended ability reference without stage: '{label}' on {title}")
+                    elif target_stages:
+                        target_id = f"sf:{target_slug}:{target_stages[0]}"
+                        add_node(target_id, f"{target_base} {int_to_roman(target_stages[0])}", "sf", url=target_url)
+                    else:
+                        target_id = f"sf:{target_slug}"
+                        add_node(target_id, target_base, "sf", url=target_url)
+                else:
+                    target_id = f"sfext:{slugify(label)}"
+                    add_node(target_id, label, "external", external=True, url=target_url)
+                    review.append(f"Extended ability target not in crawled pages: '{label}' ({target_url})")
+                for source_id in source_ids:
+                    if source_id in nodes:
+                        edges.append({"source": source_id, "target": target_id,
+                                      "kind": "enables", "mode": "and", "label": label})
+
     graph = {
         "meta": {
             "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
@@ -336,7 +375,7 @@ def main() -> None:
     GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
 
     lines = ["# Review list", "", "Items not processed automatically:", ""]
-    lines += [f"- {item}" for item in review] or ["- None"]
+    lines += [f"- {item}" for item in dict.fromkeys(review)] or ["- None"]
     REVIEW_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Graph: {len(nodes)} nodes, {len(edges)} edges from {len(detail_pages)} detail pages")
     print(f"Review list: {len(review)} items -> {REVIEW_OUT}")

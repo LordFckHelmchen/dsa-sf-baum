@@ -7,3 +7,5 @@ Items not processed automatically:
 - Ambiguous stage reference without stage number: 'Kernschuss' (on kernschuss)
 - Ambiguous stage reference without stage number: 'Wirbelangriff' (on wirbelangriff)
 - Ambiguous stage reference without stage number: 'Ausfall' (on ausfall)
+- Extended ability target not in crawled pages: 'Angetäuschter Angriff' (https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html)
+- Extended ability target not in crawled pages: 'Drehschlag' (https://dsa.ulisses-regelwiki.de/drehschlag.html)

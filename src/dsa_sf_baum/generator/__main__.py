@@ -45,6 +45,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .link { stroke: #3a4653; stroke-opacity: 0.7; }
   .link.implicit { stroke-dasharray: 4 3; }
   .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
+  .link.enables { stroke: #a371f7; }
   .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
   .link.dim { stroke-opacity: 0.08; }
   .link.hl { stroke: #4f9cf9; stroke-opacity: 1; stroke-width: 2px; }
@@ -93,7 +94,7 @@ const simulation = d3.forceSimulation(nodes)
   .force("collide", d3.forceCollide(28));
 
 const link = container.append("g").selectAll("line").data(links).join("line")
-  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : ""));
+  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""));
 const node = container.append("g").selectAll("circle").data(nodes).join("circle")
   .attr("class", "node").attr("r", d => d.type === "sf" ? 9 : 6)
   .attr("fill", d => COLORS[d.type] || "#8b949e");
@@ -205,7 +206,11 @@ function showDetails(d) {
   const prereqs = prerequisitesOf(d.id);
   if (prereqs.length) {
     html += "<p><strong>Voraussetzungen:</strong></p><ul>" + prereqs.map(p =>
-      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("") + "</ul>";
+      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + (p.kind === "enables" ? " (durch Kampfstil freigeschaltet)" : "") + "</li>").join("") + "</ul>";
+  }
+  const unlocked = links.filter(l => l.source.id === d.id && l.kind === "enables").map(l => l.target.label);
+  if (unlocked.length) {
+    html += "<p><strong>Schaltet erweiterte Kampfsonderfertigkeiten frei:</strong></p><ul><li>" + unlocked.join("</li><li>") + "</li></ul>";
   }
   body.innerHTML = html;
   panel.style.display = "block";

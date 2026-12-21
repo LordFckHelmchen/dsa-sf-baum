@@ -44,6 +44,9 @@ TEMPLATE = """<!DOCTYPE html>
   .link { stroke: #3a4653; stroke-opacity: 0.7; }
   .link.implicit { stroke-dasharray: 4 3; }
   .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
+  .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
+  .link.dim { stroke-opacity: 0.08; }
+  .link.hl { stroke: #4f9cf9; stroke-opacity: 1; stroke-width: 2px; }
   .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
   #fallback { padding: 16px; font-size: 13px; }
   #fallback li { margin-bottom: 4px; }
@@ -96,7 +99,31 @@ node.append("title").text(d => d.label);
 const label = container.append("g").selectAll("text").data(nodes).join("text")
   .attr("class", "label").text(d => d.label);
 
-node.on("click", (event, d) => showDetails(d));
+const adj = new Map();
+GRAPH.edges.forEach(e => {
+  if (!adj.has(e.source)) adj.set(e.source, new Set());
+  if (!adj.has(e.target)) adj.set(e.target, new Set());
+  adj.get(e.source).add(e.target);
+  adj.get(e.target).add(e.source);
+});
+let selectedId = null;
+
+function applyStyles() {
+  const rel = selectedId ? new Set([selectedId, ...(adj.get(selectedId) || [])]) : null;
+  const dimNode = n => (rel && !rel.has(n.id)) || (searchMatches && !searchMatches.has(n.id));
+  node.classed("dim", dimNode).classed("selected", n => n.id === selectedId);
+  label.classed("dim", dimNode);
+  link.classed("dim", l => rel && l.source.id !== selectedId && l.target.id !== selectedId)
+      .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId));
+}
+
+node.on("click", (event, d) => {
+  event.stopPropagation();
+  selectedId = selectedId === d.id ? null : d.id;
+  applyStyles();
+  showDetails(d);
+});
+svg.on("click", () => { selectedId = null; applyStyles(); });
 simulation.on("tick", () => {
   link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
       .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
@@ -135,18 +162,13 @@ function jumpTo(n) {
     .translate(width / 2, height / 2).scale(1.5).translate(-n.x, -n.y));
 }
 
-function applySearchStyles() {
-  node.classed("dim", n => searchMatches && !searchMatches.has(n.id));
-  label.classed("dim", n => searchMatches && !searchMatches.has(n.id));
-}
-
 searchInput.addEventListener("input", () => {
   const query = searchInput.value.trim().toLowerCase();
   matchIndex = 0;
-  if (!query) { searchMatches = null; currentMatches = []; applySearchStyles(); return; }
+  if (!query) { searchMatches = null; currentMatches = []; applyStyles(); return; }
   currentMatches = nodes.filter(n => n.label.toLowerCase().includes(query));
   searchMatches = new Set(currentMatches.map(n => n.id));
-  applySearchStyles();
+  applyStyles();
   if (currentMatches.length) jumpTo(currentMatches[0]);
 });
 
@@ -155,7 +177,7 @@ searchInput.addEventListener("keydown", (event) => {
     searchInput.value = "";
     searchMatches = null;
     currentMatches = [];
-    applySearchStyles();
+    applyStyles();
     return;
   }
   if (event.key === "Enter" && currentMatches.length) {

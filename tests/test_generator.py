@@ -86,3 +86,16 @@ def test_search_result_selection_selects_graph_node(tmp_path, monkeypatch):
     assert "searchMatches = null;" in html
     assert "selectSearchResult(target);" in html
     assert "selectSearchResult(currentMatches[matchIndex]);" in html
+
+
+def test_label_aware_layout_and_decluttering(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "d3.forceCollide(d => Math.max(28, d.label.length * 4)).iterations(2)" in html
+    assert "labels-collapsed" in html
+    assert "event.transform.k < 1" in html
+    assert 'node.on("mouseover"' in html
+    assert 'node.on("mouseout"' in html
+    assert 'let layoutMode = "hierarchical";' in html
+    assert "setLayout(layoutMode);" in html
+    assert '<button id="layout-toggle">Layout: Hierarchisch</button>' in html

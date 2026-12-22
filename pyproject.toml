@@ -13,3 +13,8 @@ build-backend = "uv_build"
 [tool.uv.build-backend]
 module-name = "dsa_sf_baum"
 module-root = "src"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]

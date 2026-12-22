@@ -179,7 +179,7 @@ def main() -> None:
 
     def resolve_sf_reference(raw: str, links: dict[str, str], current_slug: str) -> tuple[str, str, str]:
         """Resolve a condition to (node_id, label, edge_kind)."""
-        text = re.sub(r"^Sonderfertigkeit\s+", "", raw).strip()
+        text = re.sub(r"^(?:Sonderfertigkeit|SF)\s+", "", raw, flags=re.IGNORECASE).strip()
         match = SF_STAGE_RE.match(text)
         base = match.group(1).strip()
         stage = match.group(2).upper() if match.group(2) else None
@@ -198,6 +198,10 @@ def main() -> None:
             # resolve by the longest known ability name at the start of the text
             text_slug = slugify(text)
             candidates = [s for s in sf_index if text_slug == s or text_slug.startswith(s + "-")]
+            if not candidates and "-" in text_slug:
+                reverse = [s for s in sf_index if s.startswith(text_slug + "-")]
+                if len(reverse) == 1:
+                    candidates = reverse
             if candidates:
                 slug = max(candidates, key=len)
                 stages = sf_index[slug]["stages"]
@@ -292,7 +296,7 @@ def main() -> None:
                 part = part.strip()
                 if not part:
                     continue
-                alternatives = re.split(r"\s+oder\s+", part, flags=re.IGNORECASE)
+                alternatives = re.split(r"\s+oder\s+|\s+/\s+|/(?=\s*SF\s+)", part, flags=re.IGNORECASE)
                 for alt_index, alternative in enumerate(alternatives):
                     mode = "or" if alt_index > 0 else "and"
                     condition = classify_condition(alternative, links, slug)

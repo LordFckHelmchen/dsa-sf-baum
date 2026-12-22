@@ -2,7 +2,7 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 396,
+  "nodes": 387,
   "edges": 771
  },
  "nodes": [
@@ -2752,60 +2752,6 @@
    "external": true
   },
   {
-   "id": "sfext:sf-anfuehrer",
-   "label": "SF Anführer",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-berittener-kampf",
-   "label": "SF Berittener Kampf",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-einhaendiger-kampf",
-   "label": "SF Einhändiger Kampf",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-formation",
-   "label": "SF Formation",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-lanzenangriff",
-   "label": "SF Lanzenangriff",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-praeziser-schuss-wurf",
-   "label": "SF Präziser Schuss/Wurf I",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-tradition-animisten",
-   "label": "SF Tradition (Animisten)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-ungeheuer-taktik",
-   "label": "SF Ungeheuer-Taktik",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:sf-ungeheuer-taktik-gleiche-spezies",
-   "label": "SF Ungeheuer-Taktik (gleiche Spezies)",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:spezies-achaz",
    "label": "Spezies Achaz",
    "type": "external",
@@ -4788,7 +4734,7 @@
    "label": "Kriegskunst 10"
   },
   {
-   "source": "sfext:sf-ungeheuer-taktik",
+   "source": "sf:ungeheuer-taktik-einzelne-spezies",
    "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
    "kind": "sf",
    "mode": "and",
@@ -5600,7 +5546,7 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:sf-einhaendiger-kampf",
+   "source": "sf:einhaendiger-kampf",
    "target": "sf:eidechsenkrieger-stil",
    "kind": "sf",
    "mode": "and",
@@ -5845,7 +5791,7 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:sf-lanzenangriff",
+   "source": "sf:lanzenangriff",
    "target": "sf:ferdoker-lanzerinnen-stil",
    "kind": "sf",
    "mode": "and",
@@ -5971,7 +5917,7 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:sf-tradition-animisten",
+   "source": "sfext:tradition-animisten",
    "target": "sf:geisterkrieger-stil",
    "kind": "sf",
    "mode": "and",
@@ -6160,14 +6106,14 @@
    "label": "KL 12"
   },
   {
-   "source": "sfext:sf-anfuehrer",
+   "source": "sfext:anfuehrer",
    "target": "sf:hornissenschwarm-stil",
    "kind": "sf",
    "mode": "and",
    "label": "SF Anführer"
   },
   {
-   "source": "sfext:sf-formation",
+   "source": "sf:formation",
    "target": "sf:hornissenschwarm-stil",
    "kind": "sf",
    "mode": "and",
@@ -6608,7 +6554,7 @@
    "label": "MU 13"
   },
   {
-   "source": "sfext:sf-berittener-kampf",
+   "source": "sf:berittener-kampf",
    "target": "sf:neetha-stil",
    "kind": "sf",
    "mode": "and",
@@ -6860,7 +6806,7 @@
    "label": "GE 13"
   },
   {
-   "source": "sfext:sf-berittener-kampf",
+   "source": "sf:berittener-kampf",
    "target": "sf:punin-stil",
    "kind": "sf",
    "mode": "and",
@@ -8176,7 +8122,7 @@
    "label": "Würgegriff"
   },
   {
-   "source": "sfext:sf-praeziser-schuss-wurf",
+   "source": "sf:praeziser-schuss-wurf:1",
    "target": "sf:betaeubendes-geschoss",
    "kind": "sf",
    "mode": "and",
@@ -8302,7 +8248,7 @@
    "label": "KK 15"
   },
   {
-   "source": "sfext:sf-ungeheuer-taktik-gleiche-spezies",
+   "source": "sf:ungeheuer-taktik-einzelne-spezies",
    "target": "sf:ungeheuer-schlaechter-einzelne-spezies",
    "kind": "sf",
    "mode": "and",

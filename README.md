@@ -22,7 +22,7 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
    - SF prefixes and slash OR separators (for example `A / B` or `A/SF B`) are recognized; unspaced slashes inside ability names remain intact
    - `enables` edges: fighting style abilities unlock extended combat abilities (field "Erweiterte Kampfsonderfertigkeiten")
    - Unresolvable or ambiguous texts end up in the review list
-3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, live search with an autosuggest dropdown (up to 8 ranked suggestions, keyboard navigation) that jumps to matches, selection highlighting of direct neighbors, a force/hierarchical layout toggle (attributes always at the top) and a static list as no-JS fallback.
+3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, live search with an autosuggest dropdown (up to 8 ranked suggestions, keyboard navigation) that jumps to matches, selection highlighting of direct neighbors, label decluttering with a label-aware collider, hierarchical layout by default with a force layout toggle (attributes always at the top) and a static list as no-JS fallback.
 
 See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).
 

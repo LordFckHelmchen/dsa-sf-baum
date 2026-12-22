@@ -21,7 +21,7 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
    - OR links (e.g. `GE 15 oder KK 15`)
    - SF prefixes and slash OR separators (for example `A / B` or `A/SF B`) are recognized; unspaced slashes inside ability names remain intact
    - `enables` edges: fighting style abilities unlock extended combat abilities (field "Erweiterte Kampfsonderfertigkeiten")
-   - "Passender Kampfstil" tables on extended ability pages also create enables edges, with duplicates removed
+   - "Passender Kampfstil" tables and "Passende Kampfstile" paragraphs on extended ability pages also create enables edges, with duplicates removed
    - Unresolvable or ambiguous texts end up in the review list
 3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, live search with an autosuggest dropdown (up to 8 ranked suggestions, keyboard navigation) that jumps to matches, selection highlighting of direct neighbors, label decluttering with a label-aware collider, hierarchical layout by default showing only selected, hovered and directly related labels, with a force layout toggle (attributes always at the top) and a static list as no-JS fallback.
 
@@ -53,6 +53,8 @@ uv run pytest
 ## Weekly data update
 
 The `weekly-update` workflow (`.github/workflows/weekly-update.yml`) crawls the rule wiki every Sunday at 03:00 UTC and on demand via `workflow_dispatch`. It replays the crawler, parser and generator from a clean `data/raw/`, runs the test suite and writes `UPDATE_REPORT.md` with the changes (added/removed/changed detail pages, nodes and edges). The report is shown in the workflow run summary.
+
+Generated manifests, graph edges, unclassified links and review items use canonical ordering, so repeated crawls produce minimal diffs.
 
 If the tracked files under `data/` changed, the workflow commits them together with the report on a branch `update/<date>-<run id>` and opens a pull request. Merging that PR updates the database and triggers the Pages deployment. Without data changes no PR is opened.
 

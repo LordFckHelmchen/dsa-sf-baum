@@ -58,6 +58,10 @@ TEMPLATE = r"""<!DOCTYPE html>
   .link.hl { stroke: #4f9cf9; stroke-opacity: 1; stroke-width: 2px; }
   .link.hl.enables { stroke: #a371f7; }
   .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
+  .labels-collapsed .label { visibility: hidden; }
+  .labels-collapsed .label.selected,
+  .labels-collapsed .label.highlighted,
+  .labels-collapsed .label.hovered { visibility: visible; opacity: 1; }
   #fallback { padding: 16px; font-size: 13px; }
   #fallback li { margin-bottom: 4px; }
 </style>
@@ -75,7 +79,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   </div>
 </header>
 <div id="toolbar">
-  <button id="layout-toggle">Layout: Force</button>
+  <button id="layout-toggle">Layout: Hierarchisch</button>
   <div id="search-wrap">
     <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
     <div id="suggestions" role="listbox"></div>
@@ -112,7 +116,10 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
-const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => container.attr("transform", event.transform));
+const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => {
+  container.attr("transform", event.transform);
+  container.classed("labels-collapsed", event.transform.k < 1);
+});
 svg.call(zoom);
 
 const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
@@ -122,7 +129,8 @@ const simulation = d3.forceSimulation(nodes)
   .force("link", d3.forceLink(links).id(d => d.id).distance(d => d.kind === "stage_chain" ? 70 : 110))
   .force("charge", d3.forceManyBody().strength(-320))
   .force("center", d3.forceCenter(width / 2, height / 2))
-  .force("collide", d3.forceCollide(28));
+  .force("collide", d3.forceCollide(d => Math.max(28, d.label.length * 4)).iterations(2))
+  .stop();
 
 function baseArrow(d) {
   if (d.kind === "enables") return "url(#arrow-enables)";
@@ -139,6 +147,12 @@ const node = container.append("g").selectAll("circle").data(nodes).join("circle"
 node.append("title").text(d => d.label);
 const label = container.append("g").selectAll("text").data(nodes).join("text")
   .attr("class", "label").text(d => d.label);
+node.on("mouseover", (event, d) => {
+  label.filter(n => n.id === d.id).classed("hovered", true);
+});
+node.on("mouseout", (event, d) => {
+  label.filter(n => n.id === d.id).classed("hovered", false);
+});
 
 const adj = new Map();
 GRAPH.edges.forEach(e => {
@@ -153,7 +167,9 @@ function applyStyles() {
   const rel = selectedId ? new Set([selectedId, ...(adj.get(selectedId) || [])]) : null;
   const dimNode = n => (rel && !rel.has(n.id)) || (searchMatches && !searchMatches.has(n.id));
   node.classed("dim", dimNode).classed("selected", n => n.id === selectedId);
-  label.classed("dim", dimNode);
+  label.classed("dim", dimNode)
+       .classed("selected", n => n.id === selectedId)
+       .classed("highlighted", n => rel && rel.has(n.id));
   const dimEdge = l => rel && l.source.id !== selectedId && l.target.id !== selectedId;
   link.classed("dim", dimEdge)
       .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId))
@@ -240,7 +256,7 @@ function applyHierarchical() {
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
 }
 
-let layoutMode = "force";
+let layoutMode = "hierarchical";
 
 function setLayout(mode) {
   layoutMode = mode;
@@ -412,6 +428,8 @@ searchInput.addEventListener("keydown", (event) => {
 });
 
 searchInput.addEventListener("blur", hideSuggestions);
+
+setLayout(layoutMode);
 
 document.getElementById("stats").textContent =
   "Build " + BUILD_VERSION + " · " + GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";

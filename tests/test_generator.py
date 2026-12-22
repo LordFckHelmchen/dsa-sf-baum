@@ -49,6 +49,9 @@ def test_generated_html_is_self_contained_without_placeholders(tmp_path, monkeyp
     assert "__D3__" not in html
     assert "__DATA__" not in html
     assert "__FALLBACK__" not in html
+    assert "__BUILD_VERSION__" not in html
+    assert "BUILD_VERSION" in html
+    assert "Build " in html
     assert 'id="suggestions"' in html
     assert 'id="arrow-default"' in html
 

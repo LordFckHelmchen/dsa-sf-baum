@@ -9,6 +9,7 @@ import json
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
+from dsa_sf_baum.version import build_version
 
 ROOT = find_root()
 GRAPH_IN = ROOT / "data" / "sf_graph.json"
@@ -104,6 +105,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <noscript><div id="fallback">__FALLBACK__</div></noscript>
 <script>__D3__</script>
 <script>
+const BUILD_VERSION = __BUILD_VERSION__;
 const GRAPH = __DATA__;
 const COLORS = { sf: "#4f9cf9", attribute: "#3fb950", skill: "#d29922", external: "#8b949e" };
 const svg = d3.select("#graph");
@@ -388,7 +390,7 @@ searchInput.addEventListener("keydown", (event) => {
 searchInput.addEventListener("blur", hideSuggestions);
 
 document.getElementById("stats").textContent =
-  GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";
+  "Build " + BUILD_VERSION + " · " + GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";
 </script>
 </body>
 </html>
@@ -414,10 +416,12 @@ def fallback_list(graph: dict) -> str:
 def main() -> None:
     graph = json.loads(GRAPH_IN.read_text(encoding="utf-8"))
     d3_code = D3_PATH.read_text(encoding="utf-8")
+    build = build_version(ROOT)
     html = (TEMPLATE
             .replace("__D3__", d3_code)
             .replace("__DATA__", json.dumps(graph, ensure_ascii=False))
-            .replace("__FALLBACK__", fallback_list(graph)))
+            .replace("__FALLBACK__", fallback_list(graph))
+            .replace("__BUILD_VERSION__", json.dumps(build)))
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(html, encoding="utf-8")
     print(f"Written {OUT} ({OUT.stat().st_size / 1024:.0f} KB)")

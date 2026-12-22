@@ -178,3 +178,35 @@ def test_generic_placeholder_kept_without_enables_and_noted(tmp_path, monkeypatc
     assert any(edge["label"] == "passende Kampfstilsonderfertigkeit" for edge in graph["edges"])
     review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
     assert "Generic style prerequisite without concrete style link" in review
+
+
+def test_matching_style_table_adds_enables_edges_without_duplicates(tmp_path, monkeypatch):
+    table = (
+        '<table><tr><td><strong>Passender Kampfstil: </strong></td>'
+        '<td><a href="StyleA.html">Test-Stil</a></td></tr>'
+        '<tr><td></td><td><a href="StyleB.html">Other-Stil</a></td></tr>'
+        '<tr><td></td><td><a href="Missing.html">Missing-Stil</a></td></tr></table>'
+    )
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "StyleA",
+                "title": "Test-Stil",
+                "prereq": "keine",
+                "fields": (
+                    '<p><strong>Erweiterte Kampfsonderfertigkeiten:</strong> '
+                    '<a href="Extended.html">Extended</a></p>'
+                ),
+            },
+            {"name": "StyleB", "title": "Other-Stil"},
+            {"name": "Extended", "title": "Extended", "prereq": "KK 13", "fields": table},
+        ],
+    )
+
+    enables = [edge for edge in graph["edges"] if edge["kind"] == "enables"]
+    assert len([edge for edge in enables if edge["source"] == "sf:test-stil" and edge["target"] == "sf:extended"]) == 1
+    assert len([edge for edge in enables if edge["source"] == "sf:other-stil" and edge["target"] == "sf:extended"]) == 1
+    review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
+    assert "Matching style not in crawled pages" in review

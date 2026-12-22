@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 387,
-  "edges": 771
+  "nodes": 386,
+  "edges": 871
  },
  "nodes": [
   {
@@ -2728,12 +2728,6 @@
    "external": true
   },
   {
-   "id": "sfext:passende-kampfstilsonderfertigkeit",
-   "label": "passende Kampfstilsonderfertigkeit",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:praeziser-schuss",
    "label": "Präziser Schuss I",
    "type": "external",
@@ -2942,11 +2936,179 @@
    "label": "Zu Fall bringen"
   },
   {
+   "source": "sf:al-drakorhim-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Al’Drakorhim-Stil"
+  },
+  {
+   "source": "sf:baburin-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baburin-Stil"
+  },
+  {
+   "source": "sf:jaeger-der-verfluchten-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Jäger der Verfluchten-Stil"
+  },
+  {
+   "source": "sf:mantikor-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mantikor-Stil"
+  },
+  {
+   "source": "sf:neetha-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Neetha-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil-des-windhags",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil des Windhags"
+  },
+  {
+   "source": "sf:sonnenlegion-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sonnenlegion-Stil"
+  },
+  {
+   "source": "sf:xorlosch-stil",
+   "target": "sf:aufspiessen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Xorlosch-Stil"
+  },
+  {
    "source": "attr:KK:13",
    "target": "sf:binden",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
+  },
+  {
+   "source": "sf:adersin-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adersin-Stil"
+  },
+  {
+   "source": "sf:alter-adersin-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Alter Adersin-Stil"
+  },
+  {
+   "source": "sf:balboram-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Balboram-Stil"
+  },
+  {
+   "source": "sf:comante-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Comante-Stil"
+  },
+  {
+   "source": "sf:elenvina-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Elenvina-Stil"
+  },
+  {
+   "source": "sf:eroscham-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eroscham-Stil"
+  },
+  {
+   "source": "sf:fedorino-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Fedorino-Stil"
+  },
+  {
+   "source": "sf:festum-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Festum-Stil"
+  },
+  {
+   "source": "sf:havena-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Havena-Stil"
+  },
+  {
+   "source": "sf:klippag-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Klippag-Stil"
+  },
+  {
+   "source": "sf:metessa-galora-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Metessa-Galora-Stil"
+  },
+  {
+   "source": "sf:scanlail-ni-uinin-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Scanlail-ni-Uinin-Stil"
+  },
+  {
+   "source": "sf:tannhaus-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tannhaus-Stil"
+  },
+  {
+   "source": "sf:tulamidischer-balayan-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tulamidischer Balayan-Stil"
+  },
+  {
+   "source": "sf:vinsalt-stil",
+   "target": "sf:binden",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Vinsalt-Stil"
   },
   {
    "source": "sf:berittener-kampf",
@@ -2956,11 +3118,53 @@
    "label": "Berittener Kampf"
   },
   {
+   "source": "sf:baliho-stil",
+   "target": "sf:breschenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baliho-Stil"
+  },
+  {
+   "source": "sf:echsenreiter-stil",
+   "target": "sf:breschenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Echsenreiter-Stil"
+  },
+  {
+   "source": "sf:ferdoker-lanzerinnen-stil",
+   "target": "sf:breschenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ferdoker-Lanzerinnen-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:breschenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:breschenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
    "source": "skill:fahrzeuge:10",
    "target": "sf:fahrender-schuetze",
    "kind": "skill",
    "mode": "and",
    "label": "Fahrzeuge 10"
+  },
+  {
+   "source": "sf:baburin-stil",
+   "target": "sf:fahrender-schuetze",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baburin-Stil"
   },
   {
    "source": "sf:berittener-kampf",
@@ -2991,11 +3195,53 @@
    "label": "GE 13"
   },
   {
+   "source": "sf:rondras-schutz-stil",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Schutz-Stil"
+  },
+  {
+   "source": "sf:sappeur-stil",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sappeur-Stil"
+  },
+  {
+   "source": "sf:sarvinio-della-monte-stil",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sarvinio della Monte-Stil"
+  },
+  {
    "source": "sf:finte",
    "target": "sf:antaeuschen",
    "kind": "sf",
    "mode": "and",
    "label": "Finte I/II/III (je nach Antäuschen-Stufe)"
+  },
+  {
+   "source": "sf:metessa-galora-stil",
+   "target": "sf:antaeuschen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Metessa-Galora-Stil"
+  },
+  {
+   "source": "sf:punin-stil",
+   "target": "sf:antaeuschen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Punin-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:antaeuschen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil"
   },
   {
    "source": "attr:KK:13",
@@ -3019,11 +3265,53 @@
    "label": "Wuchtschlag I"
   },
   {
+   "source": "sf:eroscham-stil",
+   "target": "sf:aufliegende-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eroscham-Stil"
+  },
+  {
+   "source": "sf:seekrieger-stil",
+   "target": "sf:aufliegende-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Seekrieger-Stil"
+  },
+  {
+   "source": "sf:winhall-stil",
+   "target": "sf:aufliegende-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Winhall-Stil"
+  },
+  {
    "source": "skill:tierkunde:6",
    "target": "sf:blattschuss",
    "kind": "skill",
    "mode": "and",
    "label": "Tierkunde 6"
+  },
+  {
+   "source": "sf:neersand-stil",
+   "target": "sf:blattschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Neersand-Stil"
+  },
+  {
+   "source": "sf:odilmar-stil",
+   "target": "sf:blattschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Odilmar-Stil"
+  },
+  {
+   "source": "sf:valaria-stil",
+   "target": "sf:blattschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Valaria-Stil"
   },
   {
    "source": "attr:GE:13",
@@ -3033,11 +3321,235 @@
    "label": "GE 13"
   },
   {
+   "source": "sf:achazschleicher-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Achazschleicher-Stil"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:al-drakorhim-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Al’Drakorhim-Stil"
+  },
+  {
+   "source": "sf:ardariten-stil-passiv",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ardariten-Stil"
+  },
+  {
+   "source": "sf:eidechsenkrieger-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eidechsenkrieger-Stil"
+  },
+  {
+   "source": "sf:hand-borons-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hand-Borons-Stil"
+  },
+  {
+   "source": "sf:jaeger-der-verfluchten-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Jäger der Verfluchten-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tarisharim-stil-passiv",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tarisharim-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:blitzreflexe",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Falke oder Rabe)"
+  },
+  {
    "source": "attr:IN:15",
    "target": "sf:defensives-verhalten",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 15"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:aranischer-sippenkrieger-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Aranischer Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:bannstrahler-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bannstrahler-Stil"
+  },
+  {
+   "source": "sf:bruthueter-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bruthüter-Stil"
+  },
+  {
+   "source": "sf:eidechsenkrieger-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eidechsenkrieger-Stil"
+  },
+  {
+   "source": "sf:eslamsgrund-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eslamsgrund-Stil"
+  },
+  {
+   "source": "sf:hornissenschwarm-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hornissenschwarm-Stil"
+  },
+  {
+   "source": "sf:klippag-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Klippag-Stil"
+  },
+  {
+   "source": "sf:leddici-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Leddici-Stil"
+  },
+  {
+   "source": "sf:methumis-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Methumis-Stil"
+  },
+  {
+   "source": "sf:rabengarde-stil-passiv",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rabengarde-Stil"
+  },
+  {
+   "source": "sf:rhodenstein-stil-passiv",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rhodenstein-Stil"
+  },
+  {
+   "source": "sf:rommilys-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rommilys-Stil"
+  },
+  {
+   "source": "sf:rosenritter-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rosenritter-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:sonnenlegion-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sonnenlegion-Stil"
+  },
+  {
+   "source": "sf:tannhaus-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tannhaus-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Gebirgsbock oder Mammut)"
+  },
+  {
+   "source": "sf:tulamidischer-balayan-stil",
+   "target": "sf:defensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tulamidischer Balayan-Stil"
   },
   {
    "source": "sf:drachenkampf-taktik",
@@ -3054,6 +3566,13 @@
    "label": "Spießgespann"
   },
   {
+   "source": "sf:xorlosch-stil",
+   "target": "sf:drachentod",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Xorlosch-Stil"
+  },
+  {
    "source": "attr:KK:15",
    "target": "sf:drehwurf",
    "kind": "attribute",
@@ -3068,6 +3587,13 @@
    "label": "Präzisen Schuss/Wurf I"
   },
   {
+   "source": "sf:wulfgar-stil",
+   "target": "sf:drehwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Wulfgar-Stil"
+  },
+  {
    "source": "attr:GE:13",
    "target": "sf:eisenfaust",
    "kind": "attribute",
@@ -3080,6 +3606,20 @@
    "kind": "attribute",
    "mode": "or",
    "label": "KK 13"
+  },
+  {
+   "source": "sf:boxer-stil",
+   "target": "sf:eisenfaust",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Boxer-Stil"
+  },
+  {
+   "source": "sf:phexcaer-gossen-stil",
+   "target": "sf:eisenfaust",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Phexcaer Gossen-Stil"
   },
   {
    "source": "skill:tierkunde:10",
@@ -3103,11 +3643,53 @@
    "label": "Drachenkampf-Taktik"
   },
   {
+   "source": "sf:birkholt-stil",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Birkholt-Stil"
+  },
+  {
+   "source": "sf:xorlosch-stil",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Xorlosch-Stil"
+  },
+  {
    "source": "attr:IN:15",
    "target": "sf:extremschuss",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 15"
+  },
+  {
+   "source": "sf:ederion-stil",
+   "target": "sf:extremschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ederion-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:extremschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:extremschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:extremschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Falke)"
   },
   {
    "source": "attr:FF:13",
@@ -3117,11 +3699,74 @@
    "label": "FF 13"
   },
   {
-   "source": "sfext:passende-kampfstilsonderfertigkeit",
-   "target": "sf:geschickter-wurf",
-   "kind": "sf",
+   "source": "sf:ayshara-stil",
+   "target": "sf:fixierungsschuss",
+   "kind": "enables",
    "mode": "and",
-   "label": "passende Kampfstilsonderfertigkeit"
+   "label": "Ayshara-Stil"
+  },
+  {
+   "source": "sf:ederion-stil",
+   "target": "sf:fixierungsschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ederion-Stil"
+  },
+  {
+   "source": "sf:irbrasch-stil",
+   "target": "sf:fixierungsschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Irbrasch-Stil"
+  },
+  {
+   "source": "sf:odilmar-stil",
+   "target": "sf:fixierungsschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Odilmar-Stil"
+  },
+  {
+   "source": "sf:ayshara-stil",
+   "target": "sf:geschickter-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ayshara-Stil"
+  },
+  {
+   "source": "sf:bornlaendisches-raufen",
+   "target": "sf:haltegriff-brechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bornländisches Raufen"
+  },
+  {
+   "source": "sf:gladiatoren-stil",
+   "target": "sf:haltegriff-brechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gladiatoren-Stil"
+  },
+  {
+   "source": "sf:mercenario-stil",
+   "target": "sf:haltegriff-brechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mercenario-Stil"
+  },
+  {
+   "source": "sf:zyklopaeisches-ringen",
+   "target": "sf:haltegriff-brechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zyklopäisches Ringen"
+  },
+  {
+   "source": "sf:hruruzat-stil",
+   "target": "sf:handkantenschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hruruzat-Stil"
   },
   {
    "source": "sf:kernschuss",
@@ -3138,11 +3783,95 @@
    "label": "Präziser Schuss/Wurf I"
   },
   {
+   "source": "sf:dschungelschleicher-stil",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Dschungelschleicher-Stil"
+  },
+  {
+   "source": "sf:valaria-stil",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Valaria-Stil"
+  },
+  {
+   "source": "sf:vinsalt-stil",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Vinsalt-Stil"
+  },
+  {
    "source": "sf:sturmangriff",
    "target": "sf:machtvoller-sturmangriff",
    "kind": "sf",
    "mode": "and",
    "label": "Sturmangriff"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil (andere Schulen)"
+  },
+  {
+   "source": "sf:fasarer-blutgruben-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Fasarer-Blutgruben-Stil"
+  },
+  {
+   "source": "sf:hardas-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hardas-Stil"
+  },
+  {
+   "source": "sf:neetha-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Neetha-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Mammut, Nashorn oder Wildschwein)"
+  },
+  {
+   "source": "sf:zholochai-stil",
+   "target": "sf:machtvoller-sturmangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zholochai-Stil"
   },
   {
    "source": "sf:wirbelangriff",
@@ -3152,11 +3881,60 @@
    "label": "Wirbelangriff"
   },
   {
+   "source": "sf:ishannah-al-kira-stil",
+   "target": "sf:machtvoller-wirbelangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ishannah-al’Kira-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:machtvoller-wirbelangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Vielfraß)"
+  },
+  {
+   "source": "sf:ederion-stil",
+   "target": "sf:meister-elfischer-waffen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ederion-Stil"
+  },
+  {
+   "source": "sf:hardas-stil",
+   "target": "sf:meister-zwergischer-waffen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hardas-Stil"
+  },
+  {
    "source": "sf:wurf",
    "target": "sf:meisterlicher-wurf",
    "kind": "sf",
    "mode": "and",
    "label": "Wurf"
+  },
+  {
+   "source": "sf:hammerfaust-stil",
+   "target": "sf:meisterlicher-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hammerfaust-Stil"
+  },
+  {
+   "source": "sf:unauer-schule",
+   "target": "sf:meisterlicher-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Unauer Schule"
+  },
+  {
+   "source": "sf:zyklopaeisches-ringen",
+   "target": "sf:meisterlicher-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zyklopäisches Ringen"
   },
   {
    "source": "sf:turnierreiterei",
@@ -3166,6 +3944,20 @@
    "label": "Turnierreiterei"
   },
   {
+   "source": "sf:gareth-stil",
+   "target": "sf:meisterlicher-turnierreiter",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gareth-Stil"
+  },
+  {
+   "source": "sf:punin-stil",
+   "target": "sf:meisterlicher-turnierreiter",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Punin-Stil"
+  },
+  {
    "source": "sf:umrennen",
    "target": "sf:meisterliches-umrennen",
    "kind": "sf",
@@ -3173,11 +3965,67 @@
    "label": "Umrennen"
   },
   {
+   "source": "sf:sappeur-stil",
+   "target": "sf:meisterliches-umrennen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sappeur-Stil"
+  },
+  {
    "source": "attr:MU:13",
    "target": "sf:miese-tricks",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
+  },
+  {
+   "source": "sf:garether-gossen-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Garether-Gossen-Stil"
+  },
+  {
+   "source": "sf:fasarer-blutgruben-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Fasarer-Blutgruben-Stil"
+  },
+  {
+   "source": "sf:phexcaer-gossen-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Phexcaer-Gossen-Stil"
+  },
+  {
+   "source": "sf:sarvinio-della-monte-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sarvinio della Monte-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:miese-tricks",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Feuermolch, Fischotter &amp; Vielfraß)"
   },
   {
    "source": "attr:IN:13",
@@ -3194,11 +4042,109 @@
    "label": "Schnellladen (der jeweiligen Kampftechnik)"
   },
   {
+   "source": "sf:dschungelschleicher-stil",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Dschungelschleicher-Stil (Blasrohre oder Wurfwaffen)"
+  },
+  {
+   "source": "sf:irbrasch-stil",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Irbrasch-Stil (nur Balläster, Eisenwälder u. Leichte Armbrust)"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
    "source": "attr:MU:13",
    "target": "sf:nervoes-machen",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:balboram-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Balboram-Stil"
+  },
+  {
+   "source": "sf:efferdanez-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Efferdanez-Stil"
+  },
+  {
+   "source": "sf:geisterkrieger-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Geisterkrieger-Stil"
+  },
+  {
+   "source": "sf:metessa-galora-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Metessa-Galora-Stil"
+  },
+  {
+   "source": "sf:oloranthe-della-cerrano-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Oloranthe della Cerrano-Stil"
+  },
+  {
+   "source": "sf:ottajasko-rekker-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ottajasko-Rekker-Stil"
+  },
+  {
+   "source": "sf:sarvinio-della-monte-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sarvinio della Monte-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:nervoes-machen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Nashorn oder Wildschwein)"
   },
   {
    "source": "attr:MU:15",
@@ -3208,11 +4154,228 @@
    "label": "MU 15"
   },
   {
+   "source": "sf:adoru-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil (Eisengriff)"
+  },
+  {
+   "source": "sf:bannstrahler-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bannstrahler-Stil"
+  },
+  {
+   "source": "sf:beni-uchak-ni-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Beni Uchakâni-Stil"
+  },
+  {
+   "source": "sf:chaz-zchakrr-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Chaz’Zchakrr-Stil"
+  },
+  {
+   "source": "sf:cerrano-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Cerrano-Stil"
+  },
+  {
+   "source": "sf:endijian-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Endijian-Stil"
+  },
+  {
+   "source": "sf:eslamsgrund-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eslamsgrund-Stil"
+  },
+  {
+   "source": "sf:geisterkrieger-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Geisterkrieger-Stil"
+  },
+  {
+   "source": "sf:gesichtslose-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gesichtslose-Stil"
+  },
+  {
+   "source": "sf:hornissenschwarm-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hornissenschwarm-Stil"
+  },
+  {
+   "source": "sf:leddici-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Leddici-Stil"
+  },
+  {
+   "source": "sf:mantikor-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mantikor-Stil"
+  },
+  {
+   "source": "sf:methumis-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Methumis-Stil"
+  },
+  {
+   "source": "sf:plaenkler-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Plänkler-Stil"
+  },
+  {
+   "source": "sf:rommilys-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rommilys-Stil"
+  },
+  {
+   "source": "sf:rosenritter-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rosenritter-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Bär, Säbelzahntiger oder Wolf)"
+  },
+  {
+   "source": "sf:zholochai-stil",
+   "target": "sf:offensives-verhalten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zholochai-Stil"
+  },
+  {
    "source": "attr:MU:13",
    "target": "sf:reizen",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:aranischer-sippenkrieger-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Aranischer Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:chaz-zchakrr-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Chaz’Zchakrr-Stil"
+  },
+  {
+   "source": "sf:echsenreiter-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Echsenreiter-Stil"
+  },
+  {
+   "source": "sf:eidechsenkrieger-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eidechsenkrieger-Stil"
+  },
+  {
+   "source": "sf:olochtai-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Olochtai-Stil"
+  },
+  {
+   "source": "sf:plaenkler-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Plänkler-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:reizen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:riskanter-schuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Adler)"
+  },
+  {
+   "source": "sf:valaria-stil",
+   "target": "sf:riskanter-schuss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Valaria-Stil"
   },
   {
    "source": "attr:FF:13",
@@ -3222,11 +4385,102 @@
    "label": "FF 13"
   },
   {
+   "source": "sf:irbrasch-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Irbrasch-Stil"
+  },
+  {
+   "source": "sf:pelleas-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Pelleas-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:rueckendeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Adler oder Eule)"
+  },
+  {
    "source": "attr:MU:13",
    "target": "sf:schmerzwut",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
+  },
+  {
+   "source": "sf:chaz-zchakrr-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Chaz’Zchakrr-Stil"
+  },
+  {
+   "source": "sf:hardas-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hardas-Stil"
+  },
+  {
+   "source": "sf:olochtai-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Olochtai-Stil"
+  },
+  {
+   "source": "sf:rondras-schutz-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Schutz-Stil"
+  },
+  {
+   "source": "sf:stammeskrieger-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Stammeskrieger-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Bär)"
+  },
+  {
+   "source": "sf:zholochai-stil",
+   "target": "sf:schmerzwut",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zholochai-Stil"
   },
   {
    "source": "attr:KK:15",
@@ -3243,6 +4497,13 @@
    "label": "Präziser Schuss/Wurf II"
   },
   {
+   "source": "sf:pelleas-stil",
+   "target": "sf:sprungwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Pelleas-Stil"
+  },
+  {
    "source": "skill:kriegskunst:6",
    "target": "sf:taktik-durchbrechen",
    "kind": "skill",
@@ -3257,11 +4518,165 @@
    "label": "Talentstilsonderfertigkeit"
   },
   {
+   "source": "sf:eslamsgrund-stil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eslamsgrund-Stil"
+  },
+  {
+   "source": "sf:hornissenschwarm-stil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hornissenschwarm-Stil"
+  },
+  {
+   "source": "sf:methumis-stil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Methumis-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:achazschleicher-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Achazschleicher-Stil"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:animisten-stil-der-tapo-tikaute",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Animisten-Stil der Tapo-Tikaute"
+  },
+  {
+   "source": "sf:ayshara-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ayshara-Stil"
+  },
+  {
+   "source": "sf:dschungelschleicher-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Dschungelschleicher-Stil"
+  },
+  {
+   "source": "sf:efferdanez-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Efferdanez-Stil"
+  },
+  {
+   "source": "sf:hand-borons-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hand-Borons-Stil"
+  },
+  {
+   "source": "sf:odilmar-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Odilmar-Stil"
+  },
+  {
+   "source": "sf:pelleas-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Pelleas-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Säbelzahntiger)"
+  },
+  {
+   "source": "sf:wulfgar-stil",
+   "target": "sf:tiefe-wunde",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Wulfgar-Stil"
+  },
+  {
    "source": "sf:aufmerksamkeit",
    "target": "sf:verbesserte-aufmerksamkeit",
    "kind": "sf",
    "mode": "and",
    "label": "Aufmerksamkeit"
+  },
+  {
+   "source": "sf:aranischer-sippenkrieger-stil",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Aranischer Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:bruthueter-stil",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bruthüter-Stil"
+  },
+  {
+   "source": "sf:eslamsgrund-stil",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eslamsgrund-Stil"
+  },
+  {
+   "source": "sf:gardisten-stil",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gardisten-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:verbesserte-aufmerksamkeit",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
   },
   {
    "source": "sf:betaeubungsschlag",
@@ -3271,6 +4686,13 @@
    "label": "Betäubungsschlag"
   },
   {
+   "source": "sf:gardisten-stil",
+   "target": "sf:verbesserter-betaeubungsschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gardisten-Stil"
+  },
+  {
    "source": "sf:doppelangriff",
    "target": "sf:verbesserter-doppelangriff",
    "kind": "sf",
@@ -3278,11 +4700,25 @@
    "label": "Doppelangriff"
   },
   {
+   "source": "sf:ishannah-al-kira-stil",
+   "target": "sf:verbesserter-doppelangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ishannah-al’Kira-Stil"
+  },
+  {
    "source": "sf:schwitzkasten",
    "target": "sf:verbesserter-schwitzkasten",
    "kind": "sf",
    "mode": "and",
    "label": "Schwitzkasten"
+  },
+  {
+   "source": "sf:gardisten-stil",
+   "target": "sf:verbesserter-schwitzkasten",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gardisten-Stil"
   },
   {
    "source": "skill:verbergen:6",
@@ -3299,6 +4735,27 @@
    "label": "Schnellziehen"
   },
   {
+   "source": "sf:achazschleicher-stil",
+   "target": "sf:versteckte-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Achazschleicher-Stil"
+  },
+  {
+   "source": "sf:hand-borons-stil",
+   "target": "sf:versteckte-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hand-Borons-Stil"
+  },
+  {
+   "source": "sf:sefirasab-stil",
+   "target": "sf:versteckte-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sefirasab-Sti"
+  },
+  {
    "source": "attr:GE:15",
    "target": "sf:zweifacher-reiterangriff",
    "kind": "attribute",
@@ -3313,11 +4770,207 @@
    "label": "Berittener Kampf"
   },
   {
+   "source": "sf:adoru-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:distelritter",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Distelritter-Stil"
+  },
+  {
+   "source": "sf:echsenreiter-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Echsenreiter-Stil"
+  },
+  {
+   "source": "sf:golgariten-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Golgariten-Stil"
+  },
+  {
+   "source": "sf:punin-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Punin-Stil"
+  },
+  {
+   "source": "sf:ritter-des-neuen-pfades-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ritter des neuen Pfades-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
    "source": "attr:KK:13",
    "target": "sf:fussfeger",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
+  },
+  {
+   "source": "sf:hruruzat-stil",
+   "target": "sf:fussfeger",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hruruzat-Stil"
+  },
+  {
+   "source": "sf:unauer-schule",
+   "target": "sf:fussfeger",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Unauer Schule"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:amazonen-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Amazonen-Stil"
+  },
+  {
+   "source": "sf:ardariten-stil-passiv",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ardariten-Stil"
+  },
+  {
+   "source": "sf:azilajid-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Azilajid-Stil"
+  },
+  {
+   "source": "sf:dajin-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Dajin-Stil"
+  },
+  {
+   "source": "sf:endijian-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Endijian-Stil"
+  },
+  {
+   "source": "sf:ishannah-al-kira-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ishannah-al’Kira-Stil"
+  },
+  {
+   "source": "sf:rahjakavalier-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rahjakavalier-Stil"
+  },
+  {
+   "source": "sf:rhodenstein-stil-passiv",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rhodenstein-Stil"
+  },
+  {
+   "source": "sf:rondras-trutz-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Trutz-Stil"
+  },
+  {
+   "source": "sf:sefirasab-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sefirasab-Stil"
+  },
+  {
+   "source": "sf:tarisharim-stil-passiv",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tarisharim-Stil"
+  },
+  {
+   "source": "sf:vinsalt-stil",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Vinsalt-Stil"
+  },
+  {
+   "source": "sf:yppolitaner-stil-passiv",
+   "target": "sf:hohe-klinge",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Yppolitaner-Stil"
+  },
+  {
+   "source": "sf:bornlaendisches-raufen",
+   "target": "sf:kopfstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bornländisches Raufen"
+  },
+  {
+   "source": "sf:garether-gossen-stil",
+   "target": "sf:kopfstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Garether Gossen-Stil"
+  },
+  {
+   "source": "sf:hammerfaust-stil",
+   "target": "sf:kopfstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hammerfaust-Stil"
+  },
+  {
+   "source": "sf:mercenario-stil",
+   "target": "sf:kopfstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mercenario-Stil"
   },
   {
    "source": "attr:KK:15",
@@ -3334,11 +4987,130 @@
    "label": "Rundumschlag I"
   },
   {
+   "source": "sf:adoru-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:beni-uchak-ni-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Beni Uchakâni-Stil"
+  },
+  {
+   "source": "sf:cendrasch-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Cendrasch-Stil"
+  },
+  {
+   "source": "sf:golgariten-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Golgariten-Stil"
+  },
+  {
+   "source": "sf:hylailos-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hylailos-Stil"
+  },
+  {
+   "source": "sf:mantikor-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mantikor-Stil"
+  },
+  {
+   "source": "sf:rabengarde-stil-passiv",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rabengarde-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
    "source": "sf:lanzenangriff",
    "target": "sf:maechtiger-lanzenangriff",
    "kind": "sf",
    "mode": "and",
    "label": "Lanzenangriff"
+  },
+  {
+   "source": "sf:distelritter",
+   "target": "sf:maechtiger-lanzenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Distelritter-Stil"
+  },
+  {
+   "source": "sf:waldritter-stil",
+   "target": "sf:maechtiger-lanzenangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Waldritter-Stil"
+  },
+  {
+   "source": "sf:elenvina-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Elenvina-Stil"
+  },
+  {
+   "source": "sf:prem-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Prem-Stil"
+  },
+  {
+   "source": "sf:rondras-schutz-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Schutz-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:thorwal-stil",
+   "target": "sf:schilddeckung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Thorwal-Stil"
   },
   {
    "source": "attr:KK:13",
@@ -3348,11 +5120,130 @@
    "label": "KK 13"
   },
   {
+   "source": "sf:amazonen-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Amazonen-Stil"
+  },
+  {
+   "source": "sf:animisten-stil-der-tapo-tikaute",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Animisten-Stil der Tapo-Tikaute"
+  },
+  {
+   "source": "sf:baliho-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baliho-Stil"
+  },
+  {
+   "source": "sf:birkholt-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Birkholt-Stil"
+  },
+  {
+   "source": "sf:distelritter",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Distelritter-Stil"
+  },
+  {
+   "source": "sf:eroscham-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Eroscham-Stil"
+  },
+  {
+   "source": "sf:golgariten-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Golgariten-Stil"
+  },
+  {
+   "source": "sf:oloranthe-della-cerrano-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Oloranthe della Cerrano-Stil"
+  },
+  {
+   "source": "sf:ritter-des-alten-wegs-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ritter des alten Wegs-Stil"
+  },
+  {
+   "source": "sf:ritter-des-neuen-pfades-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ritter des neuen Pfades-Stil"
+  },
+  {
+   "source": "sf:scanlail-ni-uinin-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Scanlail ni Uinin-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
+   "source": "sf:sonnenlegion-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sonnenlegion-Stil"
+  },
+  {
+   "source": "sf:winhall-stil",
+   "target": "sf:schildstoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Winhall-Stil"
+  },
+  {
    "source": "attr:KK:13",
    "target": "sf:schwinger",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
+  },
+  {
+   "source": "sf:boxer-stil",
+   "target": "sf:schwinger",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Boxer-Stil"
+  },
+  {
+   "source": "sf:hammerfaust-stil",
+   "target": "sf:schwinger",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hammerfaust-Stil"
   },
   {
    "source": "attr:GE:15",
@@ -3362,11 +5253,186 @@
    "label": "GE 15"
   },
   {
+   "source": "sf:al-drakorhim-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Al’Drakorhim-Stil"
+  },
+  {
+   "source": "sf:amazonen-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Amazonen-Stil"
+  },
+  {
+   "source": "sf:geisterkrieger-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Geisterkrieger-Stil"
+  },
+  {
+   "source": "sf:hylailos-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hylailos-Stil"
+  },
+  {
+   "source": "sf:marwan-sahib-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Marwan Sahib-Stil"
+  },
+  {
+   "source": "sf:mengbilla-stil",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mengbilla-Stil"
+  },
+  {
+   "source": "sf:seenritter",
+   "target": "sf:sprungangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Seenritter-Stil"
+  },
+  {
+   "source": "sf:gladiatoren-stil",
+   "target": "sf:sprungtritt",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gladiatoren-Stil"
+  },
+  {
+   "source": "sf:hruruzat-stil",
+   "target": "sf:sprungtritt",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Hruruzat-Stil"
+  },
+  {
+   "source": "sf:bornlaendisches-raufen",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bornländisches Raufen"
+  },
+  {
+   "source": "sf:boxer-stil",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Boxer-Stil"
+  },
+  {
+   "source": "sf:garether-gossen-stil",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Garether Gossen-Stil"
+  },
+  {
+   "source": "sf:gladiatoren-stil",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Gladiatoren-Stil"
+  },
+  {
+   "source": "sf:mercenario-stil",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mercenario-Stil"
+  },
+  {
+   "source": "sf:phexcaer-gossen-stil",
+   "target": "sf:tiefschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Phexcaer Gossen-Stil"
+  },
+  {
+   "source": "sf:balboram-stil",
+   "target": "sf:tod-von-links",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Balboram-Stil"
+  },
+  {
+   "source": "sf:fedorino-stil",
+   "target": "sf:tod-von-links",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Fedorino-Stil"
+  },
+  {
+   "source": "sf:rahjakavalier-stil",
+   "target": "sf:tod-von-links",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rahjakavalier-Stil"
+  },
+  {
+   "source": "sf:adersin-stil",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adersin-Stil"
+  },
+  {
+   "source": "sf:azilajid-stil",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Azilajid-Stil"
+  },
+  {
+   "source": "sf:comante-stil",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Comante-Stil"
+  },
+  {
+   "source": "sf:methumis-stil",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Methumis-Stil"
+  },
+  {
+   "source": "sf:tannhaus-stil",
+   "target": "sf:verkuerzte-waffenfuehrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tannhaus-Stil"
+  },
+  {
    "source": "attr:GE:15",
    "target": "sf:vollkommener-beschuetzer",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 15"
+  },
+  {
+   "source": "sf:adoru-stil",
+   "target": "sf:vollkommener-beschuetzer",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:myrmidonen-stil",
+   "target": "sf:vollkommener-beschuetzer",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Myrmidonen-Stil"
   },
   {
    "source": "attr:GE:15",
@@ -3376,6 +5442,34 @@
    "label": "GE 15"
   },
   {
+   "source": "sf:al-drakorhim-stil",
+   "target": "sf:vorbeiziehen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Alter Adersin-Stil"
+  },
+  {
+   "source": "sf:cerrano-stil",
+   "target": "sf:vorbeiziehen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Cerrano-Stil"
+  },
+  {
+   "source": "sf:rahjakavalier-stil",
+   "target": "sf:vorbeiziehen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rahjakavalier-Stil"
+  },
+  {
+   "source": "sf:rosenritter-stil",
+   "target": "sf:vorbeiziehen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rosenritter-Stil"
+  },
+  {
    "source": "sf:schwitzkasten",
    "target": "sf:wuergegriff",
    "kind": "sf",
@@ -3383,11 +5477,144 @@
    "label": "Schwitzkasten"
   },
   {
+   "source": "sf:unauer-schule",
+   "target": "sf:wuergegriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Unauer Schule"
+  },
+  {
+   "source": "sf:zyklopaeisches-ringen",
+   "target": "sf:wuergegriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Zyklopäisches Ringen"
+  },
+  {
    "source": "sfext:kk15",
    "target": "sf:waffenwurf",
    "kind": "sf",
    "mode": "and",
    "label": "KK15"
+  },
+  {
+   "source": "sf:elenvina-stil",
+   "target": "sf:waffenwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Elenvina-Stil"
+  },
+  {
+   "source": "sf:havena-stil",
+   "target": "sf:waffenwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Havena-Stil"
+  },
+  {
+   "source": "sf:mengbilla-stil",
+   "target": "sf:waffenwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mengbilla-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:waffenwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil-des-windhags",
+   "target": "sf:waffenwurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil des Windhags"
+  },
+  {
+   "source": "sf:ardariten-stil-passiv",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ardariten-Stil"
+  },
+  {
+   "source": "sf:bannstrahler-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bannstrahler-Stil"
+  },
+  {
+   "source": "sf:beni-uchak-ni-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Beni Uchakâni-Stil"
+  },
+  {
+   "source": "sf:cendrasch-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Cendrasch-Stil"
+  },
+  {
+   "source": "sf:comante-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Comante-Stil"
+  },
+  {
+   "source": "sf:dajin-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Dajin-Stil"
+  },
+  {
+   "source": "sf:mantikor-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mantikor-Stil"
+  },
+  {
+   "source": "sf:methumis-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Methumis-Stil"
+  },
+  {
+   "source": "sf:rhodenstein-stil-passiv",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rhodenstein-Stil"
+  },
+  {
+   "source": "sf:rondras-trutz-stil",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Trutz-Stil"
+  },
+  {
+   "source": "sf:tarisharim-stil-passiv",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tarisharim-Stil"
+  },
+  {
+   "source": "sf:yppolitaner-stil-passiv",
+   "target": "sf:weiter-schwung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Yppolitaner-Stil"
   },
   {
    "source": "attr:GE:15",
@@ -3404,6 +5631,69 @@
    "label": "KK15"
   },
   {
+   "source": "sf:adersin-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adersin-Stil"
+  },
+  {
+   "source": "sf:al-drakorhim-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Alter Adersin-Stil"
+  },
+  {
+   "source": "sf:baliho-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baliho-Stil"
+  },
+  {
+   "source": "sf:birkholt-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Birkholt-Stil"
+  },
+  {
+   "source": "sf:bruthueter-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Bruthüter-Stil"
+  },
+  {
+   "source": "sf:mantikor-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mantikor-Stil"
+  },
+  {
+   "source": "sf:marwan-sahib-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Marwan Sahib-Stil"
+  },
+  {
+   "source": "sf:neersand-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Neersand-Stil"
+  },
+  {
+   "source": "sf:rondras-trutz-stil",
+   "target": "sf:windmuehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Rondras Trutz-Stil"
+  },
+  {
    "source": "sfext:kk15",
    "target": "sf:wuchtiger-wurf",
    "kind": "sf",
@@ -3411,11 +5701,95 @@
    "label": "KK15"
   },
   {
+   "source": "sf:baburin-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Baburin-Stil"
+  },
+  {
+   "source": "sf:marwan-sahib-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Marwan Sahib-Stil"
+  },
+  {
+   "source": "sf:neersand-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Neersand-Stil"
+  },
+  {
+   "source": "sf:ottajasko-rekker-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ottajasko-Rekker-Stil"
+  },
+  {
+   "source": "sf:prem-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Prem-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:winhall-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Winhall-Stil"
+  },
+  {
+   "source": "sf:wulfgar-stil",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Wulfgar-Stil"
+  },
+  {
    "source": "sfext:kk15",
    "target": "sf:zertruemmern",
    "kind": "sf",
    "mode": "and",
    "label": "KK15"
+  },
+  {
+   "source": "sf:cendrasch-stil",
+   "target": "sf:zertruemmern",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Cendrasch-Stil"
+  },
+  {
+   "source": "sf:mengbilla-stil",
+   "target": "sf:zertruemmern",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Mengbilla-Stil"
+  },
+  {
+   "source": "sf:prem-stil",
+   "target": "sf:zertruemmern",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Prem-Stil"
+  },
+  {
+   "source": "sf:sappeur-stil",
+   "target": "sf:zertruemmern",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sappeur-Stil"
   },
   {
    "source": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
@@ -4727,6 +7101,20 @@
    "label": "KO 14"
   },
   {
+   "source": "sf:adoru-stil",
+   "target": "sf:eiserner-widerstand",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Adoru-Stil"
+  },
+  {
+   "source": "sf:myrmidonen-stil",
+   "target": "sf:eiserner-widerstand",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Myrmidonen-Stil"
+  },
+  {
    "source": "skill:kriegskunst:10",
    "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
    "kind": "skill",
@@ -4741,11 +7129,25 @@
    "label": "SF Ungeheuer-Taktik"
   },
   {
+   "source": "sf:jaeger-der-verfluchten-stil",
+   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Jäger der Verfluchten-Stil"
+  },
+  {
    "source": "sf:ausfall",
    "target": "sf:machtvoller-ausfall",
    "kind": "sf",
    "mode": "and",
    "label": "Ausfall"
+  },
+  {
+   "source": "sf:fedorino-stil",
+   "target": "sf:machtvoller-ausfall",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Fedorino-Stil"
   },
   {
    "source": "attr:GE:13",
@@ -4755,53 +7157,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:achazschleicher-stil",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:achazschleicher-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
-  },
-  {
-   "source": "sf:achazschleicher-stil",
-   "target": "sf:versteckte-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Versteckte Klinge"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:adersin-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:adersin-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:adersin-stil",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verkürzte Waffenführung"
-  },
-  {
-   "source": "sf:adersin-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
   },
   {
    "source": "attr:MU:13",
@@ -4818,13 +7178,6 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:adoru-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:al-drakorhim-stil",
    "kind": "attribute",
@@ -4832,39 +7185,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:al-drakorhim-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:al-drakorhim-stil",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:al-drakorhim-stil",
-   "target": "sf:sprungangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungangriff"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:alter-adersin-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:alter-adersin-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
   },
   {
    "source": "sf:alter-adersin-stil",
@@ -4886,27 +7211,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:amazonen-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:amazonen-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:amazonen-stil",
-   "target": "sf:sprungangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungangriff"
   },
   {
    "source": "attr:IN:13",
@@ -4937,20 +7241,6 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:animisten-stil-der-tapo-tikaute",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:animisten-stil-der-tapo-tikaute",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:aranischer-sippenkrieger-stil",
    "kind": "attribute",
@@ -4958,53 +7248,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sf:aranischer-sippenkrieger-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:aranischer-sippenkrieger-stil",
-   "target": "sf:reizen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Reizen"
-  },
-  {
-   "source": "sf:aranischer-sippenkrieger-stil",
-   "target": "sf:verbesserte-aufmerksamkeit",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserte Aufmerksamkeit"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:ardariten-stil-passiv",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:ardariten-stil-passiv",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:ardariten-stil-passiv",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:ardariten-stil-passiv",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:FF:13",
@@ -5021,46 +7269,11 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:azilajid-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:azilajid-stil",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verkürzte Waffenführung"
-  },
-  {
    "source": "attr:IN:13",
    "target": "sf:baburin-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 13"
-  },
-  {
-   "source": "sf:baburin-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:baburin-stil",
-   "target": "sf:fahrender-schuetze",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fahrender Schütze"
-  },
-  {
-   "source": "sf:baburin-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
   },
   {
    "source": "attr:GE:13",
@@ -5098,53 +7311,11 @@
    "label": "Berittener Kampf"
   },
   {
-   "source": "sf:baliho-stil",
-   "target": "sf:breschenangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Breschenangriff"
-  },
-  {
-   "source": "sf:baliho-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:baliho-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:bannstrahler-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:bannstrahler-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:bannstrahler-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:bannstrahler-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:KK:13",
@@ -5154,53 +7325,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:beni-uchak-ni-stil",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Rundumschlag"
-  },
-  {
-   "source": "sf:beni-uchak-ni-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:beni-uchak-ni-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:birkholt-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sf:birkholt-stil",
-   "target": "sf:erweiterte-drachenkampf-taktik",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Erweiterte Drachenkampf-Taktik"
-  },
-  {
-   "source": "sf:birkholt-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:birkholt-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
   },
   {
    "source": "attr:MU:13",
@@ -5238,27 +7367,6 @@
    "label": "Spezies Zwerg"
   },
   {
-   "source": "sf:cendrasch-stil",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Rundumschlag"
-  },
-  {
-   "source": "sf:cendrasch-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
-  },
-  {
-   "source": "sf:cendrasch-stil",
-   "target": "sf:zertruemmern",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zertrümmern"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:cerrano-stil",
    "kind": "attribute",
@@ -5271,20 +7379,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Angetäuschter Angriff"
-  },
-  {
-   "source": "sf:cerrano-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:cerrano-stil",
-   "target": "sf:vorbeiziehen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Vorbeiziehen"
   },
   {
    "source": "attr:MU:13",
@@ -5315,27 +7409,6 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:comante-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:comante-stil",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verkürzte Waffenführung"
-  },
-  {
-   "source": "sf:comante-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:dajin-stil",
    "kind": "attribute",
@@ -5351,24 +7424,10 @@
   },
   {
    "source": "sf:dajin-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:dajin-stil",
    "target": "sf:maechtiger-rundumschlag",
    "kind": "enables",
    "mode": "and",
    "label": "Mächtiger Rundumschlag"
-  },
-  {
-   "source": "sf:dajin-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:GE:13",
@@ -5378,53 +7437,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:distelritter",
-   "target": "sf:maechtiger-lanzenangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Lanzenangriff"
-  },
-  {
-   "source": "sf:distelritter",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:distelritter",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zweifacher Reiterangriff"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:dschungelschleicher-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:dschungelschleicher-stil",
-   "target": "sf:machtvoller-kernschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Kernschuss"
-  },
-  {
-   "source": "sf:dschungelschleicher-stil",
-   "target": "sf:nachladespezialist-kampftechnik",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nachladespezialist (Blasrohre oder Wurfwaffen)"
-  },
-  {
-   "source": "sf:dschungelschleicher-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
   },
   {
    "source": "attr:MU:13",
@@ -5448,27 +7465,6 @@
    "label": "Berittener Flugkampf"
   },
   {
-   "source": "sf:echsenreiter-stil",
-   "target": "sf:breschenangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Breschenangriff"
-  },
-  {
-   "source": "sf:echsenreiter-stil",
-   "target": "sf:reizen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Reizen"
-  },
-  {
-   "source": "sf:echsenreiter-stil",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zweifacher Reiterangriff"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:ederion-stil",
    "kind": "attribute",
@@ -5490,27 +7486,6 @@
    "label": "Spezies Elf"
   },
   {
-   "source": "sf:ederion-stil",
-   "target": "sf:extremschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Extremschuss"
-  },
-  {
-   "source": "sf:ederion-stil",
-   "target": "sf:fixierungsschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fixierungsschuss"
-  },
-  {
-   "source": "sf:ederion-stil",
-   "target": "sf:meister-elfischer-waffen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meister elfischer Waffen"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:efferdanez-stil",
    "kind": "attribute",
@@ -5523,20 +7498,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Angetäuschter Angriff"
-  },
-  {
-   "source": "sf:efferdanez-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
-  },
-  {
-   "source": "sf:efferdanez-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
   },
   {
    "source": "attr:MU:13",
@@ -5553,27 +7514,6 @@
    "label": "SF Einhändiger Kampf"
   },
   {
-   "source": "sf:eidechsenkrieger-stil",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:eidechsenkrieger-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:eidechsenkrieger-stil",
-   "target": "sf:reizen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Reizen"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:elenvina-stil",
    "kind": "attribute",
@@ -5586,27 +7526,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Anführer"
-  },
-  {
-   "source": "sf:elenvina-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:elenvina-stil",
-   "target": "sf:schilddeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schilddeckung"
-  },
-  {
-   "source": "sf:elenvina-stil",
-   "target": "sf:waffenwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Waffenwurf"
   },
   {
    "source": "attr:MU:13",
@@ -5630,46 +7549,11 @@
    "label": "Drehschlag"
   },
   {
-   "source": "sf:endijian-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:endijian-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:eroscham-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:eroscham-stil",
-   "target": "sf:aufliegende-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufliegende Klinge"
-  },
-  {
-   "source": "sf:eroscham-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:eroscham-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
   },
   {
    "source": "attr:MU:13",
@@ -5684,34 +7568,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "IN 13"
-  },
-  {
-   "source": "sf:eslamsgrund-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:eslamsgrund-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:eslamsgrund-stil",
-   "target": "sf:taktik-durchbrechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Taktik Durchbrechen"
-  },
-  {
-   "source": "sf:eslamsgrund-stil",
-   "target": "sf:verbesserte-aufmerksamkeit",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserte Aufmerksamkeit"
   },
   {
    "source": "attr:MU:13",
@@ -5742,46 +7598,11 @@
    "label": "Berserkerangriff"
   },
   {
-   "source": "sf:fasarer-blutgruben-stil",
-   "target": "sf:machtvoller-sturmangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Sturmangriff"
-  },
-  {
-   "source": "sf:fasarer-blutgruben-stil",
-   "target": "sf:miese-tricks",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Miese Tricks"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:fedorino-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:fedorino-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:fedorino-stil",
-   "target": "sf:machtvoller-ausfall",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Ausfall"
-  },
-  {
-   "source": "sf:fedorino-stil",
-   "target": "sf:tod-von-links",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tod von Links"
   },
   {
    "source": "attr:MU:13",
@@ -5796,13 +7617,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "SF Lanzenangriff"
-  },
-  {
-   "source": "sf:ferdoker-lanzerinnen-stil",
-   "target": "sf:breschenangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Breschenangriff"
   },
   {
    "source": "sf:ferdoker-lanzerinnen-stil",
@@ -5827,13 +7641,6 @@
   },
   {
    "source": "sf:festum-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:festum-stil",
    "target": "sf:durchbohrung",
    "kind": "enables",
    "mode": "and",
@@ -5852,27 +7659,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sf:gardisten-stil",
-   "target": "sf:verbesserte-aufmerksamkeit",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserte Aufmerksamkeit"
-  },
-  {
-   "source": "sf:gardisten-stil",
-   "target": "sf:verbesserter-betaeubungsschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserter Betäubungsschlag"
-  },
-  {
-   "source": "sf:gardisten-stil",
-   "target": "sf:verbesserter-schwitzkasten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserter Schwitzkasten"
   },
   {
    "source": "attr:GE:13",
@@ -5903,13 +7689,6 @@
    "label": "Frontalangriff"
   },
   {
-   "source": "sf:gareth-stil",
-   "target": "sf:meisterlicher-turnierreiter",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterlicher Turnierreiter"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:geisterkrieger-stil",
    "kind": "attribute",
@@ -5931,20 +7710,6 @@
    "label": "Berserkerangriff"
   },
   {
-   "source": "sf:geisterkrieger-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
-  },
-  {
-   "source": "sf:geisterkrieger-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:gesichtslose-stil",
    "kind": "attribute",
@@ -5957,13 +7722,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Formationsparade"
-  },
-  {
-   "source": "sf:gesichtslose-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
   },
   {
    "source": "sf:gesichtslose-stil",
@@ -5987,46 +7745,11 @@
    "label": "Frontalangriff"
   },
   {
-   "source": "sf:golgariten-stil",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Rundumschlag"
-  },
-  {
-   "source": "sf:golgariten-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:hand-borons-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:hand-borons-stil",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:hand-borons-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
-  },
-  {
-   "source": "sf:hand-borons-stil",
-   "target": "sf:versteckte-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Versteckte Klinge"
   },
   {
    "source": "attr:KK:13",
@@ -6043,27 +7766,6 @@
    "label": "Spezies Zwerg"
   },
   {
-   "source": "sf:hardas-stil",
-   "target": "sf:machtvoller-sturmangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Sturmangriff"
-  },
-  {
-   "source": "sf:hardas-stil",
-   "target": "sf:meister-zwergischer-waffen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meister zwergischer Waffen"
-  },
-  {
-   "source": "sf:hardas-stil",
-   "target": "sf:schmerzwut",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schmerzwut"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:havena-stil",
    "kind": "attribute",
@@ -6072,24 +7774,10 @@
   },
   {
    "source": "sf:havena-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:havena-stil",
    "target": "sfext:drehschlag",
    "kind": "enables",
    "mode": "and",
    "label": "Drehschlag"
-  },
-  {
-   "source": "sf:havena-stil",
-   "target": "sf:waffenwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Waffenwurf"
   },
   {
    "source": "attr:MU:13",
@@ -6121,31 +7809,10 @@
   },
   {
    "source": "sf:hornissenschwarm-stil",
-   "target": "sf:taktik-durchbrechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Taktik Durchbrechen"
-  },
-  {
-   "source": "sf:hornissenschwarm-stil",
    "target": "sf:taktische-befehle",
    "kind": "enables",
    "mode": "and",
    "label": "Taktische Befehle"
-  },
-  {
-   "source": "sf:hornissenschwarm-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:hornissenschwarm-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
   },
   {
    "source": "attr:GE:13",
@@ -6156,24 +7823,10 @@
   },
   {
    "source": "sf:hylailos-stil",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Rundumschlag"
-  },
-  {
-   "source": "sf:hylailos-stil",
    "target": "sf:schilddeckung",
    "kind": "enables",
    "mode": "and",
    "label": "Schilddeckung"
-  },
-  {
-   "source": "sf:hylailos-stil",
-   "target": "sf:sprungangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungangriff"
   },
   {
    "source": "attr:FF:13",
@@ -6190,27 +7843,6 @@
    "label": "Spezies Zwerg"
   },
   {
-   "source": "sf:irbrasch-stil",
-   "target": "sf:fixierungsschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fixierungsschuss"
-  },
-  {
-   "source": "sf:irbrasch-stil",
-   "target": "sf:nachladespezialist-kampftechnik",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nachladespezialist"
-  },
-  {
-   "source": "sf:irbrasch-stil",
-   "target": "sf:rueckendeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Rückendeckung"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:ishannah-al-kira-stil",
    "kind": "attribute",
@@ -6225,53 +7857,11 @@
    "label": "Sonderfertigkeit Klingenfänger"
   },
   {
-   "source": "sf:ishannah-al-kira-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:ishannah-al-kira-stil",
-   "target": "sf:machtvoller-wirbelangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Wirbelangriff"
-  },
-  {
-   "source": "sf:ishannah-al-kira-stil",
-   "target": "sf:verbesserter-doppelangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verbesserter Doppelangriff"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:jaeger-der-verfluchten-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sf:jaeger-der-verfluchten-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:jaeger-der-verfluchten-stil",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:jaeger-der-verfluchten-stil",
-   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Erweiterte Ungeheuer-Taktik"
   },
   {
    "source": "attr:GE:13",
@@ -6288,20 +7878,6 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:klippag-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:klippag-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:leddici-stil",
    "kind": "attribute",
@@ -6314,20 +7890,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Angetäuschter Angriff"
-  },
-  {
-   "source": "sf:leddici-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:leddici-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
   },
   {
    "source": "attr:MU:13",
@@ -6344,27 +7906,6 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:marwan-sahib-stil",
-   "target": "sf:sprungangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungangriff"
-  },
-  {
-   "source": "sf:marwan-sahib-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
-  },
-  {
-   "source": "sf:marwan-sahib-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:mengbilla-stil",
    "kind": "attribute",
@@ -6372,53 +7913,11 @@
    "label": "MU 13"
   },
   {
-   "source": "sf:mengbilla-stil",
-   "target": "sf:sprungangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungangriff"
-  },
-  {
-   "source": "sf:mengbilla-stil",
-   "target": "sf:waffenwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Waffenwurf"
-  },
-  {
-   "source": "sf:mengbilla-stil",
-   "target": "sf:zertruemmern",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zertrümmern"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:metessa-galora-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:metessa-galora-stil",
-   "target": "sf:antaeuschen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Antäuschen"
-  },
-  {
-   "source": "sf:metessa-galora-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:metessa-galora-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
   },
   {
    "source": "attr:MU:13",
@@ -6436,45 +7935,10 @@
   },
   {
    "source": "sf:methumis-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:methumis-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:methumis-stil",
-   "target": "sf:taktik-durchbrechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Taktik Durchbrechen"
-  },
-  {
-   "source": "sf:methumis-stil",
    "target": "sf:taktische-befehle",
    "kind": "enables",
    "mode": "and",
    "label": "Taktische Befehle"
-  },
-  {
-   "source": "sf:methumis-stil",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verkürzte Waffenführung"
-  },
-  {
-   "source": "sf:methumis-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:GE:14",
@@ -6485,24 +7949,10 @@
   },
   {
    "source": "sf:myrmidonen-stil",
-   "target": "sf:eiserner-widerstand",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Eiserner Widerstand"
-  },
-  {
-   "source": "sf:myrmidonen-stil",
    "target": "sf:taktische-befehle",
    "kind": "enables",
    "mode": "and",
    "label": "Taktische Befehle"
-  },
-  {
-   "source": "sf:myrmidonen-stil",
-   "target": "sf:vollkommener-beschuetzer",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Vollkommener Beschützer"
   },
   {
    "source": "attr:FF:13",
@@ -6526,27 +7976,6 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:neersand-stil",
-   "target": "sf:blattschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blattschuss"
-  },
-  {
-   "source": "sf:neersand-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
-  },
-  {
-   "source": "sf:neersand-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:neetha-stil",
    "kind": "attribute",
@@ -6562,20 +7991,6 @@
   },
   {
    "source": "sf:neetha-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:neetha-stil",
-   "target": "sf:machtvoller-sturmangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Sturmangriff"
-  },
-  {
-   "source": "sf:neetha-stil",
    "target": "sf:taktische-befehle",
    "kind": "enables",
    "mode": "and",
@@ -6587,27 +8002,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "FF 13"
-  },
-  {
-   "source": "sf:odilmar-stil",
-   "target": "sf:blattschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blattschuss"
-  },
-  {
-   "source": "sf:odilmar-stil",
-   "target": "sf:fixierungsschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fixierungsschuss"
-  },
-  {
-   "source": "sf:odilmar-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
   },
   {
    "source": "attr:MU:13",
@@ -6645,20 +8039,6 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:oloranthe-della-cerrano-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
-  },
-  {
-   "source": "sf:oloranthe-della-cerrano-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:ottajasko-rekker-stil",
    "kind": "attribute",
@@ -6680,46 +8060,11 @@
    "label": "Berserkerangriff"
   },
   {
-   "source": "sf:ottajasko-rekker-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
-  },
-  {
-   "source": "sf:ottajasko-rekker-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:pelleas-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:pelleas-stil",
-   "target": "sf:rueckendeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Rückendeckung"
-  },
-  {
-   "source": "sf:pelleas-stil",
-   "target": "sf:sprungwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungwurf"
-  },
-  {
-   "source": "sf:pelleas-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
   },
   {
    "source": "attr:MU:13",
@@ -6743,20 +8088,6 @@
    "label": "Formationsattacke"
   },
   {
-   "source": "sf:plaenkler-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:plaenkler-stil",
-   "target": "sf:reizen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Reizen"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:prem-stil",
    "kind": "attribute",
@@ -6778,27 +8109,6 @@
    "label": "Schwimmen 4"
   },
   {
-   "source": "sf:prem-stil",
-   "target": "sf:schilddeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schilddeckung"
-  },
-  {
-   "source": "sf:prem-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
-  },
-  {
-   "source": "sf:prem-stil",
-   "target": "sf:zertruemmern",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zertrümmern"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:punin-stil",
    "kind": "attribute",
@@ -6813,39 +8123,11 @@
    "label": "SF Berittener Kampf"
   },
   {
-   "source": "sf:punin-stil",
-   "target": "sf:antaeuschen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Antäuschen"
-  },
-  {
-   "source": "sf:punin-stil",
-   "target": "sf:meisterlicher-turnierreiter",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterlicher Turnierreiter"
-  },
-  {
-   "source": "sf:punin-stil",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zweifacher Reiterangriff"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:rabengarde-stil-passiv",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:rabengarde-stil-passiv",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
   },
   {
    "source": "sf:rabengarde-stil-passiv",
@@ -6855,13 +8137,6 @@
    "label": "Frontalangriff"
   },
   {
-   "source": "sf:rabengarde-stil-passiv",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Rundumschlag"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:rahjakavalier-stil",
    "kind": "attribute",
@@ -6869,53 +8144,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:rahjakavalier-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:rahjakavalier-stil",
-   "target": "sf:tod-von-links",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tod von Links"
-  },
-  {
-   "source": "sf:rahjakavalier-stil",
-   "target": "sf:vorbeiziehen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Vorbeiziehen"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:rhodenstein-stil-passiv",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:rhodenstein-stil-passiv",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:rhodenstein-stil-passiv",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:rhodenstein-stil-passiv",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:MU:13",
@@ -6946,13 +8179,6 @@
    "label": "Mächtiger Lanzenangriff"
   },
   {
-   "source": "sf:ritter-des-alten-wegs-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:ritter-des-neuen-pfades-stil",
    "kind": "attribute",
@@ -6974,20 +8200,6 @@
    "label": "Durchbohrung"
   },
   {
-   "source": "sf:ritter-des-neuen-pfades-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:ritter-des-neuen-pfades-stil",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zweifacher Reiterangriff"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:rommilys-stil",
    "kind": "attribute",
@@ -7000,20 +8212,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Anführer"
-  },
-  {
-   "source": "sf:rommilys-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:rommilys-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
   },
   {
    "source": "sf:rommilys-stil",
@@ -7037,27 +8235,6 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:rondras-schutz-stil",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angriff nach hinten"
-  },
-  {
-   "source": "sf:rondras-schutz-stil",
-   "target": "sf:schilddeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schilddeckung"
-  },
-  {
-   "source": "sf:rondras-schutz-stil",
-   "target": "sf:schmerzwut",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schmerzwut"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:rondras-trutz-stil",
    "kind": "attribute",
@@ -7072,53 +8249,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:rondras-trutz-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:rondras-trutz-stil",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
-  },
-  {
-   "source": "sf:rondras-trutz-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Windmühle"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:rosenritter-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sf:rosenritter-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:rosenritter-stil",
-   "target": "sf:offensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Offensives Verhalten"
-  },
-  {
-   "source": "sf:rosenritter-stil",
-   "target": "sf:vorbeiziehen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Vorbeiziehen"
   },
   {
    "source": "attr:IN:13",
@@ -7128,53 +8263,11 @@
    "label": "IN 13"
   },
   {
-   "source": "sf:sappeur-stil",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angriff nach hinten"
-  },
-  {
-   "source": "sf:sappeur-stil",
-   "target": "sf:meisterliches-umrennen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterliches Umrennen"
-  },
-  {
-   "source": "sf:sappeur-stil",
-   "target": "sf:zertruemmern",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zertrümmern"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:sarvinio-della-monte-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
-  },
-  {
-   "source": "sf:sarvinio-della-monte-stil",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angriff nach hinten"
-  },
-  {
-   "source": "sf:sarvinio-della-monte-stil",
-   "target": "sf:miese-tricks",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Miese Tricks"
-  },
-  {
-   "source": "sf:sarvinio-della-monte-stil",
-   "target": "sf:nervoes-machen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Nervös machen"
   },
   {
    "source": "attr:GE:13",
@@ -7191,32 +8284,11 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:scanlail-ni-uinin-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:scanlail-ni-uinin-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:seekrieger-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:seekrieger-stil",
-   "target": "sf:aufliegende-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufliegende Klinge"
   },
   {
    "source": "sf:seekrieger-stil",
@@ -7311,24 +8383,10 @@
   },
   {
    "source": "sf:sefirasab-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:sefirasab-stil",
    "target": "sf:verkuerzte-waffenfuehrung",
    "kind": "enables",
    "mode": "and",
    "label": "Verkürzte Waffenführung"
-  },
-  {
-   "source": "sf:sefirasab-stil",
-   "target": "sf:versteckte-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Versteckte Klinge*"
   },
   {
    "source": "attr:GE:13",
@@ -7339,24 +8397,10 @@
   },
   {
    "source": "sf:sippenkrieger-stil-des-windhags",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:sippenkrieger-stil-des-windhags",
    "target": "sf:betaeubendes-geschoss",
    "kind": "enables",
    "mode": "and",
    "label": "Betäubendes Geschoss"
-  },
-  {
-   "source": "sf:sippenkrieger-stil-des-windhags",
-   "target": "sf:waffenwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Waffenwurf"
   },
   {
    "source": "attr:MU:13",
@@ -7387,27 +8431,6 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:sonnenlegion-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:sonnenlegion-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:sonnenlegion-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
    "source": "attr:MU:13",
    "target": "sf:stammeskrieger-stil",
    "kind": "attribute",
@@ -7436,13 +8459,6 @@
    "label": "Machtvoller Sturmangriff"
   },
   {
-   "source": "sf:stammeskrieger-stil",
-   "target": "sf:schmerzwut",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schmerzwut"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:tannhaus-stil",
    "kind": "attribute",
@@ -7450,53 +8466,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:tannhaus-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:tannhaus-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
-   "source": "sf:tannhaus-stil",
-   "target": "sf:verkuerzte-waffenfuehrung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Verkürzte Waffenführung"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:tarisharim-stil-passiv",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:tarisharim-stil-passiv",
-   "target": "sf:blitzreflexe",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blitzreflexe"
-  },
-  {
-   "source": "sf:tarisharim-stil-passiv",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:tarisharim-stil-passiv",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:KK:13",
@@ -7511,13 +8485,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Drehschlag"
-  },
-  {
-   "source": "sf:thorwal-stil",
-   "target": "sf:schilddeckung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schilddeckung"
   },
   {
    "source": "sf:thorwal-stil",
@@ -7569,20 +8536,6 @@
    "label": "Angetäuschter Angriff"
   },
   {
-   "source": "sf:tulamidischer-balayan-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:tulamidischer-balayan-stil",
-   "target": "sf:defensives-verhalten",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Defensives Verhalten"
-  },
-  {
    "source": "attr:IN:15",
    "target": "sf:valaria-stil",
    "kind": "attribute",
@@ -7604,53 +8557,11 @@
    "label": "Spezies Elf"
   },
   {
-   "source": "sf:valaria-stil",
-   "target": "sf:blattschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Blattschuss"
-  },
-  {
-   "source": "sf:valaria-stil",
-   "target": "sf:machtvoller-kernschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Kernschuss"
-  },
-  {
-   "source": "sf:valaria-stil",
-   "target": "sf:riskanter-schuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Riskanter Schuss"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:vinsalt-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
-  },
-  {
-   "source": "sf:vinsalt-stil",
-   "target": "sf:binden",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Binden"
-  },
-  {
-   "source": "sf:vinsalt-stil",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:vinsalt-stil",
-   "target": "sf:machtvoller-kernschuss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Machtvoller Kernschuss"
   },
   {
    "source": "attr:MU:13",
@@ -7681,13 +8592,6 @@
    "label": "Frontalangriff"
   },
   {
-   "source": "sf:waldritter-stil",
-   "target": "sf:maechtiger-lanzenangriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Mächtiger Lanzenangriff"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:winhall-stil",
    "kind": "attribute",
@@ -7695,53 +8599,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:winhall-stil",
-   "target": "sf:aufliegende-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufliegende Klinge"
-  },
-  {
-   "source": "sf:winhall-stil",
-   "target": "sf:schildstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schildstoß"
-  },
-  {
-   "source": "sf:winhall-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
-  },
-  {
    "source": "attr:FF:13",
    "target": "sf:wulfgar-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "FF 13"
-  },
-  {
-   "source": "sf:wulfgar-stil",
-   "target": "sf:drehwurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Drehwurf"
-  },
-  {
-   "source": "sf:wulfgar-stil",
-   "target": "sf:tiefe-wunde",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefe Wunde"
-  },
-  {
-   "source": "sf:wulfgar-stil",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Wuchtiger Wurf"
   },
   {
    "source": "attr:KK:13",
@@ -7758,27 +8620,6 @@
    "label": "Spezies Zwerg"
   },
   {
-   "source": "sf:xorlosch-stil",
-   "target": "sf:aufspiessen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Aufspießen"
-  },
-  {
-   "source": "sf:xorlosch-stil",
-   "target": "sf:drachentod",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Drachentod"
-  },
-  {
-   "source": "sf:xorlosch-stil",
-   "target": "sf:erweiterte-drachenkampf-taktik",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Erweiterte Drachenkampf-Taktik"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:yppolitaner-stil-passiv",
    "kind": "attribute",
@@ -7791,20 +8632,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Frontalangriff"
-  },
-  {
-   "source": "sf:yppolitaner-stil-passiv",
-   "target": "sf:hohe-klinge",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Hohe Klinge"
-  },
-  {
-   "source": "sf:yppolitaner-stil-passiv",
-   "target": "sf:weiter-schwung",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Weiter Schwung"
   },
   {
    "source": "attr:MU:13",
@@ -7842,74 +8669,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:bornlaendisches-raufen",
-   "target": "sf:haltegriff-brechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Haltegriff brechen"
-  },
-  {
-   "source": "sf:bornlaendisches-raufen",
-   "target": "sf:kopfstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Kopfstoß"
-  },
-  {
-   "source": "sf:bornlaendisches-raufen",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:boxer-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:boxer-stil",
-   "target": "sf:eisenfaust",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Eisenfaust"
-  },
-  {
-   "source": "sf:boxer-stil",
-   "target": "sf:schwinger",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schwinger"
-  },
-  {
-   "source": "sf:boxer-stil",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
-  },
-  {
-   "source": "sf:garether-gossen-stil",
-   "target": "sf:kopfstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Kopfstoß"
-  },
-  {
-   "source": "sf:garether-gossen-stil",
-   "target": "sf:miese-tricks",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Miese Tricks"
-  },
-  {
-   "source": "sf:garether-gossen-stil",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
   },
   {
    "source": "attr:GE:13",
@@ -7924,27 +8688,6 @@
    "kind": "attribute",
    "mode": "or",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:gladiatoren-stil",
-   "target": "sf:haltegriff-brechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Haltegriff brechen"
-  },
-  {
-   "source": "sf:gladiatoren-stil",
-   "target": "sf:sprungtritt",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungtritt"
-  },
-  {
-   "source": "sf:gladiatoren-stil",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
   },
   {
    "source": "attr:KK:13",
@@ -7954,27 +8697,6 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:hammerfaust-stil",
-   "target": "sf:kopfstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Kopfstoß"
-  },
-  {
-   "source": "sf:hammerfaust-stil",
-   "target": "sf:meisterlicher-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterlicher Wurf,"
-  },
-  {
-   "source": "sf:hammerfaust-stil",
-   "target": "sf:schwinger",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Schwinger"
-  },
-  {
    "source": "attr:GE:13",
    "target": "sf:hruruzat-stil",
    "kind": "attribute",
@@ -7982,53 +8704,11 @@
    "label": "GE 13"
   },
   {
-   "source": "sf:hruruzat-stil",
-   "target": "sf:fussfeger",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fußfeger"
-  },
-  {
-   "source": "sf:hruruzat-stil",
-   "target": "sf:handkantenschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Handkantenschlag"
-  },
-  {
-   "source": "sf:hruruzat-stil",
-   "target": "sf:sprungtritt",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Sprungtritt"
-  },
-  {
    "source": "attr:KK:13",
    "target": "sf:mercenario-stil",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
-  },
-  {
-   "source": "sf:mercenario-stil",
-   "target": "sf:haltegriff-brechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Haltegriff brechen"
-  },
-  {
-   "source": "sf:mercenario-stil",
-   "target": "sf:kopfstoss",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Kopfstoß"
-  },
-  {
-   "source": "sf:mercenario-stil",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
   },
   {
    "source": "attr:GE:13",
@@ -8045,53 +8725,11 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:phexcaer-gossen-stil",
-   "target": "sf:eisenfaust",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Eisenfaust"
-  },
-  {
-   "source": "sf:phexcaer-gossen-stil",
-   "target": "sf:miese-tricks",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Miese Tricks"
-  },
-  {
-   "source": "sf:phexcaer-gossen-stil",
-   "target": "sf:tiefschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Tiefschlag"
-  },
-  {
    "source": "attr:IN:13",
    "target": "sf:unauer-schule",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 13"
-  },
-  {
-   "source": "sf:unauer-schule",
-   "target": "sf:fussfeger",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Fußfeger"
-  },
-  {
-   "source": "sf:unauer-schule",
-   "target": "sf:meisterlicher-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterlicher Wurf"
-  },
-  {
-   "source": "sf:unauer-schule",
-   "target": "sf:wuergegriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Würgegriff"
   },
   {
    "source": "attr:KK:13",
@@ -8101,32 +8739,18 @@
    "label": "KK 13"
   },
   {
-   "source": "sf:zyklopaeisches-ringen",
-   "target": "sf:haltegriff-brechen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Haltegriff brechen"
-  },
-  {
-   "source": "sf:zyklopaeisches-ringen",
-   "target": "sf:meisterlicher-wurf",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Meisterlicher Wurf"
-  },
-  {
-   "source": "sf:zyklopaeisches-ringen",
-   "target": "sf:wuergegriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Würgegriff"
-  },
-  {
    "source": "sf:praeziser-schuss-wurf:1",
    "target": "sf:betaeubendes-geschoss",
    "kind": "sf",
    "mode": "and",
    "label": "SF Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:betaeubendes-geschoss",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
   },
   {
    "source": "sf:lanzenangriff",
@@ -8136,11 +8760,32 @@
    "label": "Lanzenangriff"
   },
   {
+   "source": "sf:ritter-des-alten-wegs-stil",
+   "target": "sf:durchbohrung",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Ritter des alten Wegs-Stil"
+  },
+  {
    "source": "attr:MU:13",
    "target": "sf:berserkerangriff",
    "kind": "attribute",
    "mode": "and",
    "label": "MU 13"
+  },
+  {
+   "source": "sf:olochtai-stil",
+   "target": "sf:berserkerangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Olochtai-Stil"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:berserkerangriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
   },
   {
    "source": "sf:aufmerksamkeit",
@@ -8150,11 +8795,53 @@
    "label": "Aufmerksamkeit"
   },
   {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:formationsattacke",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:formationsattacke",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:formationsattacke",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
+  },
+  {
    "source": "sf:aufmerksamkeit",
    "target": "sf:formationsparade",
    "kind": "sf",
    "mode": "and",
    "label": "Aufmerksamkeit"
+  },
+  {
+   "source": "sf:sippenkrieger-stil",
+   "target": "sf:formationsparade",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Sippenkrieger-Stil"
+  },
+  {
+   "source": "sf:soldaten-stil",
+   "target": "sf:formationsparade",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Soldaten-Stil"
+  },
+  {
+   "source": "sf:soeldner-stil",
+   "target": "sf:formationsparade",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Söldner-Stil"
   },
   {
    "source": "skill:mechanik:4",
@@ -8309,6 +8996,13 @@
    "kind": "sf",
    "mode": "or",
    "label": "Talentstilsonderfertigkeit"
+  },
+  {
+   "source": "sf:tierkrieger-stil",
+   "target": "sf:taktische-befehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Tierkrieger-Stil (Eule, Feuermolch, Gebirgsbock, Rabe oder Wolf)"
   }
  ]
 }

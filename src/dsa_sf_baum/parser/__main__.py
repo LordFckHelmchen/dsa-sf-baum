@@ -113,6 +113,15 @@ def extract_field(page_html: str, field: str) -> str | None:
     return None
 
 
+def extract_matching_styles(page_html: str) -> str | None:
+    match = re.search(
+        r"<strong>\s*Passender Kampfstil\s*:\s*</strong>(.*?)</table>",
+        page_html,
+        re.DOTALL | re.IGNORECASE,
+    )
+    return match.group(1) if match else None
+
+
 def page_title(page_html: str, entry: dict, url: str) -> str:
     heading = HEADING_RE.search(page_html)
     if heading:
@@ -265,16 +274,19 @@ def main() -> None:
             else:
                 add_node(f"sf:{slug}", base, "sf", url=url)
             review.append(f"No prerequisites given (field missing): {title} ({url})")
-            continue
-        prereq_text, links = html_to_text(prereq_html)
+            prereq_text = ""
+            links = {}
+            groups = []
+            page_stages = []
+        else:
+            prereq_text, links = html_to_text(prereq_html)
+            groups = split_stage_groups(prereq_text)
+            page_stages = [roman_to_int(g[0]) for g in groups if g[0]] if len(groups) > 1 or groups[0][0] else stages
 
         ap_html = extract_field(page_html, "AP-Wert")
         ap_text = html_to_text(ap_html)[0] if ap_html else None
         tech_html = extract_field(page_html, "Kampftechniken")
         tech_text = html_to_text(tech_html)[0] if tech_html else None
-
-        groups = split_stage_groups(prereq_text)
-        page_stages = [roman_to_int(g[0]) for g in groups if g[0]] if len(groups) > 1 or groups[0][0] else stages
 
         def target_node(stage_roman: str | None) -> tuple[str, str]:
             if stage_roman:
@@ -365,6 +377,57 @@ def main() -> None:
                     if source_id in nodes:
                         edges.append({"source": source_id, "target": target_id,
                                       "kind": "enables", "mode": "and", "label": label})
+
+        matching_styles_html = extract_matching_styles(page_html)
+        if matching_styles_html:
+            _, matching_style_links = html_to_text(matching_styles_html)
+            target_ids = [f"sf:{slug}:{number}" for number in stages] if stages else [f"sf:{slug}"]
+            for target_id in target_ids:
+                if target_id not in nodes:
+                    if stages:
+                        number = int(target_id.rsplit(":", 1)[1])
+                        add_node(target_id, f"{base} {int_to_roman(number)}", "sf", url=url)
+                    else:
+                        add_node(target_id, base, "sf", url=url)
+            for anchor_text, style_url in matching_style_links.items():
+                style_slug = url_to_slug.get(style_url)
+                if not style_slug:
+                    path = urllib.parse.urlparse(style_url).path.strip("/")
+                    first_segment = path.split("/")[0]
+                    if "/" in path and not first_segment.endswith(".html"):
+                        style_slug = url_to_slug.get(BASE + first_segment + ".html")
+                if not style_slug:
+                    review.append(f"Matching style not in crawled pages: '{anchor_text}' ({style_url})")
+                    continue
+                style_stages = sf_index[style_slug]["stages"]
+                style_base = sf_index[style_slug]["base"]
+                if len(style_stages) > 1:
+                    style_id = f"sf:{style_slug}"
+                    if style_id not in nodes:
+                        add_node(style_id, style_base, "sf", url=style_url)
+                    review.append(f"Ambiguous matching style reference without stage: '{anchor_text}' on {title}")
+                elif style_stages:
+                    style_id = f"sf:{style_slug}:{style_stages[0]}"
+                    if style_id not in nodes:
+                        add_node(style_id, f"{style_base} {int_to_roman(style_stages[0])}", "sf", url=style_url)
+                else:
+                    style_id = f"sf:{style_slug}"
+                    if style_id not in nodes:
+                        add_node(style_id, style_base, "sf", url=style_url)
+                for target_id in target_ids:
+                    edges.append({"source": style_id, "target": target_id,
+                                  "kind": "enables", "mode": "and", "label": anchor_text})
+
+    seen_enables = set()
+    unique_edges = []
+    for edge in edges:
+        if edge["kind"] == "enables":
+            key = (edge["source"], edge["target"])
+            if key in seen_enables:
+                continue
+            seen_enables.add(key)
+        unique_edges.append(edge)
+    edges = unique_edges
 
     # Generic style placeholders (e.g. "passende Kampfstilsonderfertigkeit")
     # are redundant where a concrete "enables" edge from a fighting style

@@ -109,3 +109,11 @@ def test_hierarchical_layout_keeps_relevant_neighbor_labels(tmp_path, monkeypatc
     assert 'container.classed("labels-collapsed", mode === "hierarchical" || d3.zoomTransform(svg.node()).k < 1);' in html
     assert ".labels-collapsed .label.highlighted" in html
     assert '.classed("highlighted", n => rel && rel.has(n.id))' in html
+
+
+def test_details_group_matching_styles_without_suffix(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "Passende Kampfstil-Sonderfertigkeit" in html
+    assert "matchingStyles" in html
+    assert "(durch Kampfstil freigeschaltet)</li>" not in html

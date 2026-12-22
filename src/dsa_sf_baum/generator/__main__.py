@@ -324,13 +324,21 @@ function updateActiveSuggestion() {
   if (active) active.scrollIntoView({ block: "nearest" });
 }
 
+function selectSearchResult(target) {
+  selectedId = target.id;
+  searchMatches = null;
+  applyStyles();
+  jumpTo(target);
+  showDetails(target);
+}
+
 function selectSuggestion(index) {
   const target = currentMatches[index];
   if (!target) return;
   searchInput.value = target.label;
+  matchIndex = index;
   hideSuggestions();
-  jumpTo(target);
-  showDetails(target);
+  selectSearchResult(target);
 }
 
 function renderSuggestions() {
@@ -357,6 +365,8 @@ function renderSuggestions() {
 searchInput.addEventListener("input", () => {
   const query = searchInput.value.trim().toLowerCase();
   matchIndex = 0;
+  selectedId = null;
+  hideDetails();
   if (!query) {
     searchMatches = null;
     currentMatches = [];
@@ -377,7 +387,7 @@ searchInput.addEventListener("keydown", (event) => {
     searchMatches = null;
     currentMatches = [];
     hideSuggestions();
-    applyStyles();
+    clearSelection();
     return;
   }
   if (event.key === "ArrowDown" || event.key === "ArrowUp") {
@@ -395,9 +405,8 @@ searchInput.addEventListener("keydown", (event) => {
       selectSuggestion(activeSuggestion >= 0 ? activeSuggestion : 0);
     } else {
       matchIndex = (matchIndex + 1) % currentMatches.length;
-      const target = currentMatches[matchIndex];
-      jumpTo(target);
-      showDetails(target);
+      searchInput.value = currentMatches[matchIndex].label;
+      selectSearchResult(currentMatches[matchIndex]);
     }
   }
 });

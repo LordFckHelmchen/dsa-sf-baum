@@ -76,3 +76,13 @@ def test_deselecting_node_and_background_hide_details(tmp_path, monkeypatch):
     assert "if (deselecting)" in html
     assert 'svg.on("click", clearSelection);' in html
     assert 'onclick="clearSelection()"' in html
+
+
+def test_search_result_selection_selects_graph_node(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function selectSearchResult(target)" in html
+    assert "selectedId = target.id;" in html
+    assert "searchMatches = null;" in html
+    assert "selectSearchResult(target);" in html
+    assert "selectSearchResult(currentMatches[matchIndex]);" in html

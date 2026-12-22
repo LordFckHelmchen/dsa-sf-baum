@@ -55,6 +55,8 @@ uv run pytest
 - `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
 - `dist/sf-baum.html` — interactive visualization (single file, open offline)
 
+The generated page shows a continuous build version in the header stats: `<project version>+<first-parent commit count>.<short commit hash>`, for example `0.1.0+15.ec7bcc6`. If Git history is unavailable, it uses `<project version>+local`.
+
 ## Note
 
 Not affiliated with Ulisses Spiele. All rule data © Ulisses Spiele GmbH, taken from the public DSA rule wiki. D3.js is licensed under the ISC license (see header in `vendor/d3.min.js`).

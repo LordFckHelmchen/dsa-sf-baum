@@ -56,6 +56,8 @@ The `weekly-update` workflow (`.github/workflows/weekly-update.yml`) crawls the 
 
 If the tracked files under `data/` changed, the workflow commits them together with the report on a branch `update/<date>-<run id>` and opens a pull request. Merging that PR updates the database and triggers the Pages deployment. Without data changes no PR is opened.
 
+The report also contains **source consistency checks** (`src/dsa_sf_baum/consistency.py`): parser conflicts from `data/review_list.md` (ambiguous or unparseable references) and references to rule wiki pages that were never crawled (missing matching fighting styles, extended ability targets, external graph nodes without a manifest entry). This makes it possible to report inconsistencies directly to Ulisses.
+
 ## Output
 
 - `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)

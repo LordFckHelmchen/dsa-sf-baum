@@ -44,6 +44,7 @@ jobs:
             --new-graph data/sf_graph.json \
             --old-manifest /tmp/previous/pages.json \
             --new-manifest data/pages.json \
+            --review-list data/review_list.md \
             --output UPDATE_REPORT.md
       - name: Publish report to step summary
         run: cat UPDATE_REPORT.md >> "$GITHUB_STEP_SUMMARY"

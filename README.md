@@ -41,7 +41,7 @@ uv run python -m dsa_sf_baum.generator   # creates dist/sf-baum.html
 
 ## Tests
 
-Run the parser unit and integration tests with:
+Run the unit and integration tests with:
 
 ```bash
 uv run pytest

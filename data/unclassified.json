@@ -1,7 +1,4 @@
 {
- "https://dsa.ulisses-regelwiki.de/grundregeln/kampfsonderfertigkeiten.html": [
-  "linked from https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten.html"
- ],
  "https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html": [
   "linked from https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten.html",
   "linked from https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-dolche.html",
@@ -12,5 +9,8 @@
  ],
  "https://dsa.ulisses-regelwiki.de/drehschlag.html": [
   "linked from https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten.html"
+ ],
+ "https://dsa.ulisses-regelwiki.de/grundregeln/kampfsonderfertigkeiten.html": [
+  "linked from https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten.html"
  ]
 }

@@ -70,9 +70,27 @@ TEMPLATE = r"""<!DOCTYPE html>
 <div id="toolbar">
   <button id="layout-toggle">Layout: Force</button>
   <input id="search" type="text" placeholder="Sonderfertigkeit filtern … (live springen, Enter: weitere Treffer, Esc: zurücksetzen)">
-  <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative.</span>
+  <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
 </div>
-<svg id="graph"></svg>
+<svg id="graph">
+  <defs>
+    <marker id="arrow-default" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3a4653"></path>
+    </marker>
+    <marker id="arrow-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b58900"></path>
+    </marker>
+    <marker id="arrow-enables" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a371f7"></path>
+    </marker>
+    <marker id="arrow-hl" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f9cf9"></path>
+    </marker>
+    <marker id="arrow-hl-enables" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#a371f7"></path>
+    </marker>
+  </defs>
+</svg>
 <div id="details"><span class="close" onclick="document.getElementById('details').style.display='none'">✕</span><div id="details-body"></div></div>
 <noscript><div id="fallback">__FALLBACK__</div></noscript>
 <script>__D3__</script>
@@ -95,8 +113,15 @@ const simulation = d3.forceSimulation(nodes)
   .force("center", d3.forceCenter(width / 2, height / 2))
   .force("collide", d3.forceCollide(28));
 
+function baseArrow(d) {
+  if (d.kind === "enables") return "url(#arrow-enables)";
+  if (d.mode === "or") return "url(#arrow-or)";
+  return "url(#arrow-default)";
+}
+
 const link = container.append("g").selectAll("line").data(links).join("line")
-  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""));
+  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""))
+  .attr("marker-end", baseArrow);
 const node = container.append("g").selectAll("circle").data(nodes).join("circle")
   .attr("class", "node").attr("r", d => d.type === "sf" ? 9 : 6)
   .attr("fill", d => COLORS[d.type] || "#8b949e");
@@ -118,8 +143,15 @@ function applyStyles() {
   const dimNode = n => (rel && !rel.has(n.id)) || (searchMatches && !searchMatches.has(n.id));
   node.classed("dim", dimNode).classed("selected", n => n.id === selectedId);
   label.classed("dim", dimNode);
-  link.classed("dim", l => rel && l.source.id !== selectedId && l.target.id !== selectedId)
-      .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId));
+  const dimEdge = l => rel && l.source.id !== selectedId && l.target.id !== selectedId;
+  link.classed("dim", dimEdge)
+      .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId))
+      .attr("marker-end", l => {
+        if (dimEdge(l)) return "none";
+        const highlighted = rel && (l.source.id === selectedId || l.target.id === selectedId);
+        if (!highlighted) return baseArrow(l);
+        return l.kind === "enables" ? "url(#arrow-hl-enables)" : "url(#arrow-hl)";
+      });
 }
 
 node.on("click", (event, d) => {
@@ -131,7 +163,15 @@ node.on("click", (event, d) => {
 svg.on("click", () => { selectedId = null; applyStyles(); });
 function updatePositions() {
   link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
-      .attr("x2", d => d.target.x).attr("y2", d => d.target.y);
+      .each(function (l) {
+        const dx = l.target.x - l.source.x;
+        const dy = l.target.y - l.source.y;
+        const dist = Math.hypot(dx, dy) || 1;
+        const shorten = (l.target.type === "sf" ? 9 : 6) + 8;
+        d3.select(this)
+          .attr("x2", l.target.x - (dx / dist) * shorten)
+          .attr("y2", l.target.y - (dy / dist) * shorten);
+      });
   node.attr("cx", d => d.x).attr("cy", d => d.y);
   label.attr("x", d => d.x).attr("y", d => d.y - 12);
 }

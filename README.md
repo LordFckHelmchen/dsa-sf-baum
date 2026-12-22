@@ -39,6 +39,14 @@ uv run python -m dsa_sf_baum.generator   # creates dist/sf-baum.html
 
 `dist/`, `data/raw/` and `.venv/` are not versioned and are regenerated as needed.
 
+## Tests
+
+Run the parser unit and integration tests with:
+
+```bash
+uv run pytest
+```
+
 ## Output
 
 - `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)

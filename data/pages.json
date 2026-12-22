@@ -1,18 +1,138 @@
 {
- "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten.html": {
-  "file": "data/raw/sf_kampfsonderfertigkeiten.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten.html",
   "type": "list",
-  "title": "A"
+  "title": "Erweiterte Kampfsonderfertigkeiten"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten.html",
   "type": "list",
   "title": "B"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten.html",
+ "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten.html": {
+  "file": "data/raw/sf_kampfsonderfertigkeiten.html",
   "type": "list",
-  "title": null
+  "title": "A"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-dolche.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-dolche.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Dolche"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_alle-erw-kampfsonderfertigkeiten.html",
+  "type": "list",
+  "title": "A"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-faecher.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-faecher.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Fächer"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-fechtwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-fechtwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Fechtwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-hiebwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-hiebwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Hiebwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-kettenwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-kettenwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Kettenwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-lanzen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-lanzen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Lanzen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-peitschen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-peitschen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Peitschen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-raufen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-raufen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Raufen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schwerter.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schwerter.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Schwerter"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schilde.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schilde.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Schilde"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-spiesswaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-spiesswaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Spießwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-stangenwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-stangenwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Stangenwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-zweihandhiebwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-zweihandhiebwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Zweihandhiebwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-zweihandschwerter.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-zweihandschwerter.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Zweihandschwerter"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-armbrueste.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-armbrueste.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Armbrüste"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-blasrohre.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-blasrohre.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Blasrohre"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-diskusse.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-diskusse.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Bögen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-boegen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-boegen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Bögen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-feuerspeien.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-feuerspeien.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Feuerspeien"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schleudern.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schleudern.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Schleudern"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-wurfwaffen.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-wurfwaffen.html",
+  "type": "list",
+  "title": "Erweiterte Kampfsonderfertigkeiten für Wurfwaffen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile.html",
+  "type": "list",
+  "title": "B"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile.html",
+  "type": "list",
+  "title": "A"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Armbrist%C3%BCberdrehen.html": {
   "file": "data/raw/KSF_Armbrist_C3_BCberdrehen.html",
@@ -47,7 +167,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Beih%C3%A4ndigerKampf.html": {
   "file": "data/raw/KSF_Beih_C3_A4ndigerKampf.html",
   "type": "detail",
-  "title": null
+  "title": "Beidhändiger Kampf I-II"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html": {
   "file": "data/raw/KSF_Belastungsgew_C3_B6hnung.html",
@@ -87,12 +207,12 @@
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/betaeubungswurf.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_betaeubungswurf.html",
   "type": "detail",
-  "title": null
+  "title": "Betäubungswurf"
  },
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/blindkampf-i-iii.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_blindkampf-i-iii.html",
   "type": "detail",
-  "title": null
+  "title": "Blindkampf I-III"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Blutgraetsche.html": {
   "file": "data/raw/KSF_Blutgraetsche.html",
@@ -102,12 +222,12 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Doppelangriff.html": {
   "file": "data/raw/KSF_Doppelangriff.html",
   "type": "detail",
-  "title": null
+  "title": "Doppelangriff"
  },
  "https://dsa.ulisses-regelwiki.de/SF_DrachenkampfTaktik.html": {
   "file": "data/raw/SF_DrachenkampfTaktik.html",
   "type": "detail",
-  "title": null
+  "title": "Drachenkampf-Taktik"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Durchgezogener_Tritt.html": {
   "file": "data/raw/KSF_Durchgezogener_Tritt.html",
@@ -124,15 +244,15 @@
   "type": "detail",
   "title": "Eisenhagel I-II"
  },
- "https://dsa.ulisses-regelwiki.de/KSF_Ellbogenangriff.html": {
-  "file": "data/raw/KSF_Ellbogenangriff.html",
-  "type": "detail",
-  "title": "Ellbogenangriff I-III"
- },
  "https://dsa.ulisses-regelwiki.de/KSDF_Entwaffnen.html": {
   "file": "data/raw/KSDF_Entwaffnen.html",
   "type": "detail",
   "title": "Entwaffnen"
+ },
+ "https://dsa.ulisses-regelwiki.de/KSF_Ellbogenangriff.html": {
+  "file": "data/raw/KSF_Ellbogenangriff.html",
+  "type": "detail",
+  "title": "Ellbogenangriff I-III"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html": {
   "file": "data/raw/KSF_Feindgesp_C3_BCr.html",
@@ -172,7 +292,7 @@
  "https://dsa.ulisses-regelwiki.de/geschuetze-bedienen.html": {
   "file": "data/raw/geschuetze-bedienen.html",
   "type": "detail",
-  "title": null
+  "title": "Geschütze bedienen"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_GezielterAngriff.html": {
   "file": "data/raw/KSF_GezielterAngriff.html",
@@ -184,25 +304,25 @@
   "type": "detail",
   "title": "Gezielter Schuss"
  },
- "https://dsa.ulisses-regelwiki.de/KSF_Graetsche.html": {
-  "file": "data/raw/KSF_Graetsche.html",
-  "type": "detail",
-  "title": "Grätsche"
- },
  "https://dsa.ulisses-regelwiki.de/KSF_Haltegriff.html": {
   "file": "data/raw/KSF_Haltegriff.html",
   "type": "detail",
   "title": "Haltegriff"
  },
+ "https://dsa.ulisses-regelwiki.de/KSF_Graetsche.html": {
+  "file": "data/raw/KSF_Graetsche.html",
+  "type": "detail",
+  "title": "Grätsche"
+ },
  "https://dsa.ulisses-regelwiki.de/KSF_Hammerschlag.html": {
   "file": "data/raw/KSF_Hammerschlag.html",
   "type": "detail",
-  "title": null
+  "title": "Hammerschlag"
  },
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/harpunieren.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_harpunieren.html",
   "type": "detail",
-  "title": null
+  "title": "Harpunieren"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html": {
   "file": "data/raw/KSF_Heruntersto_C3_9Fen.html",
@@ -212,7 +332,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html": {
   "file": "data/raw/KSF_KampfimwASSER.html",
   "type": "detail",
-  "title": null
+  "title": "Kampf im Wasser"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Kampfreflexe.html": {
   "file": "data/raw/KSF_Kampfreflexe.html",
@@ -232,7 +352,7 @@
  "https://dsa.ulisses-regelwiki.de/ksf_kettenkugelkampf.html": {
   "file": "data/raw/ksf_kettenkugelkampf.html",
   "type": "detail",
-  "title": null
+  "title": "Kettenkugelkampf"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Kha-Formation.html": {
   "file": "data/raw/KSF_Kha-Formation.html",
@@ -252,7 +372,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Klingensturm.html": {
   "file": "data/raw/KSF_Klingensturm.html",
   "type": "detail",
-  "title": null
+  "title": "Klingensturm"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Klingentaenzer.html": {
   "file": "data/raw/KSF_Klingentaenzer.html",
@@ -277,7 +397,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Lanzenfuehrung.html": {
   "file": "data/raw/KSF_Lanzenfuehrung.html",
   "type": "detail",
-  "title": null
+  "title": "Lanzenführung"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Machtvolle_Meisterparade.html": {
   "file": "data/raw/KSF_Machtvolle_Meisterparade.html",
@@ -307,7 +427,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Meisterparade.html": {
   "file": "data/raw/KSF_Meisterparade.html",
   "type": "detail",
-  "title": null
+  "title": "Meisterparade"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html": {
   "file": "data/raw/KSF_Pikenwall.html",
@@ -347,7 +467,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Rundumschlag.html": {
   "file": "data/raw/KSF_Rundumschlag.html",
   "type": "detail",
-  "title": null
+  "title": "Rundumschlag I-II"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Scharfsch%C3%BCtze.html": {
   "file": "data/raw/KSF_Scharfsch_C3_BCtze.html",
@@ -364,15 +484,15 @@
   "type": "detail",
   "title": "Schildspalter"
  },
- "https://dsa.ulisses-regelwiki.de/ksf_schildwall.html": {
-  "file": "data/raw/ksf_schildwall.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html": {
   "file": "data/raw/KSF_Schnellladen.html",
   "type": "detail",
   "title": "Schnellladen &#40;Kampftechnik&#41;"
+ },
+ "https://dsa.ulisses-regelwiki.de/ksf_schildwall.html": {
+  "file": "data/raw/ksf_schildwall.html",
+  "type": "detail",
+  "title": "Schildwall"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Schnellziehen.html": {
   "file": "data/raw/KSF_Schnellziehen.html",
@@ -387,7 +507,7 @@
  "https://dsa.ulisses-regelwiki.de/KSF_Spie%C3%9Fgespann.html": {
   "file": "data/raw/KSF_Spie_C3_9Fgespann.html",
   "type": "detail",
-  "title": null
+  "title": "Spießgespann"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Sturmangriff.html": {
   "file": "data/raw/KSF_Sturmangriff.html",
@@ -404,25 +524,30 @@
   "type": "detail",
   "title": "Turnierreiterei"
  },
- "https://dsa.ulisses-regelwiki.de/KSF_Umrennen.html": {
-  "file": "data/raw/KSF_Umrennen.html",
-  "type": "detail",
-  "title": "Umrennen"
- },
  "https://dsa.ulisses-regelwiki.de/KSF_Umwickeln.html": {
   "file": "data/raw/KSF_Umwickeln.html",
   "type": "detail",
   "title": "Umwickeln"
  },
+ "https://dsa.ulisses-regelwiki.de/KSF_Umrennen.html": {
+  "file": "data/raw/KSF_Umrennen.html",
+  "type": "detail",
+  "title": "Umrennen"
+ },
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/ungeheuer-schlaechter-einzelne-spezies.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_ungeheuer-schlaechter-einzelne-spezies.html",
   "type": "detail",
-  "title": null
+  "title": "Ungeheuer-Schlächter &#40;einzelne Spezies&#41;"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Ungeheuer_Taktik.html": {
   "file": "data/raw/KSF_Ungeheuer_Taktik.html",
   "type": "detail",
   "title": "Ungeheuer-Taktik &#40;einzelne Spezies&#41;"
+ },
+ "https://dsa.ulisses-regelwiki.de/KFS_Unterwasserkampf.html": {
+  "file": "data/raw/KFS_Unterwasserkampf.html",
+  "type": "detail",
+  "title": "Unterwasserkampf"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Unterlaufen.html": {
   "file": "data/raw/KSF_Unterlaufen.html",
@@ -439,15 +564,15 @@
   "type": "detail",
   "title": "Verbessertes Unterlaufen"
  },
- "https://dsa.ulisses-regelwiki.de/KSF_Verteidigungshaltung.html": {
-  "file": "data/raw/KSF_Verteidigungshaltung.html",
-  "type": "detail",
-  "title": "Verteidigungshaltung"
- },
  "https://dsa.ulisses-regelwiki.de/KSF_Verteilter_Eisenhagel.html": {
   "file": "data/raw/KSF_Verteilter_Eisenhagel.html",
   "type": "detail",
   "title": "Verteilter Eisenhagel"
+ },
+ "https://dsa.ulisses-regelwiki.de/KSF_Verteidigungshaltung.html": {
+  "file": "data/raw/KSF_Verteidigungshaltung.html",
+  "type": "detail",
+  "title": "Verteidigungshaltung"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_Vorsto%C3%9F.html": {
   "file": "data/raw/KSF_Vorsto_C3_9F.html",
@@ -482,202 +607,517 @@
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/zweihandwaffen-doppelschlag.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_zweihandwaffen-doppelschlag.html",
   "type": "detail",
-  "title": null
+  "title": "Zweihandwaffen-Doppelschlag"
  },
  "https://dsa.ulisses-regelwiki.de/sf_kampfsonderfertigkeiten/zweihandwaffen-kampf.html": {
   "file": "data/raw/sf_kampfsonderfertigkeiten_zweihandwaffen-kampf.html",
   "type": "detail",
-  "title": null
+  "title": "Zweihandwaffen-Kampf"
  },
  "https://dsa.ulisses-regelwiki.de/KSF_zweih%C3%A4ndigerReiterkampf.html": {
   "file": "data/raw/KSF_zweih_C3_A4ndigerReiterkampf.html",
   "type": "detail",
   "title": "Zweihändiger Reiterkampf"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile.html",
-  "type": "list",
-  "title": "A"
+ "https://dsa.ulisses-regelwiki.de/ESF_Angriff_nach_Hinten.html": {
+  "file": "data/raw/ESF_Angriff_nach_Hinten.html",
+  "type": "detail",
+  "title": "Angriff nach Hinten"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile.html",
-  "type": "list",
-  "title": "B"
+ "https://dsa.ulisses-regelwiki.de/eKSF_Berserkerangriff.html": {
+  "file": "data/raw/eKSF_Berserkerangriff.html",
+  "type": "detail",
+  "title": "Berserkerangriff"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_alle-erw-kampfsonderfertigkeiten.html",
-  "type": "list",
-  "title": "A"
+ "https://dsa.ulisses-regelwiki.de/EKS_Binden.html": {
+  "file": "data/raw/EKS_Binden.html",
+  "type": "detail",
+  "title": "Binden"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-dolche.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-dolche.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Blitzreflexe.html": {
+  "file": "data/raw/ESF_Blitzreflexe.html",
+  "type": "detail",
+  "title": "Blitzreflexe"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-faecher.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-faecher.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/EKS_Breschenangriff.html": {
+  "file": "data/raw/EKS_Breschenangriff.html",
+  "type": "detail",
+  "title": "Breschenangriff"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-fechtwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-fechtwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Defensives_Verhalten.html": {
+  "file": "data/raw/ESF_Defensives_Verhalten.html",
+  "type": "detail",
+  "title": "Defensives Verhalten"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-hiebwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-hiebwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/eiserner-widerstand.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_eiserner-widerstand.html",
+  "type": "detail",
+  "title": "Eiserner Widerstand"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-kettenwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-kettenwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Erweiterte_Drachenkampf_Taktik.html": {
+  "file": "data/raw/ESF_Erweiterte_Drachenkampf_Taktik.html",
+  "type": "detail",
+  "title": "Erweiterte Drachenkampf-Taktik"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-lanzen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-lanzen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/machtvoller-ausfall.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_machtvoller-ausfall.html",
+  "type": "detail",
+  "title": "Machtvoller Ausfall"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-peitschen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-peitschen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Wirbelangriff.html": {
+  "file": "data/raw/ESF_Machtvoller_Wirbelangriff.html",
+  "type": "detail",
+  "title": "Machtvoller Wirbelangriff"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-raufen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-raufen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html": {
+  "file": "data/raw/ESF_Meister_elfischer_Waffen.html",
+  "type": "detail",
+  "title": "Meister elfischer Waffen"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schilde.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schilde.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html": {
+  "file": "data/raw/ESF_Meister_zwergischer_Waffen.html",
+  "type": "detail",
+  "title": "Meister zwergischer Waffen"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schwerter.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schwerter.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Nervoes_machen.html": {
+  "file": "data/raw/ESF_Nervoes_machen.html",
+  "type": "detail",
+  "title": "Nervös machen"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-spiesswaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-spiesswaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Reizen.html": {
+  "file": "data/raw/ESF_Reizen.html",
+  "type": "detail",
+  "title": "Reizen"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-stangenwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-stangenwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Offensives_Verhalten.html": {
+  "file": "data/raw/ESF_Offensives_Verhalten.html",
+  "type": "detail",
+  "title": "Offensives Verhalten"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-zweihandhiebwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-zweihandhiebwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Schmerzwut.html": {
+  "file": "data/raw/ESF_Schmerzwut.html",
+  "type": "detail",
+  "title": "Schmerzwut"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-zweihandschwerter.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-zweihandschwerter.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html": {
+  "file": "data/raw/sprung-vom-reittier.html",
+  "type": "detail",
+  "title": "Sprung vom Reittier"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-armbrueste.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-armbrueste.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Taktik_durchbrechen.html": {
+  "file": "data/raw/ESF_Taktik_durchbrechen.html",
+  "type": "detail",
+  "title": "Taktik durchbrechen"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-blasrohre.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-blasrohre.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/taktische-befehle.html": {
+  "file": "data/raw/taktische-befehle.html",
+  "type": "detail",
+  "title": "Taktische Befehle"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-boegen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-boegen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Tiefe_Wunde.html": {
+  "file": "data/raw/ESF_Tiefe_Wunde.html",
+  "type": "detail",
+  "title": "Tiefe Wunde"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-diskusse.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-diskusse.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESK_TodvonLinks.html": {
+  "file": "data/raw/ESK_TodvonLinks.html",
+  "type": "detail",
+  "title": "Tod von Links"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-feuerspeien.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-feuerspeien.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Verbesserte_Aufmerksamkeit.html": {
+  "file": "data/raw/ESF_Verbesserte_Aufmerksamkeit.html",
+  "type": "detail",
+  "title": "Verbesserte Aufmerksamkeit"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-schleudern.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-schleudern.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Betaeubungsschlag.html": {
+  "file": "data/raw/ESF_Verbesserter_Betaeubungsschlag.html",
+  "type": "detail",
+  "title": "Verbesserter Betäubungsschlag"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-wurfwaffen.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-kampfsonderfertigkeiten-fuer-wurfwaffen.html",
-  "type": "list",
-  "title": null
+ "https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html": {
+  "file": "data/raw/ESF_Versteckte_Klinge.html",
+  "type": "detail",
+  "title": "Versteckte Klinge"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Vollkommener_Besch%C3%BCtzer.html": {
+  "file": "data/raw/ESK_Vollkommener_Besch_C3_BCtzer.html",
+  "type": "detail",
+  "title": "Vollkommener Beschützer"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Doppelangriff.html": {
+  "file": "data/raw/ESF_Verbesserter_Doppelangriff.html",
+  "type": "detail",
+  "title": "Verbesserter Doppelangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Vorbeiziehen.html": {
+  "file": "data/raw/ESK_Vorbeiziehen.html",
+  "type": "detail",
+  "title": "Vorbeiziehen"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html": {
+  "file": "data/raw/ESF_Antaeuschen.html",
+  "type": "detail",
+  "title": "Antäuschen"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Aufliegende_Klinge.html": {
+  "file": "data/raw/ESF_Aufliegende_Klinge.html",
+  "type": "detail",
+  "title": "Aufliegende Klinge"
+ },
+ "https://dsa.ulisses-regelwiki.de/betaeubendes-geschoss.html": {
+  "file": "data/raw/betaeubendes-geschoss.html",
+  "type": "detail",
+  "title": "Betäubendes Geschoss"
+ },
+ "https://dsa.ulisses-regelwiki.de/EKS_Aufspie%C3%9Fen.html": {
+  "file": "data/raw/EKS_Aufspie_C3_9Fen.html",
+  "type": "detail",
+  "title": "Aufspießen"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Blattschuss.html": {
+  "file": "data/raw/ESF_Blattschuss.html",
+  "type": "detail",
+  "title": "Blattschuss"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Drachentod.html": {
+  "file": "data/raw/ESF_Drachentod.html",
+  "type": "detail",
+  "title": "Drachentod"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Drehwurf.html": {
+  "file": "data/raw/ESF_Drehwurf.html",
+  "type": "detail",
+  "title": "Drehwurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/durchbohrung.html": {
+  "file": "data/raw/durchbohrung.html",
+  "type": "detail",
+  "title": "Durchbohrung"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Eisenfaust.html": {
+  "file": "data/raw/ESF_Eisenfaust.html",
+  "type": "detail",
+  "title": "Eisenfaust"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-ungeheuer-taktik-einzelne-spezies.html": {
+  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-ungeheuer-taktik-einzelne-spezies.html",
+  "type": "detail",
+  "title": "Erweiterte Ungeheuer-Taktik &#40;einzelne Spezies&#41;"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Extremschuss.html": {
+  "file": "data/raw/ESF_Extremschuss.html",
+  "type": "detail",
+  "title": "Extremschuss"
+ },
+ "https://dsa.ulisses-regelwiki.de/EKS_FahrenderSch%C3%BCtze.html": {
+  "file": "data/raw/EKS_FahrenderSch_C3_BCtze.html",
+  "type": "detail",
+  "title": "Fahrender Schütze"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Fixierungsschuss.html": {
+  "file": "data/raw/ESF_Fixierungsschuss.html",
+  "type": "detail",
+  "title": "Fixierungsschuss"
+ },
+ "https://dsa.ulisses-regelwiki.de/formationsattacke.html": {
+  "file": "data/raw/formationsattacke.html",
+  "type": "detail",
+  "title": "Formationsattacke"
+ },
+ "https://dsa.ulisses-regelwiki.de/formationsparade.html": {
+  "file": "data/raw/formationsparade.html",
+  "type": "detail",
+  "title": "Formationsparade"
+ },
+ "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html": {
+  "file": "data/raw/EKS_Frontalangriff.html",
+  "type": "detail",
+  "title": "Frontalangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Fu%C3%9Ffeger.html": {
+  "file": "data/raw/ESK_Fu_C3_9Ffeger.html",
+  "type": "detail",
+  "title": "Fußfeger"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Geschickter_Wurf.html": {
+  "file": "data/raw/ESF_Geschickter_Wurf.html",
+  "type": "detail",
+  "title": "Geschickter Wurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Haltegriffbrechen.html": {
+  "file": "data/raw/ESF_Haltegriffbrechen.html",
+  "type": "detail",
+  "title": "Haltegriff brechen"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Handkantenschlag.html": {
+  "file": "data/raw/ESF_Handkantenschlag.html",
+  "type": "detail",
+  "title": "Handkantenschlag"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_HoheKlinge.html": {
+  "file": "data/raw/ESK_HoheKlinge.html",
+  "type": "detail",
+  "title": "Hohe Klinge"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Kopfsto%C3%9F.html": {
+  "file": "data/raw/ESK_Kopfsto_C3_9F.html",
+  "type": "detail",
+  "title": "Kopfstoß"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Kernschuss.html": {
+  "file": "data/raw/ESF_Machtvoller_Kernschuss.html",
+  "type": "detail",
+  "title": "Machtvoller Kernschuss"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Sturmangriff.html": {
+  "file": "data/raw/ESF_Machtvoller_Sturmangriff.html",
+  "type": "detail",
+  "title": "Machtvoller Sturmangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Meisterlicher_Turnierreiter.html": {
+  "file": "data/raw/ESF_Meisterlicher_Turnierreiter.html",
+  "type": "detail",
+  "title": "Meisterlicher Turnierreiter"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_MeisterlicherWurf.html": {
+  "file": "data/raw/ESF_MeisterlicherWurf.html",
+  "type": "detail",
+  "title": "Meisterlicher Wurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Meisterliches_Umrennen.html": {
+  "file": "data/raw/ESF_Meisterliches_Umrennen.html",
+  "type": "detail",
+  "title": "Meisterliches Umrennen"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Miese_Tricks.html": {
+  "file": "data/raw/ESF_Miese_Tricks.html",
+  "type": "detail",
+  "title": "Miese Tricks"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtigerLanzenangriff.html": {
+  "file": "data/raw/ESK_M_C3_A4chtigerLanzenangriff.html",
+  "type": "detail",
+  "title": "Mächtiger Lanzenangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtgerRundumschlag.html": {
+  "file": "data/raw/ESK_M_C3_A4chtgerRundumschlag.html",
+  "type": "detail",
+  "title": "Mächtiger Rundumschlag"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html": {
+  "file": "data/raw/ESF_Nachladespezialist.html",
+  "type": "detail",
+  "title": "Nachladespezialist &#40;Kampftechnik&#41;"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Riskanter_Schuss.html": {
+  "file": "data/raw/ESF_Riskanter_Schuss.html",
+  "type": "detail",
+  "title": "Riskanter Schuss"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Schwinger.html": {
+  "file": "data/raw/ESK_Schwinger.html",
+  "type": "detail",
+  "title": "Schwinger"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Schilddeckung.html": {
+  "file": "data/raw/ESK_Schilddeckung.html",
+  "type": "detail",
+  "title": "Schilddeckung"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Rueckendeckung.html": {
+  "file": "data/raw/ESF_Rueckendeckung.html",
+  "type": "detail",
+  "title": "Rückendeckung"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Schildsto%C3%9F.html": {
+  "file": "data/raw/ESK_Schildsto_C3_9F.html",
+  "type": "detail",
+  "title": "Schildstoß"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Sprungtritt.html": {
+  "file": "data/raw/ESK_Sprungtritt.html",
+  "type": "detail",
+  "title": "Sprungtritt"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Sprungangriff.html": {
+  "file": "data/raw/ESK_Sprungangriff.html",
+  "type": "detail",
+  "title": "Sprungangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Sprungwurf.html": {
+  "file": "data/raw/ESF_Sprungwurf.html",
+  "type": "detail",
+  "title": "Sprungwurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Tiefschlag.html": {
+  "file": "data/raw/ESK_Tiefschlag.html",
+  "type": "detail",
+  "title": "Tiefschlag"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Verk%C3%BCrzteWaffenf%C3%BChrung.html": {
+  "file": "data/raw/ESK_Verk_C3_BCrzteWaffenf_C3_BChrung.html",
+  "type": "detail",
+  "title": "Verkürzte Waffenführung"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html": {
+  "file": "data/raw/ESK_Waffenwurf.html",
+  "type": "detail",
+  "title": "Waffenwurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Schwitzkasten.html": {
+  "file": "data/raw/ESF_Verbesserter_Schwitzkasten.html",
+  "type": "detail",
+  "title": "Verbesserter Schwitzkasten"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_WeiterSchwung.html": {
+  "file": "data/raw/ESK_WeiterSchwung.html",
+  "type": "detail",
+  "title": "Weiter Schwung"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html": {
+  "file": "data/raw/ESK_WuchtigerWurf.html",
+  "type": "detail",
+  "title": "Wuchtiger Wurf"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html": {
+  "file": "data/raw/ESK_Windm_C3_BChle.html",
+  "type": "detail",
+  "title": "Windmühle"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html": {
+  "file": "data/raw/ESK_W_C3_BCrgegriff.html",
+  "type": "detail",
+  "title": "Würgegriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html": {
+  "file": "data/raw/ESK_Zertr_C3_BCmmern.html",
+  "type": "detail",
+  "title": "Zertrümmern"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/bornlaendisches-raufen.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_bornlaendisches-raufen.html",
+  "type": "detail",
+  "title": "Bornländisches Raufen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/boxer-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_boxer-stil.html",
+  "type": "detail",
+  "title": "Boxer-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/ESF_Zweifacher_Angriff.html": {
+  "file": "data/raw/ESF_Zweifacher_Angriff.html",
+  "type": "detail",
+  "title": "Zweifacher Reiterangriff"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/garether-gossen-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_garether-gossen-stil.html",
+  "type": "detail",
+  "title": "Garether Gossen-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hammerfaust-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_hammerfaust-stil.html",
+  "type": "detail",
+  "title": "Hammerfaust-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hruruzat-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_hruruzat-stil.html",
+  "type": "detail",
+  "title": "Hruruzat-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/gladiatoren-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_gladiatoren-stil.html",
+  "type": "detail",
+  "title": "Gladiatoren-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/mercenario-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_mercenario-stil.html",
+  "type": "detail",
+  "title": "Mercenario-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/unauer-schule.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_unauer-schule.html",
+  "type": "detail",
+  "title": "Unauer Schule"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/zyklopaeisches-ringen.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_zyklopaeisches-ringen.html",
+  "type": "detail",
+  "title": "Zyklopäisches Ringen"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/phexcaer-gossen-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_phexcaer-gossen-stil.html",
+  "type": "detail",
+  "title": "Phexcaer Gossen-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/achazschleicher-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_achazschleicher-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Achazschleicher-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adersin-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_adersin-stil.html",
+  "type": "detail",
+  "title": "Adersin-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adoru-stil-schule-der-ersten-schwinge.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_adoru-stil-schule-der-ersten-schwinge.html",
+  "type": "detail",
+  "title": "Adoru-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/alter-adersin-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_alter-adersin-stil.html",
   "type": "detail",
   "title": "Alter Adersin-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adersin-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_adersin-stil.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/adoru-stil-schule-der-ersten-schwinge.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_adoru-stil-schule-der-ersten-schwinge.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/al-drakorhim-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_al-drakorhim-stil.html",
   "type": "detail",
   "title": "Al’Drakorhim-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/aranischer-sippenkrieger-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_aranischer-sippenkrieger-stil.html",
+  "type": "detail",
+  "title": "Aranischer Sippenkrieger-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/animisten-stil-der-tapo-tikaute.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_animisten-stil-der-tapo-tikaute.html",
+  "type": "detail",
+  "title": "Animisten-Stil der Tapo-Tikaute"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/amazonen-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_amazonen-stil.html",
   "type": "detail",
   "title": "Amazonen-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/animisten-stil-der-tapo-tikaute.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_animisten-stil-der-tapo-tikaute.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ardariten-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ardariten-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/aranischer-sippenkrieger-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_aranischer-sippenkrieger-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Ardariten-Stil &#40;passiv&#41;"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ayshara-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ayshara-stil.html",
   "type": "detail",
   "title": "Ayshara-Stil"
  },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/azilajid-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_azilajid-stil.html",
+  "type": "detail",
+  "title": "Azilajid-Stil"
+ },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/baburin-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_baburin-stil.html",
   "type": "detail",
   "title": "Baburin-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/azilajid-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_azilajid-stil.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ardariten-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ardariten-stil.html",
-  "type": "detail",
-  "title": "Ardariten-Stil &#40;passiv&#41;"
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/balboram-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_balboram-stil.html",
   "type": "detail",
   "title": "Balboram-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bannstrahler-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_bannstrahler-stil.html",
+  "type": "detail",
+  "title": "Bannstrahler-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/baliho-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_baliho-stil.html",
@@ -689,40 +1129,35 @@
   "type": "detail",
   "title": "Beni Uchakâni-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bannstrahler-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_bannstrahler-stil.html",
-  "type": "detail",
-  "title": "Bannstrahler-Stil"
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/birkholt-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_birkholt-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Birkholt-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bruthueter-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_bruthueter-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/cerrano-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_cerrano-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Cerrano-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/cendrasch-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_cendrasch-stil.html",
   "type": "detail",
   "title": "Cendrasch-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/cerrano-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_cerrano-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/bruthueter-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_bruthueter-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Bruthüter-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/chaz-zchakrr-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_chaz-zchakrr-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Chaz’Zchakrr-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/comante-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_comante-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Comante-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/dajin-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_dajin-stil.html",
@@ -732,27 +1167,27 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/distelritter-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_distelritter-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Distelritter"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/dschungelschleicher-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_dschungelschleicher-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Dschungelschleicher-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/echsenreiter-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_echsenreiter-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/efferdanez-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_efferdanez-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Echsenreiter-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ederion-stil.html",
   "type": "detail",
   "title": "Ederion-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/efferdanez-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_efferdanez-stil.html",
+  "type": "detail",
+  "title": "Efferdanez-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eidechsenkrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_eidechsenkrieger-stil.html",
@@ -767,47 +1202,47 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/endijian-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_endijian-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Endijian-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eroscham-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_eroscham-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Eroscham-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eslamsgrund-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_eslamsgrund-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/fasarer-blutgruben-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_fasarer-blutgruben-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Eslamsgrund-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/fedorino-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_fedorino-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Fedorino-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ferdoker-lanzerinnen-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ferdoker-lanzerinnen-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Ferdoker Lanzerinnen-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/fasarer-blutgruben-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_fasarer-blutgruben-stil.html",
+  "type": "detail",
+  "title": "Fasarer Blutgruben-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/festum-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_festum-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gareth-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_gareth-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Festum-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gardisten-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_gardisten-stil.html",
   "type": "detail",
   "title": "Gardisten-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gareth-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_gareth-stil.html",
+  "type": "detail",
+  "title": "Gareth-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/geisterkrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_geisterkrieger-stil.html",
@@ -817,7 +1252,7 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/gesichtslose-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_gesichtslose-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Gesichtslose-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/golgariten-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_golgariten-stil.html",
@@ -837,22 +1272,22 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/havena-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_havena-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Havena-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hornissenschwarm-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_hornissenschwarm-stil.html",
+  "type": "detail",
+  "title": "Hornissenschwarm-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hylailos-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_hylailos-stil.html",
   "type": "detail",
   "title": "Hylailos-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/hornissenschwarm-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_hornissenschwarm-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/irbrasch-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_irbrasch-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Irbrasch-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ishannah-al-kira-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ishannah-al-kira-stil.html",
@@ -862,17 +1297,17 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/klippag-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_klippag-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Klippag-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/jaeger-der-verfluchten-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_jaeger-der-verfluchten-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Jäger der Verfluchten-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/leddici-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_leddici-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Leddici-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/mantikor-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_mantikor-stil.html",
@@ -897,22 +1332,27 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/methumis-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_methumis-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Methumis-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/myrmidonen-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_myrmidonen-stil.html",
+  "type": "detail",
+  "title": "Myrmidonen-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neersand-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_neersand-stil.html",
+  "type": "detail",
+  "title": "Neersand-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neetha-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_neetha-stil.html",
   "type": "detail",
   "title": "Neetha-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/myrmidonen-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_myrmidonen-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/olochtai-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_olochtai-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/neersand-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_neersand-stil.html",
-  "type": "detail",
-  "title": "Neersand-Stil"
+  "title": "Olochtai-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/odilmar-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_odilmar-stil.html",
@@ -922,17 +1362,17 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/oloranthe-della-cerrano-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_oloranthe-della-cerrano-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/olochtai-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_olochtai-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Oloranthe della Cerrano-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ottajasko-rekker-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ottajasko-rekker-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Ottajasko-Rekker-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/plaenkler-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_plaenkler-stil.html",
+  "type": "detail",
+  "title": "Plänkler-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/pelleas-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_pelleas-stil.html",
@@ -944,11 +1384,6 @@
   "type": "detail",
   "title": "Prem-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/plaenkler-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_plaenkler-stil.html",
-  "type": "detail",
-  "title": "Plänkler-Stil"
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/punin-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_punin-stil.html",
   "type": "detail",
@@ -958,6 +1393,11 @@
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rabengarde-stil.html",
   "type": "detail",
   "title": "Rabengarde-Stil &#40;passiv&#41;"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rahjakavalier-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rahjakavalier-stil.html",
+  "type": "detail",
+  "title": "Rahjakavalier-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rhodenstein-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rhodenstein-stil.html",
@@ -969,50 +1409,45 @@
   "type": "detail",
   "title": "Ritter des alten Wegs-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rahjakavalier-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rahjakavalier-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-schutz-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rondras-schutz-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Rondras Schutz-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ritter-des-neuen-pfades-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_ritter-des-neuen-pfades-stil.html",
   "type": "detail",
   "title": "Ritter des neuen Pfades-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-schutz-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rondras-schutz-stil.html",
-  "type": "detail",
-  "title": "Rondras Schutz-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-trutz-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rondras-trutz-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rommilys-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rommilys-stil.html",
   "type": "detail",
   "title": "Rommilys-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rosenritter-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rosenritter-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rondras-trutz-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rondras-trutz-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/scanlail-ni-uinin-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_scanlail-ni-uinin-stil.html",
-  "type": "detail",
-  "title": "Scanlail ni Uinin-Stil"
+  "title": "Rondras Trutz-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sappeur-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sappeur-stil.html",
   "type": "detail",
   "title": "Sappeur-Stil"
  },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/rosenritter-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_rosenritter-stil.html",
+  "type": "detail",
+  "title": "Rosenritter-Stil"
+ },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sarvinio-della-monte-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sarvinio-della-monte-stil.html",
   "type": "detail",
   "title": "Sarvinio della Monte-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/scanlail-ni-uinin-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_scanlail-ni-uinin-stil.html",
+  "type": "detail",
+  "title": "Scanlail ni Uinin-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seekrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_seekrieger-stil.html",
@@ -1022,52 +1457,52 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seenritter-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_seenritter-stil.html",
   "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sefirasab-stil.html",
-  "type": "detail",
-  "title": null
+  "title": "Seenritter"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/seesoldaten-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_seesoldaten-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Seesoldaten-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sefirasab-stil.html",
+  "type": "detail",
+  "title": "Sefirasab-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sippenkrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sippenkrieger-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Sippenkrieger-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soldaten-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_soldaten-stil.html",
+  "type": "detail",
+  "title": "Soldaten-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sippenkrieger-stil-des-windhags.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sippenkrieger-stil-des-windhags.html",
   "type": "detail",
-  "title": null
+  "title": "Sippenkrieger-Stil des Windhags"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sonnenlegion-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_sonnenlegion-stil.html",
   "type": "detail",
   "title": "Sonnenlegion-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soldaten-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_soldaten-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/stammeskrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_stammeskrieger-stil.html",
   "type": "detail",
   "title": "Stammeskrieger-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soeldner-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_soeldner-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tannhaus-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_tannhaus-stil.html",
   "type": "detail",
   "title": "Tannhaus-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/soeldner-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_soeldner-stil.html",
+  "type": "detail",
+  "title": "Söldner-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tarisharim-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_tarisharim-stil.html",
@@ -1082,7 +1517,7 @@
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tierkrieger-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_tierkrieger-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Tierkrieger-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/tulamidischer-balayan-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_tulamidischer-balayan-stil.html",
@@ -1094,474 +1529,39 @@
   "type": "detail",
   "title": "Valaria-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_vinsalt-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/waldritter-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_waldritter-stil.html",
   "type": "detail",
-  "title": null
+  "title": "Waldritter-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_vinsalt-stil.html",
+  "type": "detail",
+  "title": "Vinsalt-Stil"
+ },
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/winhall-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_winhall-stil.html",
+  "type": "detail",
+  "title": "Winhall-Stil"
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/wulfgar-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_wulfgar-stil.html",
   "type": "detail",
   "title": "Wulfgar-Stil"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/winhall-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_winhall-stil.html",
-  "type": "detail",
-  "title": null
- },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/xorlosch-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_xorlosch-stil.html",
   "type": "detail",
   "title": "Xorlosch-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/bornlaendisches-raufen.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_bornlaendisches-raufen.html",
-  "type": "detail",
-  "title": "Bornländisches Raufen"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/zholochai-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_zholochai-stil.html",
-  "type": "detail",
-  "title": null
  },
  "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/yppolitaner-stil.html": {
   "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_yppolitaner-stil.html",
   "type": "detail",
   "title": "Yppolitaner-Stil &#40;passiv&#41;"
  },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/boxer-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_boxer-stil.html",
+ "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/zholochai-stil.html": {
+  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_bewaffnete-kampfstile_zholochai-stil.html",
   "type": "detail",
-  "title": "Boxer-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/gladiatoren-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_gladiatoren-stil.html",
-  "type": "detail",
-  "title": "Gladiatoren-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hruruzat-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_hruruzat-stil.html",
-  "type": "detail",
-  "title": "Hruruzat-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/garether-gossen-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_garether-gossen-stil.html",
-  "type": "detail",
-  "title": "Garether Gossen-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/hammerfaust-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_hammerfaust-stil.html",
-  "type": "detail",
-  "title": "Hammerfaust-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/mercenario-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_mercenario-stil.html",
-  "type": "detail",
-  "title": "Mercenario-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/phexcaer-gossen-stil.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_phexcaer-gossen-stil.html",
-  "type": "detail",
-  "title": "Phexcaer Gossen-Stil"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/unauer-schule.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_unauer-schule.html",
-  "type": "detail",
-  "title": "Unauer Schule"
- },
- "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/unbewaffnete-kampfstile/zyklopaeisches-ringen.html": {
-  "file": "data/raw/SF_Kampfstilsonderfertigkeiten_unbewaffnete-kampfstile_zyklopaeisches-ringen.html",
-  "type": "detail",
-  "title": "Zyklopäisches Ringen"
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Angriff_nach_Hinten.html": {
-  "file": "data/raw/ESF_Angriff_nach_Hinten.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html": {
-  "file": "data/raw/ESF_Antaeuschen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Aufliegende_Klinge.html": {
-  "file": "data/raw/ESF_Aufliegende_Klinge.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/EKS_Aufspie%C3%9Fen.html": {
-  "file": "data/raw/EKS_Aufspie_C3_9Fen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/eKSF_Berserkerangriff.html": {
-  "file": "data/raw/eKSF_Berserkerangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/EKS_Binden.html": {
-  "file": "data/raw/EKS_Binden.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Blitzreflexe.html": {
-  "file": "data/raw/ESF_Blitzreflexe.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Blattschuss.html": {
-  "file": "data/raw/ESF_Blattschuss.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/EKS_Breschenangriff.html": {
-  "file": "data/raw/EKS_Breschenangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Defensives_Verhalten.html": {
-  "file": "data/raw/ESF_Defensives_Verhalten.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Drehwurf.html": {
-  "file": "data/raw/ESF_Drehwurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Drachentod.html": {
-  "file": "data/raw/ESF_Drachentod.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Eisenfaust.html": {
-  "file": "data/raw/ESF_Eisenfaust.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/eiserner-widerstand.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_eiserner-widerstand.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-ungeheuer-taktik-einzelne-spezies.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_erweiterte-ungeheuer-taktik-einzelne-spezies.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Erweiterte_Drachenkampf_Taktik.html": {
-  "file": "data/raw/ESF_Erweiterte_Drachenkampf_Taktik.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/EKS_FahrenderSch%C3%BCtze.html": {
-  "file": "data/raw/EKS_FahrenderSch_C3_BCtze.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Extremschuss.html": {
-  "file": "data/raw/ESF_Extremschuss.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html": {
-  "file": "data/raw/EKS_Frontalangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Fixierungsschuss.html": {
-  "file": "data/raw/ESF_Fixierungsschuss.html",
-  "type": "detail",
-  "title": "Fixierungsschuss"
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Geschickter_Wurf.html": {
-  "file": "data/raw/ESF_Geschickter_Wurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Haltegriffbrechen.html": {
-  "file": "data/raw/ESF_Haltegriffbrechen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Handkantenschlag.html": {
-  "file": "data/raw/ESF_Handkantenschlag.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/machtvoller-ausfall.html": {
-  "file": "data/raw/SF_Erweitertekampfstilsonderfertigkeiten_machtvoller-ausfall.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Wirbelangriff.html": {
-  "file": "data/raw/ESF_Machtvoller_Wirbelangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Sturmangriff.html": {
-  "file": "data/raw/ESF_Machtvoller_Sturmangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Kernschuss.html": {
-  "file": "data/raw/ESF_Machtvoller_Kernschuss.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html": {
-  "file": "data/raw/ESF_Meister_elfischer_Waffen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html": {
-  "file": "data/raw/ESF_Meister_zwergischer_Waffen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Meisterlicher_Turnierreiter.html": {
-  "file": "data/raw/ESF_Meisterlicher_Turnierreiter.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Meisterliches_Umrennen.html": {
-  "file": "data/raw/ESF_Meisterliches_Umrennen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_MeisterlicherWurf.html": {
-  "file": "data/raw/ESF_MeisterlicherWurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html": {
-  "file": "data/raw/ESF_Nachladespezialist.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Nervoes_machen.html": {
-  "file": "data/raw/ESF_Nervoes_machen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Offensives_Verhalten.html": {
-  "file": "data/raw/ESF_Offensives_Verhalten.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Miese_Tricks.html": {
-  "file": "data/raw/ESF_Miese_Tricks.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Riskanter_Schuss.html": {
-  "file": "data/raw/ESF_Riskanter_Schuss.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Rueckendeckung.html": {
-  "file": "data/raw/ESF_Rueckendeckung.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Reizen.html": {
-  "file": "data/raw/ESF_Reizen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Schmerzwut.html": {
-  "file": "data/raw/ESF_Schmerzwut.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Sprungwurf.html": {
-  "file": "data/raw/ESF_Sprungwurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Taktik_durchbrechen.html": {
-  "file": "data/raw/ESF_Taktik_durchbrechen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Tiefe_Wunde.html": {
-  "file": "data/raw/ESF_Tiefe_Wunde.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Verbesserte_Aufmerksamkeit.html": {
-  "file": "data/raw/ESF_Verbesserte_Aufmerksamkeit.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Doppelangriff.html": {
-  "file": "data/raw/ESF_Verbesserter_Doppelangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Schwitzkasten.html": {
-  "file": "data/raw/ESF_Verbesserter_Schwitzkasten.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Betaeubungsschlag.html": {
-  "file": "data/raw/ESF_Verbesserter_Betaeubungsschlag.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html": {
-  "file": "data/raw/ESF_Versteckte_Klinge.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESF_Zweifacher_Angriff.html": {
-  "file": "data/raw/ESF_Zweifacher_Angriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/formationsattacke.html": {
-  "file": "data/raw/formationsattacke.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/durchbohrung.html": {
-  "file": "data/raw/durchbohrung.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/betaeubendes-geschoss.html": {
-  "file": "data/raw/betaeubendes-geschoss.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/KFS_Unterwasserkampf.html": {
-  "file": "data/raw/KFS_Unterwasserkampf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/formationsparade.html": {
-  "file": "data/raw/formationsparade.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_HoheKlinge.html": {
-  "file": "data/raw/ESK_HoheKlinge.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Kopfsto%C3%9F.html": {
-  "file": "data/raw/ESK_Kopfsto_C3_9F.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Fu%C3%9Ffeger.html": {
-  "file": "data/raw/ESK_Fu_C3_9Ffeger.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Schilddeckung.html": {
-  "file": "data/raw/ESK_Schilddeckung.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Schildsto%C3%9F.html": {
-  "file": "data/raw/ESK_Schildsto_C3_9F.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtgerRundumschlag.html": {
-  "file": "data/raw/ESK_M_C3_A4chtgerRundumschlag.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtigerLanzenangriff.html": {
-  "file": "data/raw/ESK_M_C3_A4chtigerLanzenangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Schwinger.html": {
-  "file": "data/raw/ESK_Schwinger.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Sprungangriff.html": {
-  "file": "data/raw/ESK_Sprungangriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html": {
-  "file": "data/raw/sprung-vom-reittier.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/taktische-befehle.html": {
-  "file": "data/raw/taktische-befehle.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Sprungtritt.html": {
-  "file": "data/raw/ESK_Sprungtritt.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_TodvonLinks.html": {
-  "file": "data/raw/ESK_TodvonLinks.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Tiefschlag.html": {
-  "file": "data/raw/ESK_Tiefschlag.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Vollkommener_Besch%C3%BCtzer.html": {
-  "file": "data/raw/ESK_Vollkommener_Besch_C3_BCtzer.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Verk%C3%BCrzteWaffenf%C3%BChrung.html": {
-  "file": "data/raw/ESK_Verk_C3_BCrzteWaffenf_C3_BChrung.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Vorbeiziehen.html": {
-  "file": "data/raw/ESK_Vorbeiziehen.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html": {
-  "file": "data/raw/ESK_Waffenwurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_WeiterSchwung.html": {
-  "file": "data/raw/ESK_WeiterSchwung.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html": {
-  "file": "data/raw/ESK_Windm_C3_BChle.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html": {
-  "file": "data/raw/ESK_WuchtigerWurf.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html": {
-  "file": "data/raw/ESK_W_C3_BCrgegriff.html",
-  "type": "detail",
-  "title": null
- },
- "https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html": {
-  "file": "data/raw/ESK_Zertr_C3_BCmmern.html",
-  "type": "detail",
-  "title": null
+  "title": "Zholochai-Stil"
  }
 }

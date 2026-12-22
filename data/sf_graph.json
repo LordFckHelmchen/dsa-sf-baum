@@ -2024,7 +2024,7 @@
    "label": "Schwitzkasten",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schwitzkasten.html",
-   "ap": "10 Abenteuerpunkte",
+   "ap": "10 AP",
    "techniques": "Raufen"
   },
   {
@@ -2554,7 +2554,7 @@
    "label": "Würgegriff",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html",
-   "ap": "5 Abenteuerpunkte",
+   "ap": "5 AP",
    "techniques": "Raufen"
   },
   {
@@ -5489,20 +5489,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Schwitzkasten"
-  },
-  {
-   "source": "sf:unauer-schule",
-   "target": "sf:wuergegriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Unauer Schule"
-  },
-  {
-   "source": "sf:zyklopaeisches-ringen",
-   "target": "sf:wuergegriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Zyklopäisches Ringen"
   },
   {
    "source": "sfext:kk15",
@@ -8746,11 +8732,25 @@
    "label": "IN 13"
   },
   {
+   "source": "sf:unauer-schule",
+   "target": "sf:wuergegriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Würgegriff"
+  },
+  {
    "source": "attr:KK:13",
    "target": "sf:zyklopaeisches-ringen",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
+  },
+  {
+   "source": "sf:zyklopaeisches-ringen",
+   "target": "sf:wuergegriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Würgegriff"
   },
   {
    "source": "sf:praeziser-schuss-wurf:1",

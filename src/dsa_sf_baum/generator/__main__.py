@@ -32,6 +32,12 @@ TEMPLATE = r"""<!DOCTYPE html>
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
   #toolbar { padding: 8px 16px; background: #1d232a; display: flex; gap: 12px; align-items: center; }
   #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 280px; }
+  #search-wrap { position: relative; }
+  #suggestions { position: absolute; top: calc(100% + 4px); left: 0; width: 280px; max-height: 320px; overflow-y: auto;
+                 background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; display: none; z-index: 1000; }
+  #suggestions .suggestion { padding: 6px 10px; cursor: pointer; font-size: 13px; }
+  #suggestions .suggestion:hover, #suggestions .suggestion.active { background: #2c353f; }
+  #suggestions .suggestion .type { color: #9aa4b0; font-size: 11px; margin-left: 6px; }
   #layout-toggle { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
   #graph { width: 100%; height: calc(100vh - 190px); background: #14181d; }
   #details { position: fixed; right: 12px; top: 130px; width: 320px; max-height: 70vh; overflow: auto;
@@ -69,7 +75,10 @@ TEMPLATE = r"""<!DOCTYPE html>
 </header>
 <div id="toolbar">
   <button id="layout-toggle">Layout: Force</button>
-  <input id="search" type="text" placeholder="Sonderfertigkeit filtern … (live springen, Enter: weitere Treffer, Esc: zurücksetzen)">
+  <div id="search-wrap">
+    <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
+    <div id="suggestions" role="listbox"></div>
+  </div>
   <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
 </div>
 <svg id="graph">
@@ -259,22 +268,89 @@ function showDetails(d) {
 }
 
 const searchInput = document.getElementById("search");
+const suggestionsBox = document.getElementById("suggestions");
+const MAX_SUGGESTIONS = 8;
+const TYPE_LABELS = { sf: "SF", attribute: "Attribut", skill: "Fertigkeit", external: "Extern" };
 let currentMatches = [];
 let matchIndex = 0;
 let searchMatches = null;
+let activeSuggestion = -1;
 
 function jumpTo(n) {
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity
     .translate(width / 2, height / 2).scale(1.5).translate(-n.x, -n.y));
 }
 
+function rankMatches(query) {
+  return nodes.filter(n => n.label.toLowerCase().includes(query))
+    .sort((a, b) => {
+      const aLabel = a.label.toLowerCase();
+      const bLabel = b.label.toLowerCase();
+      const aStarts = aLabel.startsWith(query) ? 0 : 1;
+      const bStarts = bLabel.startsWith(query) ? 0 : 1;
+      if (aStarts !== bStarts) return aStarts - bStarts;
+      if (aLabel.length !== bLabel.length) return aLabel.length - bLabel.length;
+      return a.label.localeCompare(b.label);
+    });
+}
+
+function hideSuggestions() {
+  suggestionsBox.style.display = "none";
+  activeSuggestion = -1;
+}
+
+function updateActiveSuggestion() {
+  Array.from(suggestionsBox.children).forEach((item, index) => {
+    item.classList.toggle("active", index === activeSuggestion);
+  });
+  const active = suggestionsBox.children[activeSuggestion];
+  if (active) active.scrollIntoView({ block: "nearest" });
+}
+
+function selectSuggestion(index) {
+  const target = currentMatches[index];
+  if (!target) return;
+  searchInput.value = target.label;
+  hideSuggestions();
+  jumpTo(target);
+  showDetails(target);
+}
+
+function renderSuggestions() {
+  suggestionsBox.innerHTML = "";
+  if (!currentMatches.length) { hideSuggestions(); return; }
+  currentMatches.slice(0, MAX_SUGGESTIONS).forEach((n, index) => {
+    const item = document.createElement("div");
+    item.className = "suggestion";
+    item.setAttribute("role", "option");
+    item.textContent = n.label;
+    const type = document.createElement("span");
+    type.className = "type";
+    type.textContent = TYPE_LABELS[n.type] || n.type;
+    item.appendChild(type);
+    item.addEventListener("mousedown", (event) => {
+      event.preventDefault();
+      selectSuggestion(index);
+    });
+    suggestionsBox.appendChild(item);
+  });
+  suggestionsBox.style.display = "block";
+}
+
 searchInput.addEventListener("input", () => {
   const query = searchInput.value.trim().toLowerCase();
   matchIndex = 0;
-  if (!query) { searchMatches = null; currentMatches = []; applyStyles(); return; }
-  currentMatches = nodes.filter(n => n.label.toLowerCase().includes(query));
+  if (!query) {
+    searchMatches = null;
+    currentMatches = [];
+    hideSuggestions();
+    applyStyles();
+    return;
+  }
+  currentMatches = rankMatches(query);
   searchMatches = new Set(currentMatches.map(n => n.id));
   applyStyles();
+  renderSuggestions();
   if (currentMatches.length) jumpTo(currentMatches[0]);
 });
 
@@ -283,16 +359,33 @@ searchInput.addEventListener("keydown", (event) => {
     searchInput.value = "";
     searchMatches = null;
     currentMatches = [];
+    hideSuggestions();
     applyStyles();
     return;
   }
+  if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+    if (suggestionsBox.style.display !== "block") return;
+    event.preventDefault();
+    const count = Math.min(currentMatches.length, MAX_SUGGESTIONS);
+    if (event.key === "ArrowDown") activeSuggestion = (activeSuggestion + 1) % count;
+    else activeSuggestion = activeSuggestion <= 0 ? count - 1 : activeSuggestion - 1;
+    updateActiveSuggestion();
+    return;
+  }
   if (event.key === "Enter" && currentMatches.length) {
-    matchIndex = (matchIndex + 1) % currentMatches.length;
-    const target = currentMatches[matchIndex];
-    jumpTo(target);
-    showDetails(target);
+    event.preventDefault();
+    if (suggestionsBox.style.display === "block") {
+      selectSuggestion(activeSuggestion >= 0 ? activeSuggestion : 0);
+    } else {
+      matchIndex = (matchIndex + 1) % currentMatches.length;
+      const target = currentMatches[matchIndex];
+      jumpTo(target);
+      showDetails(target);
+    }
   }
 });
+
+searchInput.addEventListener("blur", hideSuggestions);
 
 document.getElementById("stats").textContent =
   GRAPH.meta.detail_pages + " Sonderfertigkeiten · " + nodes.length + " Knoten · " + links.length + " Abhängigkeiten · Quelle: DSA Regel-Wiki";

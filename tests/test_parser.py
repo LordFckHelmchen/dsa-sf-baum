@@ -211,3 +211,52 @@ def test_matching_style_table_adds_enables_edges_without_duplicates(tmp_path, mo
     assert any(edge["label"] == "Missing-Stil" and edge["target"] == "sf:extended" for edge in enables)
     review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
     assert "Matching style not in crawled pages" in review
+
+
+def test_graph_edges_use_canonical_order(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Alpha", "title": "Alpha", "prereq": "Beta"},
+            {"name": "Beta", "title": "Beta"},
+            {"name": "Zulu", "title": "Zulu", "prereq": "Alpha"},
+        ],
+    )
+
+    keys = [
+        (
+            edge["source"],
+            edge["target"],
+            edge["kind"],
+            edge["mode"],
+            edge.get("label", ""),
+            bool(edge.get("implicit")),
+        )
+        for edge in graph["edges"]
+    ]
+    assert keys == sorted(keys)
+
+
+def test_matching_style_paragraph_adds_enables_edges(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "StyleA", "title": "Test-Stil", "prereq": "keine"},
+            {
+                "name": "Extended",
+                "title": "Extended",
+                "prereq": "KK 13",
+                "fields": (
+                    '<p><strong>Passende Kampfstile:</strong> '
+                    '<a href="StyleA.html">Test-Stil</a></p>'
+                ),
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["kind"] == "enables")
+    assert edge["source"] == "sf:test-stil"
+    assert edge["target"] == "sf:extended"
+    assert edge["label"] == "Test-Stil"

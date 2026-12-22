@@ -119,6 +119,13 @@ def extract_matching_styles(page_html: str) -> str | None:
         page_html,
         re.DOTALL | re.IGNORECASE,
     )
+    if match:
+        return match.group(1)
+    match = re.search(
+        r"<strong>\s*Passende Kampfstile\s*:\s*</strong>(.*?)</p>",
+        page_html,
+        re.DOTALL | re.IGNORECASE,
+    )
     return match.group(1) if match else None
 
 
@@ -166,7 +173,7 @@ def main() -> None:
     # first pass: build the index of all known special abilities
     sf_index: dict[str, dict] = {}
     url_to_slug: dict[str, str] = {}
-    for url, entry in detail_pages.items():
+    for url, entry in sorted(detail_pages.items()):
         page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
         title = page_title(page_html, entry, url)
         base, stages = parse_title(title)
@@ -346,7 +353,7 @@ def main() -> None:
         if enables_html:
             _, enables_links = html_to_text(enables_html)
             source_ids = [f"sf:{slug}:{number}" for number in stages] if stages else [f"sf:{slug}"]
-            for anchor_text, target_url in enables_links.items():
+            for anchor_text, target_url in sorted(enables_links.items()):
                 label = anchor_text.replace("++", "").strip()
                 target_slug = url_to_slug.get(target_url)
                 if not target_slug:
@@ -389,7 +396,7 @@ def main() -> None:
                         add_node(target_id, f"{base} {int_to_roman(number)}", "sf", url=url)
                     else:
                         add_node(target_id, base, "sf", url=url)
-            for anchor_text, style_url in matching_style_links.items():
+            for anchor_text, style_url in sorted(matching_style_links.items()):
                 style_slug = url_to_slug.get(style_url)
                 if not style_slug:
                     path = urllib.parse.urlparse(style_url).path.strip("/")
@@ -458,7 +465,17 @@ def main() -> None:
                 f"'{nodes[source]['label']}' -> {nodes[edge['target']]['label']}"
             )
         kept_edges.append(edge)
-    edges = kept_edges
+    edges = sorted(
+        kept_edges,
+        key=lambda edge: (
+            edge["source"],
+            edge["target"],
+            edge["kind"],
+            edge["mode"],
+            edge.get("label", ""),
+            bool(edge.get("implicit")),
+        ),
+    )
 
     connected = {e["source"] for e in edges} | {e["target"] for e in edges}
     nodes = {
@@ -480,7 +497,7 @@ def main() -> None:
     GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
 
     lines = ["# Review list", "", "Items not processed automatically:", ""]
-    lines += [f"- {item}" for item in dict.fromkeys(review)] or ["- None"]
+    lines += [f"- {item}" for item in sorted(dict.fromkeys(review))] or ["- None"]
     REVIEW_OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print(f"Graph: {len(nodes)} nodes, {len(edges)} edges from {len(detail_pages)} detail pages")
     print(f"Review list: {len(review)} items -> {REVIEW_OUT}")

@@ -127,6 +127,14 @@ def normalize_link(page_url: str, href: str, base_href: str | None) -> str | Non
     return urllib.parse.urlunparse(("https", parsed.netloc, parsed.path, "", "", ""))
 
 
+def canonicalize_outputs(
+    manifest: dict[str, dict], unknown: dict[str, list[str]]
+) -> tuple[dict[str, dict], dict[str, list[str]]]:
+    ordered_manifest = {url: manifest[url] for url in sorted(manifest)}
+    ordered_unknown = {url: sorted(unknown[url]) for url in sorted(unknown)}
+    return ordered_manifest, ordered_unknown
+
+
 def main() -> None:
     RAW_DIR.mkdir(parents=True, exist_ok=True)
     manifest: dict[str, dict] = {}
@@ -148,8 +156,9 @@ def main() -> None:
 
     def save() -> None:
         MANIFEST.parent.mkdir(parents=True, exist_ok=True)
-        MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-        UNCLASSIFIED.write_text(json.dumps(unknown, ensure_ascii=False, indent=1), encoding="utf-8")
+        ordered_manifest, ordered_unknown = canonicalize_outputs(manifest, unknown)
+        MANIFEST.write_text(json.dumps(ordered_manifest, ensure_ascii=False, indent=1), encoding="utf-8")
+        UNCLASSIFIED.write_text(json.dumps(ordered_unknown, ensure_ascii=False, indent=1), encoding="utf-8")
 
     def has_raw(url: str) -> bool:
         entry = manifest.get(url)

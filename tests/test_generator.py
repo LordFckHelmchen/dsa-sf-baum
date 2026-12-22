@@ -99,3 +99,11 @@ def test_label_aware_layout_and_decluttering(tmp_path, monkeypatch):
     assert 'let layoutMode = "hierarchical";' in html
     assert "setLayout(layoutMode);" in html
     assert '<button id="layout-toggle">Layout: Hierarchisch</button>' in html
+
+
+def test_hierarchical_layout_shows_only_selected_and_hover_labels(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert 'container.classed("labels-collapsed", layoutMode === "hierarchical" || event.transform.k < 1);' in html
+    assert 'container.classed("labels-collapsed", mode === "hierarchical" || d3.zoomTransform(svg.node()).k < 1);' in html
+    assert ".labels-collapsed .label.highlighted" not in html

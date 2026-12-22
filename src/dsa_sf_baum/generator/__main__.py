@@ -60,7 +60,6 @@ TEMPLATE = r"""<!DOCTYPE html>
   .label { font-size: 10px; fill: #c7ced6; pointer-events: none; text-anchor: middle; }
   .labels-collapsed .label { visibility: hidden; }
   .labels-collapsed .label.selected,
-  .labels-collapsed .label.highlighted,
   .labels-collapsed .label.hovered { visibility: visible; opacity: 1; }
   #fallback { padding: 16px; font-size: 13px; }
   #fallback li { margin-bottom: 4px; }
@@ -116,9 +115,10 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
+let layoutMode = "hierarchical";
 const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => {
   container.attr("transform", event.transform);
-  container.classed("labels-collapsed", event.transform.k < 1);
+  container.classed("labels-collapsed", layoutMode === "hierarchical" || event.transform.k < 1);
 });
 svg.call(zoom);
 
@@ -168,8 +168,7 @@ function applyStyles() {
   const dimNode = n => (rel && !rel.has(n.id)) || (searchMatches && !searchMatches.has(n.id));
   node.classed("dim", dimNode).classed("selected", n => n.id === selectedId);
   label.classed("dim", dimNode)
-       .classed("selected", n => n.id === selectedId)
-       .classed("highlighted", n => rel && rel.has(n.id));
+       .classed("selected", n => n.id === selectedId);
   const dimEdge = l => rel && l.source.id !== selectedId && l.target.id !== selectedId;
   link.classed("dim", dimEdge)
       .classed("hl", l => rel && (l.source.id === selectedId || l.target.id === selectedId))
@@ -256,10 +255,9 @@ function applyHierarchical() {
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
 }
 
-let layoutMode = "hierarchical";
-
 function setLayout(mode) {
   layoutMode = mode;
+  container.classed("labels-collapsed", mode === "hierarchical" || d3.zoomTransform(svg.node()).k < 1);
   document.getElementById("layout-toggle").textContent =
     "Layout: " + (mode === "force" ? "Force" : "Hierarchisch");
   if (mode === "hierarchical") {

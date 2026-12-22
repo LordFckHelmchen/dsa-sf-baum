@@ -1,0 +1,69 @@
+name: Weekly data update
+
+on:
+  schedule:
+    - cron: "0 3 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: weekly-data-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: astral-sh/setup-uv@v5
+      - name: Install project and test dependencies
+        run: uv sync
+      - name: Save current data
+        run: |
+          mkdir -p /tmp/previous
+          cp data/pages.json data/sf_graph.json /tmp/previous/
+      - name: Crawl rule wiki
+        run: |
+          rm -rf data/raw data/pages.json data/unclassified.json
+          uv run python -m dsa_sf_baum.crawler
+      - name: Parse and generate graph
+        run: |
+          uv run python -m dsa_sf_baum.parser
+          uv run python -m dsa_sf_baum.generator
+      - name: Run tests
+        run: uv run pytest -q
+      - name: Generate update report
+        run: |
+          uv run python -m dsa_sf_baum.update_report \
+            --old-graph /tmp/previous/sf_graph.json \
+            --new-graph data/sf_graph.json \
+            --old-manifest /tmp/previous/pages.json \
+            --new-manifest data/pages.json \
+            --review-list data/review_list.md \
+            --output UPDATE_REPORT.md
+      - name: Publish report to step summary
+        run: cat UPDATE_REPORT.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Create update pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/; then
+            echo "No tracked data changes."
+            exit 0
+          fi
+          branch="update/$(date -u +%F)-${GITHUB_RUN_ID}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add -- data UPDATE_REPORT.md
+          git commit -m "chore: weekly data update $(date -u +%F)"
+          git push -u origin "$branch"
+          gh pr create \
+            --title "chore: weekly data update $(date -u +%F)" \
+            --body-file UPDATE_REPORT.md \
+            --head "$branch"

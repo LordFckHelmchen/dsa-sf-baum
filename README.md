@@ -50,6 +50,14 @@ Run the unit and integration tests with:
 uv run pytest
 ```
 
+## Weekly data update
+
+The `weekly-update` workflow (`.github/workflows/weekly-update.yml`) crawls the rule wiki every Sunday at 03:00 UTC and on demand via `workflow_dispatch`. It replays the crawler, parser and generator from a clean `data/raw/`, runs the test suite and writes `UPDATE_REPORT.md` with the changes (added/removed/changed detail pages, nodes and edges). The report is shown in the workflow run summary.
+
+If the tracked files under `data/` changed, the workflow commits them together with the report on a branch `update/<date>-<run id>` and opens a pull request. Merging that PR updates the database and triggers the Pages deployment. Without data changes no PR is opened.
+
+The report also contains **source consistency checks** (`src/dsa_sf_baum/consistency.py`): parser conflicts from `data/review_list.md` (ambiguous or unparseable references) and references to rule wiki pages that were never crawled (missing matching fighting styles, extended ability targets, external graph nodes without a manifest entry). This makes it possible to report inconsistencies directly to Ulisses.
+
 ## Output
 
 - `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)

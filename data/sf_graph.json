@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 386,
-  "edges": 871
+  "nodes": 387,
+  "edges": 873
  },
  "nodes": [
   {
@@ -2710,6 +2710,13 @@
    "external": true
   },
   {
+   "id": "sfext:https-dsa-ulisses-regelwiki-de-tsf-weg-des-offiziers-html",
+   "label": "Weg des Offiziers",
+   "type": "external",
+   "external": true,
+   "url": "https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html"
+  },
+  {
    "id": "sfext:in-13-stufe-ii-in-15",
    "label": "IN 13; Stufe II; IN 15",
    "type": "external",
@@ -4551,6 +4558,13 @@
    "kind": "enables",
    "mode": "and",
    "label": "Söldner-Stil"
+  },
+  {
+   "source": "sfext:https-dsa-ulisses-regelwiki-de-tsf-weg-des-offiziers-html",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Weg des Offiziers"
   },
   {
    "source": "sf:achazschleicher-stil",
@@ -9003,6 +9017,13 @@
    "kind": "enables",
    "mode": "and",
    "label": "Tierkrieger-Stil (Eule, Feuermolch, Gebirgsbock, Rabe oder Wolf)"
+  },
+  {
+   "source": "sfext:https-dsa-ulisses-regelwiki-de-tsf-weg-des-offiziers-html",
+   "target": "sf:taktische-befehle",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Weg des Offiziers"
   }
  ]
 }

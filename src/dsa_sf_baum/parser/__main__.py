@@ -398,22 +398,25 @@ def main() -> None:
                         style_slug = url_to_slug.get(BASE + first_segment + ".html")
                 if not style_slug:
                     review.append(f"Matching style not in crawled pages: '{anchor_text}' ({style_url})")
-                    continue
-                style_stages = sf_index[style_slug]["stages"]
-                style_base = sf_index[style_slug]["base"]
-                if len(style_stages) > 1:
-                    style_id = f"sf:{style_slug}"
+                    style_id = f"sfext:{slugify(style_url)}"
                     if style_id not in nodes:
-                        add_node(style_id, style_base, "sf", url=style_url)
-                    review.append(f"Ambiguous matching style reference without stage: '{anchor_text}' on {title}")
-                elif style_stages:
-                    style_id = f"sf:{style_slug}:{style_stages[0]}"
-                    if style_id not in nodes:
-                        add_node(style_id, f"{style_base} {int_to_roman(style_stages[0])}", "sf", url=style_url)
+                        add_node(style_id, anchor_text, "external", external=True, url=style_url)
                 else:
-                    style_id = f"sf:{style_slug}"
-                    if style_id not in nodes:
-                        add_node(style_id, style_base, "sf", url=style_url)
+                    style_stages = sf_index[style_slug]["stages"]
+                    style_base = sf_index[style_slug]["base"]
+                    if len(style_stages) > 1:
+                        style_id = f"sf:{style_slug}"
+                        if style_id not in nodes:
+                            add_node(style_id, style_base, "sf", url=style_url)
+                        review.append(f"Ambiguous matching style reference without stage: '{anchor_text}' on {title}")
+                    elif style_stages:
+                        style_id = f"sf:{style_slug}:{style_stages[0]}"
+                        if style_id not in nodes:
+                            add_node(style_id, f"{style_base} {int_to_roman(style_stages[0])}", "sf", url=style_url)
+                    else:
+                        style_id = f"sf:{style_slug}"
+                        if style_id not in nodes:
+                            add_node(style_id, style_base, "sf", url=style_url)
                 for target_id in target_ids:
                     edges.append({"source": style_id, "target": target_id,
                                   "kind": "enables", "mode": "and", "label": anchor_text})

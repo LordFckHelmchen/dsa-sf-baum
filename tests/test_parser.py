@@ -208,5 +208,6 @@ def test_matching_style_table_adds_enables_edges_without_duplicates(tmp_path, mo
     enables = [edge for edge in graph["edges"] if edge["kind"] == "enables"]
     assert len([edge for edge in enables if edge["source"] == "sf:test-stil" and edge["target"] == "sf:extended"]) == 1
     assert len([edge for edge in enables if edge["source"] == "sf:other-stil" and edge["target"] == "sf:extended"]) == 1
+    assert any(edge["label"] == "Missing-Stil" and edge["target"] == "sf:extended" for edge in enables)
     review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
     assert "Matching style not in crawled pages" in review

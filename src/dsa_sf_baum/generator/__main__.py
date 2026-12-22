@@ -280,6 +280,11 @@ function prerequisitesOf(id) {
     from: l.source.label, kind: l.kind, mode: l.mode, implicit: !!l.implicit
   }));
 }
+function isMatchingStylePrerequisite(p) {
+  const label = p.from.toLowerCase();
+  return (label.includes("kampfstil") || label.includes("kampf-")) &&
+         (label.includes("passend") || label.includes("ein kampfstil"));
+}
 function showDetails(d) {
   const panel = document.getElementById("details");
   const body = document.getElementById("details-body");
@@ -288,9 +293,21 @@ function showDetails(d) {
   if (d.ap) html += "<p><strong>AP:</strong> " + d.ap + "</p>";
   if (d.techniques) html += "<p><strong>Kampftechniken:</strong> " + d.techniques + "</p>";
   const prereqs = prerequisitesOf(d.id);
-  if (prereqs.length) {
-    html += "<p><strong>Voraussetzungen:</strong></p><ul>" + prereqs.map(p =>
-      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + (p.kind === "enables" ? " (durch Kampfstil freigeschaltet)" : "") + "</li>").join("") + "</ul>";
+  const matchingStyles = prereqs.filter(p => p.kind === "enables").map(p => p.from);
+  const hasGenericMatchingStyle = prereqs.some(isMatchingStylePrerequisite);
+  const otherPrereqs = prereqs.filter(p => p.kind !== "enables" && !isMatchingStylePrerequisite(p));
+  if (otherPrereqs.length || matchingStyles.length || hasGenericMatchingStyle) {
+    html += "<p><strong>Voraussetzungen:</strong></p><ul>";
+    html += otherPrereqs.map(p =>
+      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("");
+    if (matchingStyles.length || hasGenericMatchingStyle) {
+      html += "<li>Passende Kampfstil-Sonderfertigkeit";
+      if (matchingStyles.length) {
+        html += "<ul>" + [...new Set(matchingStyles)].map(style => "<li>" + style + "</li>").join("") + "</ul>";
+      }
+      html += "</li>";
+    }
+    html += "</ul>";
   }
   const unlocked = links.filter(l => l.source.id === d.id && l.kind === "enables").map(l => l.target.label);
   if (unlocked.length) {

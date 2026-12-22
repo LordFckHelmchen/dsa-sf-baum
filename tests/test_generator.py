@@ -66,3 +66,13 @@ def test_generated_html_embeds_graph_and_fallback_list(tmp_path, monkeypatch):
     assert "Abhängigkeiten (Liste)" in html
     assert "Alpha" in html
     assert "GE ≥13" in html
+
+
+def test_deselecting_node_and_background_hide_details(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function hideDetails()" in html
+    assert "const deselecting = selectedId === d.id;" in html
+    assert "if (deselecting)" in html
+    assert 'svg.on("click", clearSelection);' in html
+    assert 'onclick="clearSelection()"' in html

@@ -101,7 +101,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     </marker>
   </defs>
 </svg>
-<div id="details"><span class="close" onclick="document.getElementById('details').style.display='none'">✕</span><div id="details-body"></div></div>
+<div id="details"><span class="close" onclick="clearSelection()">✕</span><div id="details-body"></div></div>
 <noscript><div id="fallback">__FALLBACK__</div></noscript>
 <script>__D3__</script>
 <script>
@@ -165,13 +165,28 @@ function applyStyles() {
       });
 }
 
+function hideDetails() {
+  document.getElementById("details").style.display = "none";
+}
+
+function clearSelection() {
+  selectedId = null;
+  applyStyles();
+  hideDetails();
+}
+
 node.on("click", (event, d) => {
   event.stopPropagation();
-  selectedId = selectedId === d.id ? null : d.id;
+  const deselecting = selectedId === d.id;
+  selectedId = deselecting ? null : d.id;
   applyStyles();
-  showDetails(d);
+  if (deselecting) {
+    hideDetails();
+  } else {
+    showDetails(d);
+  }
 });
-svg.on("click", () => { selectedId = null; applyStyles(); });
+svg.on("click", clearSelection);
 function updatePositions() {
   link.attr("x1", d => d.source.x).attr("y1", d => d.source.y)
       .each(function (l) {

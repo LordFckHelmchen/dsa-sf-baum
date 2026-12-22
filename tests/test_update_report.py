@@ -44,3 +44,11 @@ def test_build_report_no_changes():
     old_graph, _, old_manifest, _ = sample_inputs()
     report = build_report(old_graph, old_graph, old_manifest, old_manifest)
     assert "No data changes detected." in report
+
+
+def test_build_report_appends_consistency_section():
+    old_graph, _, old_manifest, _ = sample_inputs()
+    section = "## Source consistency checks\n\nNo consistency issues found.\n"
+    report = build_report(old_graph, old_graph, old_manifest, old_manifest, section)
+    assert "No data changes detected." in report
+    assert section.strip() in report

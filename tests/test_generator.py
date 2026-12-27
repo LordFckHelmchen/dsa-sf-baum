@@ -88,6 +88,17 @@ def test_search_result_selection_selects_graph_node(tmp_path, monkeypatch):
     assert "selectSearchResult(currentMatches[matchIndex]);" in html
 
 
+def test_search_suggestions_are_sorted_alphabetically(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    match = re.search(r"function rankMatches\(query\) \{(.*?)\n\}", html, re.DOTALL)
+    assert match is not None
+    rank_matches = match.group(1)
+    assert "a.label.localeCompare(b.label)" in rank_matches
+    assert "aLabel.length" not in rank_matches
+    assert "startsWith" not in rank_matches
+
+
 def test_label_aware_layout_and_decluttering(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 

@@ -333,15 +333,7 @@ function jumpTo(n) {
 
 function rankMatches(query) {
   return nodes.filter(n => n.label.toLowerCase().includes(query))
-    .sort((a, b) => {
-      const aLabel = a.label.toLowerCase();
-      const bLabel = b.label.toLowerCase();
-      const aStarts = aLabel.startsWith(query) ? 0 : 1;
-      const bStarts = bLabel.startsWith(query) ? 0 : 1;
-      if (aStarts !== bStarts) return aStarts - bStarts;
-      if (aLabel.length !== bLabel.length) return aLabel.length - bLabel.length;
-      return a.label.localeCompare(b.label);
-    });
+    .sort((a, b) => a.label.localeCompare(b.label));
 }
 
 function hideSuggestions() {

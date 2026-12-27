@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 387,
-  "edges": 873
+  "nodes": 382,
+  "edges": 879
  },
  "nodes": [
   {
@@ -238,11 +238,6 @@
    "url": "https://dsa.ulisses-regelwiki.de/EKS_Aufspie%C3%9Fen.html",
    "ap": "20 Abenteuerpunkte",
    "techniques": "Stangenwaffen"
-  },
-  {
-   "id": "sf:ausfall",
-   "label": "Ausfall",
-   "type": "sf"
   },
   {
    "id": "sf:ausfall:1",
@@ -850,11 +845,6 @@
    "techniques": "alle"
   },
   {
-   "id": "sf:finte",
-   "label": "Finte",
-   "type": "sf"
-  },
-  {
    "id": "sf:finte:1",
    "label": "Finte I",
    "type": "sf",
@@ -1233,11 +1223,6 @@
    "url": "https://dsa.ulisses-regelwiki.de/KSF_kampfstilKombination.html",
    "ap": "50 Abenteuerpunkte",
    "techniques": "je nach Kampfstil; die beiden Kampfstile lassen sich jeweils nur für die entsprechenden Kampftechniken nutzen"
-  },
-  {
-   "id": "sf:kernschuss",
-   "label": "Kernschuss",
-   "type": "sf"
   },
   {
    "id": "sf:kernschuss:1",
@@ -2024,7 +2009,7 @@
    "label": "Schwitzkasten",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schwitzkasten.html",
-   "ap": "10 AP",
+   "ap": "10 Abenteuerpunkte",
    "techniques": "Raufen"
   },
   {
@@ -2497,11 +2482,6 @@
    "techniques": "Schilde, Schwerter"
   },
   {
-   "id": "sf:wirbelangriff",
-   "label": "Wirbelangriff",
-   "type": "sf"
-  },
-  {
    "id": "sf:wirbelangriff:1",
    "label": "Wirbelangriff I",
    "type": "sf",
@@ -2554,7 +2534,7 @@
    "label": "Würgegriff",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html",
-   "ap": "5 AP",
+   "ap": "5 Abenteuerpunkte",
    "techniques": "Raufen"
   },
   {
@@ -2743,12 +2723,6 @@
   {
    "id": "sfext:provozieren",
    "label": "Provozieren",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:schnellladen-der-jeweiligen-kampftechnik",
-   "label": "Schnellladen (der jeweiligen Kampftechnik)",
    "type": "external",
    "external": true
   },
@@ -5106,18 +5080,25 @@
    "label": "Aufmerksamkeit"
   },
   {
-   "source": "sf:ausfall",
-   "target": "sf:machtvoller-ausfall",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Ausfall"
-  },
-  {
    "source": "sf:ausfall:1",
    "target": "sf:ausfall:2",
    "kind": "stage_chain",
    "mode": "and",
    "implicit": true
+  },
+  {
+   "source": "sf:ausfall:1",
+   "target": "sf:machtvoller-ausfall",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Ausfall I"
+  },
+  {
+   "source": "sf:ausfall:2",
+   "target": "sf:machtvoller-ausfall",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Ausfall II"
   },
   {
    "source": "sf:ayshara-stil",
@@ -5995,11 +5976,11 @@
    "label": "Frontalangriff"
   },
   {
-   "source": "sf:finte",
+   "source": "sf:finte:1",
    "target": "sf:antaeuschen",
    "kind": "sf",
    "mode": "and",
-   "label": "Finte I/II/III (je nach Antäuschen-Stufe)"
+   "label": "Finte I"
   },
   {
    "source": "sf:finte:1",
@@ -6024,6 +6005,13 @@
   },
   {
    "source": "sf:finte:2",
+   "target": "sf:antaeuschen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte II"
+  },
+  {
+   "source": "sf:finte:2",
    "target": "sf:ausfall:2",
    "kind": "sf",
    "mode": "and",
@@ -6035,6 +6023,13 @@
    "kind": "stage_chain",
    "mode": "and",
    "label": "Finte II"
+  },
+  {
+   "source": "sf:finte:3",
+   "target": "sf:antaeuschen",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte III"
   },
   {
    "source": "sf:formation",
@@ -6499,16 +6494,16 @@
    "label": "Kampfreflexe II"
   },
   {
-   "source": "sf:kernschuss",
-   "target": "sf:machtvoller-kernschuss",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Kernschuss"
-  },
-  {
    "source": "sf:kernschuss:1",
    "target": "sf:kernschuss:2",
    "kind": "stage_chain",
+   "mode": "and",
+   "label": "Kernschuss I"
+  },
+  {
+   "source": "sf:kernschuss:1",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
    "mode": "and",
    "label": "Kernschuss I"
   },
@@ -6518,6 +6513,20 @@
    "kind": "stage_chain",
    "mode": "and",
    "label": "Kernschuss II"
+  },
+  {
+   "source": "sf:kernschuss:2",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Kernschuss II"
+  },
+  {
+   "source": "sf:kernschuss:3",
+   "target": "sf:machtvoller-kernschuss",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Kernschuss III"
   },
   {
    "source": "sf:klingenfaenger",
@@ -7444,6 +7453,13 @@
    "label": "Schnellladen (Wurfwaffen)"
   },
   {
+   "source": "sf:schnellladen-kampftechnik",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Schnellladen (der jeweiligen Kampftechnik)"
+  },
+  {
    "source": "sf:schnellziehen",
    "target": "sf:versteckte-klinge",
    "kind": "sf",
@@ -8340,11 +8356,11 @@
    "label": "Winhall-Stil"
   },
   {
-   "source": "sf:wirbelangriff",
+   "source": "sf:wirbelangriff:1",
    "target": "sf:machtvoller-wirbelangriff",
    "kind": "sf",
    "mode": "and",
-   "label": "Wirbelangriff"
+   "label": "Wirbelangriff I"
   },
   {
    "source": "sf:wirbelangriff:1",
@@ -8352,6 +8368,13 @@
    "kind": "stage_chain",
    "mode": "and",
    "label": "Wirbelangriff I"
+  },
+  {
+   "source": "sf:wirbelangriff:2",
+   "target": "sf:machtvoller-wirbelangriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wirbelangriff II"
   },
   {
    "source": "sf:wuchtschlag:1",
@@ -8674,13 +8697,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Provozieren"
-  },
-  {
-   "source": "sfext:schnellladen-der-jeweiligen-kampftechnik",
-   "target": "sf:nachladespezialist-kampftechnik",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Schnellladen (der jeweiligen Kampftechnik)"
   },
   {
    "source": "sfext:spezies-achaz",

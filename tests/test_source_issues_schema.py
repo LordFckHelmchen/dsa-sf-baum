@@ -4,7 +4,7 @@ from pathlib import Path
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).parents[1]
-SCHEMA_PATH = ROOT / "schemas" / "source-issues.schema.json"
+SCHEMA_PATH = ROOT / "schemas" / "source_issues.schema.json"
 DATA_PATH = ROOT / "data" / "source_issues.json"
 
 

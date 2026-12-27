@@ -201,6 +201,27 @@ def test_enables_edge_resolves_articles_fallback(tmp_path, monkeypatch):
     assert edge["target"] == "sf:ziel"
 
 
+def test_non_specific_style_prerequisite_is_review_only(tmp_path, monkeypatch):
+    text = "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein"
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_kampfstilKombination",
+                "title": "Kampfstil-Kombination",
+                "prereq": text,
+            }
+        ],
+    )
+
+    assert not any(node["type"] == "external" for node in graph["nodes"])
+    assert graph["edges"] == []
+    review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
+    assert text in review
+    assert "Unparseable" in review
+
+
 def test_generic_placeholder_removed_when_enables_exists(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

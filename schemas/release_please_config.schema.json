@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Release Please configuration",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["packages"],
+  "properties": {
+    "packages": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "$ref": "#/$defs/package"
+      }
+    }
+  },
+  "$defs": {
+    "package": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": ["release-type"],
+      "properties": {
+        "release-type": {
+          "type": "string",
+          "enum": ["python"]
+        },
+        "package-name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "include-component-in-tag": {
+          "type": "boolean"
+        },
+        "changelog-path": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

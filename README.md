@@ -78,6 +78,14 @@ If the tracked files under `data/` changed, the workflow commits them together w
 
 The report also contains **source consistency checks** (`src/dsa_sf_baum/consistency.py`): parser conflicts from `data/review_list.md` (ambiguous or unparseable references) and references to rule wiki pages that were never crawled (missing matching fighting styles, extended ability targets, external graph nodes without a manifest entry). This makes it possible to report inconsistencies directly to Ulisses.
 
+## Releases
+
+Releases are managed by [Release Please](https://github.com/googleapis/release-please). The workflow in `.github/workflows/release-please.yml` opens a release pull request with the next version and changelog; merging that pull request creates the GitHub tag and release.
+
+Before the first run, create a fine-grained personal access token with **Contents**, **Pull requests**, and **Issues** set to **Read and write** for this repository, and add it as the Actions secret `RELEASE_PLEASE_TOKEN`. The token must not be committed.
+
+The initial manifest version is `0.1.0`, matching `pyproject.toml`. Release Please updates the project version and `CHANGELOG.md` in each release pull request. Because there are no previous release tags, the first release pull request considers the existing commit history; review its proposed version and changelog before merging.
+
 ## Note
 
 Not affiliated with Ulisses Spiele. All rule data © Ulisses Spiele GmbH, taken from the public DSA rule wiki. D3.js is licensed under the ISC license (see header in `vendor/d3.min.js`).

@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 381,
-  "edges": 879
+  "nodes": 379,
+  "edges": 881
  },
  "nodes": [
   {
@@ -2635,13 +2635,7 @@
   },
   {
    "id": "sfext:anfuehrer",
-   "label": "Anführer",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:anfuehrer-und-formation",
-   "label": "Sonderfertigkeit Anführer und Formation",
+   "label": "Sonderfertigkeit Anführer",
    "type": "external",
    "external": true
   },
@@ -2674,12 +2668,6 @@
   {
    "id": "sfext:ein-kampfstil-voraussetzungen-fuer-den-zweiten-kampfstil-muessen-erfuellt-sein",
    "label": "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:ge-13-und-kk-13",
-   "label": "GE 13 und KK 13",
    "type": "external",
    "external": true
   },
@@ -3333,6 +3321,13 @@
   {
    "source": "attr:GE:13",
    "target": "sf:marwan-sahib-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 13"
+  },
+  {
+   "source": "attr:GE:13",
+   "target": "sf:meister-der-improvisierten-waffen",
    "kind": "attribute",
    "mode": "and",
    "label": "GE 13"
@@ -4061,6 +4056,13 @@
   {
    "source": "attr:KK:13",
    "target": "sf:kettenkugelkampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK 13"
+  },
+  {
+   "source": "attr:KK:13",
+   "target": "sf:meister-der-improvisierten-waffen",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 13"
@@ -6052,6 +6054,13 @@
    "kind": "sf",
    "mode": "and",
    "label": "Finte III"
+  },
+  {
+   "source": "sf:formation",
+   "target": "sf:gefechtsformation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Formation"
   },
   {
    "source": "sf:formation",
@@ -8575,6 +8584,13 @@
   },
   {
    "source": "sfext:anfuehrer",
+   "target": "sf:gefechtsformation",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Sonderfertigkeit Anführer"
+  },
+  {
+   "source": "sfext:anfuehrer",
    "target": "sf:hornissenschwarm-stil",
    "kind": "sf",
    "mode": "and",
@@ -8593,13 +8609,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Anführer"
-  },
-  {
-   "source": "sfext:anfuehrer-und-formation",
-   "target": "sf:gefechtsformation",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Sonderfertigkeit Anführer und Formation"
   },
   {
    "source": "sfext:bindung-der-waffe",
@@ -8628,13 +8637,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein"
-  },
-  {
-   "source": "sfext:ge-13-und-kk-13",
-   "target": "sf:meister-der-improvisierten-waffen",
-   "kind": "sf",
-   "mode": "and",
-   "label": "GE 13 und KK 13"
   },
   {
    "source": "sfext:halbes-jahr-lang-regelmaessig-mit-kettenkugel-geuebt",

@@ -324,3 +324,57 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
         ("attr:KK:15", "or"),
     }
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
+
+
+def test_conjunctive_attributes_create_separate_edges(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [{"name": "Meister", "title": "Meister", "prereq": "GE 13 und KK 13"}],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:meister"]
+    assert {(edge["source"], edge["mode"]) for edge in edges} == {
+        ("attr:GE:13", "and"),
+        ("attr:KK:13", "and"),
+    }
+    assert not any(node["id"] == "sfext:ge-13-und-kk-13" for node in graph["nodes"])
+
+
+def test_conjunctive_sf_references_create_separate_edges(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Anführer", "title": "Anführer"},
+            {"name": "Formation", "title": "Formation"},
+            {
+                "name": "Gefechtsformation",
+                "title": "Gefechtsformation",
+                "prereq": (
+                    'Sonderfertigkeit <a href="Anführer.html">Anführer</a> und '
+                    '<a href="Formation.html">Formation</a>'
+                ),
+            },
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:gefechtsformation"]
+    assert {edge["source"] for edge in edges} == {"sf:anfuehrer", "sf:formation"}
+    assert not any(node["id"] == "sfext:anfuehrer-und-formation" for node in graph["nodes"])
+
+
+def test_ability_name_with_und_is_not_split(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Anführer_und_Formation", "title": "Anführer und Formation"},
+            {"name": "Source", "title": "Source", "prereq": "Anführer und Formation"},
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:source"]
+    assert len(edges) == 1
+    assert edges[0]["source"] == "sf:anfuehrer-und-formation"
+    assert not any(node["id"] == "sfext:formation" for node in graph["nodes"])

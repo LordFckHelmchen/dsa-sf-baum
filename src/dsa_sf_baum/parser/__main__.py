@@ -251,13 +251,13 @@ def main() -> None:
             key, value = attr.group(1), attr.group(2)
             node_id = f"attr:{key}:{value}"
             add_node(node_id, f"{key} ≥{value}", "attribute")
-            return [{"node": node_id, "kind": "attribute"}]
+            return [{"node": node_id, "kind": "attribute", "label": f"{key} {value}"}]
         skill = SKILL_RE.match(text)
         if skill and not re.fullmatch(r"(I|II|III)", skill.group(2)):
             name, value = skill.group(1).strip(), skill.group(2)
             node_id = f"skill:{slugify(name)}:{value}"
             add_node(node_id, f"{name} ≥{value}", "skill")
-            return [{"node": node_id, "kind": "skill"}]
+            return [{"node": node_id, "kind": "skill", "label": f"{name} {value}"}]
         if re.search(r"[A-Za-zÄÖÜäöü]", text):
             conditions = []
             for node_id, label, edge_kind in resolve_sf_reference(text, links, current_slug):
@@ -266,6 +266,31 @@ def main() -> None:
                 conditions.append({"node": node_id, "kind": edge_kind, "label": label})
             return conditions
         return None
+
+    def conjunctive_conditions(
+        raw: str, links: dict[str, str], current_slug: str
+    ) -> list[dict] | None:
+        if not re.search(r"\s+und\s+", raw, flags=re.IGNORECASE):
+            return None
+        parts = re.split(r"\s+und\s+", raw, flags=re.IGNORECASE)
+        for part in parts:
+            text = re.sub(
+                r"^(?:Sonderfertigkeit|SF)\s+", "", part.strip(), flags=re.IGNORECASE
+            ).strip()
+            normalized, _ = apply_rules(text, scope="condition_text")
+            attr = ATTR_RE.match(normalized)
+            skill = SKILL_RE.match(normalized)
+            if attr or (skill and not re.fullmatch(r"(I|II|III)", skill.group(2))):
+                continue
+            match = SF_STAGE_RE.match(text)
+            base = match.group(1).strip() if match else text
+            anchor, _ = apply_rules(text, scope="link_resolution")
+            if not any(key in links for key in (part.strip(), text, base, anchor)):
+                return None
+        groups = [classify_condition(part, links, current_slug) or [] for part in parts]
+        if not all(groups):
+            return None
+        return [condition for group in groups for condition in group]
 
     # second pass: parse every detail page
     for url, entry in sorted(detail_pages.items()):
@@ -320,7 +345,11 @@ def main() -> None:
                 alternatives = re.split(r"\s+oder\s+|\s+/\s+|/(?=\s*SF\s+)", part, flags=re.IGNORECASE)
                 for alt_index, alternative in enumerate(alternatives):
                     mode = "or" if alt_index > 0 else "and"
-                    conditions = classify_condition(alternative, links, slug)
+                    conditions = conjunctive_conditions(alternative, links, slug)
+                    if conditions is not None:
+                        mode = "and"
+                    else:
+                        conditions = classify_condition(alternative, links, slug)
                     if not conditions and re.search(r"\s+und\s+", alternative, re.IGNORECASE):
                         # try splitting conjunctive conditions that did not classify as a whole
                         for sub in re.split(r"\s+und\s+", alternative, flags=re.IGNORECASE):

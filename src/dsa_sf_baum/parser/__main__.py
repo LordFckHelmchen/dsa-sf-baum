@@ -227,8 +227,8 @@ def main() -> None:
 
         if slug is None:
             node_id = f"sfext:{slugify(base)}"
-            add_node(node_id, raw, "external", external=True)
-            return [(node_id, raw, "sf")]
+            add_node(node_id, text, "external", external=True)
+            return [(node_id, text, "sf")]
 
         base_label = sf_index[slug]["base"]
         edge_kind = "stage_chain" if slug == current_slug else "sf"

@@ -2635,7 +2635,7 @@
   },
   {
    "id": "sfext:anfuehrer",
-   "label": "Sonderfertigkeit Anführer",
+   "label": "Anführer",
    "type": "external",
    "external": true
   },
@@ -8587,7 +8587,7 @@
    "target": "sf:gefechtsformation",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Anführer"
+   "label": "Anführer"
   },
   {
    "source": "sfext:anfuehrer",

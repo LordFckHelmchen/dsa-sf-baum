@@ -364,6 +364,30 @@ def test_conjunctive_sf_references_create_separate_edges(tmp_path, monkeypatch):
     assert not any(node["id"] == "sfext:anfuehrer-und-formation" for node in graph["nodes"])
 
 
+@pytest.mark.parametrize("prefix", ["Sonderfertigkeit", "SF"])
+def test_external_conjunctive_sf_reference_omits_prefix_from_node_label(
+    tmp_path, monkeypatch, prefix
+):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Formation", "title": "Formation"},
+            {
+                "name": "Source",
+                "title": "Source",
+                "prereq": (
+                    f'{prefix} <a href="Missing.html">Anführer</a> und '
+                    '<a href="Formation.html">Formation</a>'
+                ),
+            },
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sfext:anfuehrer")
+    assert node["label"] == "Anführer"
+
+
 def test_ability_name_with_und_is_not_split(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

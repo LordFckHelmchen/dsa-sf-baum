@@ -82,9 +82,7 @@ The report also contains **source consistency checks** (`src/dsa_sf_baum/consist
 
 Releases are managed by [Release Please](https://github.com/googleapis/release-please). The workflow in `.github/workflows/release-please.yml` opens a release pull request with the next version and changelog; merging that pull request creates the GitHub tag and release.
 
-Before the first run, create a fine-grained personal access token with **Contents**, **Pull requests**, and **Issues** set to **Read and write** for this repository, and add it as the Actions secret `RELEASE_PLEASE_TOKEN`. The token must not be committed.
-
-The initial manifest version is `0.1.0`, matching `pyproject.toml`. Release Please updates the project version and `CHANGELOG.md` in each release pull request. Because there are no previous release tags, the first release pull request considers the existing commit history; review its proposed version and changelog before merging.
+Release Please updates the project version and `CHANGELOG.md` in each release pull request.
 
 ## Note
 

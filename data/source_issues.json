@@ -90,6 +90,16 @@
     "status": "open"
   },
   {
+    "id": "sefirasab-stil-truncated-label",
+    "rule_id": "normalize-sefirasab-matching-style-label",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html",
+    "field": "Passender Kampfstil",
+    "raw_text": "Sefirasab-Sti",
+    "description": "The wiki truncates the Sefirasab-Stil link text while linking to the canonical Sefirasab-Stil page.",
+    "status": "open"
+  },
+  {
     "id": "waffenwurf-kk15-spacing",
     "rule_id": "normalize-attribute-threshold-spacing",
     "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",

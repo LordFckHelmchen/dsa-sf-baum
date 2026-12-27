@@ -7612,7 +7612,7 @@
    "target": "sf:versteckte-klinge",
    "kind": "enables",
    "mode": "and",
-   "label": "Sefirasab-Sti"
+   "label": "Sefirasab-Stil"
   },
   {
    "source": "sf:sippenkrieger-stil",

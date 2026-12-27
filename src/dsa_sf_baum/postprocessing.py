@@ -59,6 +59,14 @@ _ADERSIN_LINK_RE = re.compile(
     r'<a\s+[^>]*href="[^"]*al-drakorhim-stil\.html"[^>]*>Alter Adersin-Stil</a>',
     re.IGNORECASE,
 )
+_SEFIRASAB_TRUNCATED_LABEL_RE = re.compile(
+    r'(<a\s+[^>]*href="[^"]*sefirasab-stil\.html"[^>]*>)Sefirasab-Sti(?=</a>)',
+    re.IGNORECASE,
+)
+
+
+def _normalize_sefirasab_matching_style_label(page_html: str) -> str:
+    return _SEFIRASAB_TRUNCATED_LABEL_RE.sub(r"\g<1>Sefirasab-Stil", page_html)
 
 
 def _normalize_adersin_matching_style_link(page_html: str) -> str:
@@ -118,6 +126,12 @@ RULES = [
         id="normalize-adersin-matching-style-link",
         description="Correct the Alter Adersin-Stil link target when the wiki pairs its label with the Al’Drakorhim-Stil URL.",
         transform=_normalize_adersin_matching_style_link,
+        scope="matching_style_field",
+    ),
+    Rule(
+        id="normalize-sefirasab-matching-style-label",
+        description="Correct the truncated Sefirasab-Stil link text in the matching fighting style table.",
+        transform=_normalize_sefirasab_matching_style_label,
         scope="matching_style_field",
     ),
     Rule(

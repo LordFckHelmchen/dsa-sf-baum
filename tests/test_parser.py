@@ -327,6 +327,35 @@ def test_adersin_source_rule_corrects_matching_style_links(tmp_path, monkeypatch
     assert not any(edge["source"] == "sf:al-drakorhim-stil" for edge in enables)
 
 
+def test_sefirasab_source_rule_corrects_truncated_matching_style_label(tmp_path, monkeypatch):
+    table = (
+        '<table><tr><td><strong>Passender Kampfstil: </strong></td>'
+        '<td><a href="SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil.html">Sefirasab-Sti</a></td></tr></table>'
+    )
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil",
+                "title": "Sefirasab-Stil",
+                "prereq": "keine",
+            },
+            {
+                "name": "ESF_Versteckte_Klinge",
+                "title": "Versteckte Klinge",
+                "prereq": "keine",
+                "fields": table,
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["kind"] == "enables")
+    assert edge["source"] == "sf:sefirasab-stil"
+    assert edge["target"] == "sf:versteckte-klinge"
+    assert edge["label"] == "Sefirasab-Stil"
+
+
 def test_matching_style_label_decodes_html_entities(tmp_path, monkeypatch):
     table = (
         '<table><tr><td><strong>Passender Kampfstil: </strong></td>'

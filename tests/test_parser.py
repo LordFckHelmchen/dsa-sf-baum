@@ -395,6 +395,59 @@ def test_external_conjunctive_sf_reference_omits_prefix_from_node_label(
     assert edge["label"] == "Anführer"
 
 
+@pytest.mark.parametrize(
+    ("anchor_text", "expected_label"),
+    [
+        ("Ungeheuer-Taktik (gleiche Spezies)", "Ungeheuer-Taktik (gleiche Spezies)"),
+        ("Ungeheuer-Taktik", "Ungeheuer-Taktik"),
+    ],
+)
+def test_sf_reference_label_preserves_source_qualifier(
+    tmp_path, monkeypatch, anchor_text, expected_label
+):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Ungeheuer_Taktik", "title": "Ungeheuer-Taktik (einzelne Spezies)"},
+            {
+                "name": "Ungeheuer_Schlaechter",
+                "title": "Ungeheuer-Schlächter (einzelne Spezies)",
+                "prereq": f'SF <a href="KSF_Ungeheuer_Taktik.html">{anchor_text}</a>',
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["target"] == "sf:ungeheuer-schlaechter-einzelne-spezies")
+    assert edge["label"] == expected_label
+
+
+def test_reference_label_preserves_weapon_technique_qualifier(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Schnellladen", "title": "Schnellladen (Kampftechnik)"},
+            {
+                "name": "Eisenhagel",
+                "title": "Eisenhagel I-II",
+                "prereq": (
+                    'Stufe I: FF 15, <a href="KSF_Schnellladen.html">'
+                    'Schnellladen (Wurfwaffen)</a>'
+                ),
+            },
+        ],
+    )
+
+    edge = next(
+        edge
+        for edge in graph["edges"]
+        if edge["source"] == "sf:schnellladen-kampftechnik"
+        and edge["target"] == "sf:eisenhagel:1"
+    )
+    assert edge["label"] == "Schnellladen (Wurfwaffen)"
+
+
 def test_single_external_sf_reference_uses_canonical_edge_label(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

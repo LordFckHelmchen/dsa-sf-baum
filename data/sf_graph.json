@@ -7075,7 +7075,7 @@
    "target": "sf:drehwurf",
    "kind": "sf",
    "mode": "and",
-   "label": "Präziser Schuss/Wurf I"
+   "label": "Präzisen Schuss/Wurf I"
   },
   {
    "source": "sf:praeziser-schuss-wurf:1",
@@ -7481,14 +7481,14 @@
    "target": "sf:eisenhagel:1",
    "kind": "sf",
    "mode": "and",
-   "label": "Schnellladen (Kampftechnik)"
+   "label": "Schnellladen (Wurfwaffen)"
   },
   {
    "source": "sf:schnellladen-kampftechnik",
    "target": "sf:nachladespezialist-kampftechnik",
    "kind": "sf",
    "mode": "and",
-   "label": "Schnellladen (Kampftechnik)"
+   "label": "Schnellladen (der jeweiligen Kampftechnik)"
   },
   {
    "source": "sf:schnellziehen",
@@ -8237,14 +8237,14 @@
    "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
    "kind": "sf",
    "mode": "and",
-   "label": "Ungeheuer-Taktik (einzelne Spezies)"
+   "label": "Ungeheuer-Taktik"
   },
   {
    "source": "sf:ungeheuer-taktik-einzelne-spezies",
    "target": "sf:ungeheuer-schlaechter-einzelne-spezies",
    "kind": "sf",
    "mode": "and",
-   "label": "Ungeheuer-Taktik (einzelne Spezies)"
+   "label": "Ungeheuer-Taktik (gleiche Spezies)"
   },
   {
    "source": "sf:unterlaufen:1",

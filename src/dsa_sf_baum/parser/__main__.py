@@ -260,10 +260,18 @@ def main() -> None:
             return [{"node": node_id, "kind": "skill", "label": f"{name} {value}"}]
         if re.search(r"[A-Za-zÄÖÜäöü]", text):
             conditions = []
-            for node_id, label, edge_kind in resolve_sf_reference(text, links, current_slug):
+            resolved = resolve_sf_reference(text, links, current_slug)
+            source_label = re.sub(
+                r"^(?:Sonderfertigkeit|SF)\s+", "", text, flags=re.IGNORECASE
+            ).strip()
+            for node_id, label, edge_kind in resolved:
                 node_type = "external" if node_id.startswith("sfext:") else "sf"
                 add_node(node_id, label, node_type)
-                conditions.append({"node": node_id, "kind": edge_kind, "label": label})
+                conditions.append({
+                    "node": node_id,
+                    "kind": edge_kind,
+                    "label": source_label if len(resolved) == 1 else label,
+                })
             return conditions
         return None
 

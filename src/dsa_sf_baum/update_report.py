@@ -5,12 +5,14 @@ import json
 from pathlib import Path
 
 from dsa_sf_baum.consistency import build_consistency_section
+from dsa_sf_baum.postprocessing import build_rule_report
 
 
-def _with_consistency(report: str, consistency_section: str) -> str:
-    if not consistency_section:
-        return report
-    return report.rstrip() + "\n\n" + consistency_section
+def _with_sections(report: str, *sections: str) -> str:
+    for section in sections:
+        if section:
+            report = report.rstrip() + "\n\n" + section
+    return report
 
 
 def _nodes_by_id(graph: dict) -> dict[str, dict]:
@@ -33,6 +35,7 @@ def build_report(
     old_manifest: dict,
     new_manifest: dict,
     consistency_section: str = "",
+    postprocessing_section: str = "",
 ) -> str:
     old_nodes = _nodes_by_id(old_graph)
     new_nodes = _nodes_by_id(new_graph)
@@ -58,7 +61,11 @@ def build_report(
         + len(added_pages) + len(removed_pages) + len(changed_pages)
     )
     if total_changes == 0:
-        return _with_consistency("# Weekly data update\n\nNo data changes detected.\n", consistency_section)
+        return _with_sections(
+            "# Weekly data update\n\nNo data changes detected.\n",
+            consistency_section,
+            postprocessing_section,
+        )
 
     lines = [
         "# Weekly data update",
@@ -87,7 +94,11 @@ def build_report(
     section("Removed nodes", [f"- {old_nodes[node_id].get('label', node_id)} (`{node_id}`)" for node_id in removed_node_ids])
     section("Added edges", [f"- {_edge_label(new_edges[key], new_nodes)}" for key in added_edge_keys])
     section("Removed edges", [f"- {_edge_label(old_edges[key], old_nodes)}" for key in removed_edge_keys])
-    return _with_consistency("\n".join(lines).rstrip() + "\n", consistency_section)
+    return _with_sections(
+        "\n".join(lines).rstrip() + "\n",
+        consistency_section,
+        postprocessing_section,
+    )
 
 
 def main() -> None:
@@ -98,6 +109,7 @@ def main() -> None:
     parser.add_argument("--new-manifest", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     parser.add_argument("--review-list", type=Path)
+    parser.add_argument("--source-issues", type=Path)
     args = parser.parse_args()
 
     old_graph = json.loads(args.old_graph.read_text(encoding="utf-8"))
@@ -109,7 +121,20 @@ def main() -> None:
         consistency_section = build_consistency_section(
             new_graph, new_manifest, args.review_list.read_text(encoding="utf-8")
         )
-    report = build_report(old_graph, new_graph, old_manifest, new_manifest, consistency_section)
+    source_issues = (
+        json.loads(args.source_issues.read_text(encoding="utf-8"))
+        if args.source_issues
+        else []
+    )
+    postprocessing_section = build_rule_report(source_issues=source_issues)
+    report = build_report(
+        old_graph,
+        new_graph,
+        old_manifest,
+        new_manifest,
+        consistency_section,
+        postprocessing_section,
+    )
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(report, encoding="utf-8")
     print(report)

@@ -52,3 +52,16 @@ def test_build_report_appends_consistency_section():
     report = build_report(old_graph, old_graph, old_manifest, old_manifest, section)
     assert "No data changes detected." in report
     assert section.strip() in report
+
+
+def test_build_report_appends_postprocessing_section():
+    old_graph, _, old_manifest, _ = sample_inputs()
+    section = "## Post-processing rules\n\n- Active rules: 1\n"
+    report = build_report(
+        old_graph,
+        old_graph,
+        old_manifest,
+        old_manifest,
+        postprocessing_section=section,
+    )
+    assert section.strip() in report

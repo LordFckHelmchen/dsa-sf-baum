@@ -16,6 +16,7 @@ import urllib.parse
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
+from dsa_sf_baum.postprocessing import apply_rules
 
 BASE = "https://dsa.ulisses-regelwiki.de/"
 ROOT = find_root()
@@ -28,7 +29,7 @@ ANCHOR_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>(.*?)</a>', re.DOTALL | r
 HEADING_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
 STAGE_RE = re.compile(r"Stufe\s+([IVX]+)\s*:", re.IGNORECASE)
 TITLE_STAGE_RE = re.compile(r"^(.*?)\s+(I{1,3})(?:-(I{1,3}))?$")
-ATTR_RE = re.compile(r"^([A-Z]{2})\s*(\d{1,2})$")
+ATTR_RE = re.compile(r"^([A-Z]{2})\s+(\d{1,2})$")
 SKILL_RE = re.compile(r"^([A-Za-zÄÖÜäöü][A-Za-zÄÖÜäöü\s/-]*?)\s+(\d{1,2})$")
 SF_STAGE_RE = re.compile(r"^(.*?)(?:\s+(I{1,3}))?$")
 ROMAN = {"I": 1, "V": 5, "X": 10, "L": 50}
@@ -246,6 +247,7 @@ def main() -> None:
 
     def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> list[dict] | None:
         text = raw.strip().rstrip(".;").strip()
+        text, _ = apply_rules(text)
         if not text:
             return None
         attr = ATTR_RE.match(text)

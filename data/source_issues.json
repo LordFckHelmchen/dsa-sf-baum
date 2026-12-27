@@ -1,0 +1,38 @@
+[
+  {
+    "id": "windmuehle-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html",
+    "field": "Voraussetzungen",
+    "raw_text": "GE 15 oder KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open"
+  },
+  {
+    "id": "waffenwurf-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open"
+  },
+  {
+    "id": "wuchtiger-wurf-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open"
+  },
+  {
+    "id": "zertruemmern-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open"
+  }
+]

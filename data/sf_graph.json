@@ -2,7 +2,7 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 377,
+  "nodes": 378,
   "edges": 881
  },
  "nodes": [
@@ -74,6 +74,11 @@
   {
    "id": "attr:KL:12",
    "label": "KL ≥12",
+   "type": "attribute"
+  },
+  {
+   "id": "attr:KO:13",
+   "label": "KO ≥13",
    "type": "attribute"
   },
   {
@@ -330,6 +335,14 @@
   {
    "id": "sf:belastungsgewoehnung:1",
    "label": "Belastungsgewöhnung I",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html",
+   "ap": "Stufe I/II: 20/35 Abenteuerpunkte",
+   "techniques": "alle"
+  },
+  {
+   "id": "sf:belastungsgewoehnung:2",
+   "label": "Belastungsgewöhnung II",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html",
    "ap": "Stufe I/II: 20/35 Abenteuerpunkte",
@@ -2688,12 +2701,6 @@
    "url": "https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html"
   },
   {
-   "id": "sfext:ko-13-stufe",
-   "label": "KO 13; Stufe II",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:provozieren",
    "label": "Provozieren",
    "type": "external",
@@ -4423,6 +4430,13 @@
    "label": "KL 12"
   },
   {
+   "source": "attr:KO:13",
+   "target": "sf:belastungsgewoehnung:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO 13"
+  },
+  {
    "source": "attr:KO:14",
    "target": "sf:eiserner-widerstand",
    "kind": "attribute",
@@ -4431,7 +4445,7 @@
   },
   {
    "source": "attr:KO:15",
-   "target": "sf:belastungsgewoehnung:1",
+   "target": "sf:belastungsgewoehnung:2",
    "kind": "attribute",
    "mode": "and",
    "label": "KO 15"
@@ -5278,7 +5292,7 @@
   },
   {
    "source": "sf:belastungsgewoehnung:1",
-   "target": "sf:belastungsgewoehnung:1",
+   "target": "sf:belastungsgewoehnung:2",
    "kind": "stage_chain",
    "mode": "and",
    "label": "Belastungsgewöhnung I"
@@ -8670,13 +8684,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Weg des Offiziers"
-  },
-  {
-   "source": "sfext:ko-13-stufe",
-   "target": "sf:belastungsgewoehnung:1",
-   "kind": "sf",
-   "mode": "and",
-   "label": "KO 13; Stufe II"
   },
   {
    "source": "sfext:provozieren",

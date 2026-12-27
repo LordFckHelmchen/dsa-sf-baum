@@ -87,6 +87,31 @@ def test_praeziser_schuss_source_variant_uses_stage_chain(tmp_path, monkeypatch)
     assert not any(edge.get("implicit") for edge in graph["edges"])
 
 
+def test_belastungsgewoehnung_comma_stage_marker_uses_stage_chain(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_Belastungsgewoehnung",
+                "title": "Belastungsgewöhnung I-II",
+                "prereq": "Stufe I: KO 13; Stufe II, KO 15, Belastungsgewöhnung I",
+            }
+        ],
+    )
+
+    assert not any(node["id"] == "sfext:ko-13-stufe" for node in graph["nodes"])
+    assert {(edge["source"], edge["target"], edge["kind"]) for edge in graph["edges"]} == {
+        ("attr:KO:13", "sf:belastungsgewoehnung:1", "attribute"),
+        ("attr:KO:15", "sf:belastungsgewoehnung:2", "attribute"),
+        ("sf:belastungsgewoehnung:1", "sf:belastungsgewoehnung:2", "stage_chain"),
+    }
+    assert {
+        edge["label"] for edge in graph["edges"] if edge["kind"] == "stage_chain"
+    } == {"Belastungsgewöhnung I"}
+    assert not any(edge.get("implicit") for edge in graph["edges"])
+
+
 def test_sf_prefix_reference_resolves_to_stage_node(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

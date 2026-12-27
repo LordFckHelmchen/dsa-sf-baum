@@ -1,8 +1,8 @@
 # DSA SF-Baum
 
-**[Open the interactive graph on GitHub Pages](https://lordfckhelmchen.github.io/dsa-sf-baum/)**
-
 Dependency tree of the profane combat special abilities from the [DSA rule wiki](https://dsa.ulisses-regelwiki.de/) (Das Schwarze Auge, 5th edition).
+
+**[Open the interactive graph on GitHub Pages](https://lordfckhelmchen.github.io/dsa-sf-baum/)**
 
 The project crawls the official rule wiki pages, extracts the textual **prerequisites** of the special abilities, turns them into a structured graph and generates an interactive HTML visualization from it.
 

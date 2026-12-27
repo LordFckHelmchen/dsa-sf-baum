@@ -1,5 +1,6 @@
 """Rule-based normalization for known source data irregularities."""
 
+import html as html_lib
 import re
 from collections.abc import Callable, Iterable
 from dataclasses import dataclass
@@ -39,6 +40,19 @@ def _normalize_stage_marker_semicolon(text: str) -> str:
 
 def _normalize_stage_marker_comma(text: str) -> str:
     return re.sub(r"(\bStufe\s+[IVX]+)\s*,", r"\1:", text, flags=re.IGNORECASE)
+
+
+_HTML_TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.DOTALL | re.IGNORECASE)
+_HTML_TAG_RE = re.compile(r"<[^>]+>")
+
+
+def _extract_html_title_for_missing_heading(page_html: str) -> str:
+    match = _HTML_TITLE_RE.search(page_html)
+    if not match:
+        return page_html
+    title = html_lib.unescape(_HTML_TAG_RE.sub("", match.group(1))).strip()
+    title = re.sub(r"\s+-\s+DSA Regel-Wiki$", "", title, flags=re.IGNORECASE).strip()
+    return title or page_html
 
 
 _ADERSIN_LINK_RE = re.compile(
@@ -93,6 +107,12 @@ RULES = [
         description="Normalize linked references with a trailing parenthetical suffix for exact anchor lookup.",
         transform=_strip_trailing_parenthetical,
         scope="link_resolution",
+    ),
+    Rule(
+        id="extract-html-title-for-missing-heading",
+        description="Use the HTML title element when a detail page has no usable h1/h2 heading or manifest title.",
+        transform=_extract_html_title_for_missing_heading,
+        scope="page_title",
     ),
     Rule(
         id="normalize-adersin-matching-style-link",

@@ -135,6 +135,9 @@ def page_title(page_html: str, entry: dict, url: str) -> str:
             return html_lib.unescape(text)
     if entry.get("title"):
         return html_lib.unescape(entry["title"])
+    normalized, applied = apply_rules(page_html, scope="page_title")
+    if applied:
+        return normalized
     # fallback: derive the name from the URL file name (some pages have no heading)
     name = urllib.parse.unquote(urllib.parse.urlparse(url).path.rsplit("/", 1)[-1])
     name = re.sub(r"\.html$", "", name)

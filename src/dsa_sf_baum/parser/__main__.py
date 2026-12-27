@@ -251,7 +251,8 @@ def main() -> None:
             and re.search(r"\bKampfstil\b", text, flags=re.IGNORECASE)
             and re.search(r"\bVoraussetzungen\b", text, flags=re.IGNORECASE)
         ):
-            return None
+            review.append(f"Non-specific style prerequisite normalized: '{raw}'")
+            text = "passende Kampfstilsonderfertigkeit"
         attr = ATTR_RE.match(text)
         if attr:
             key, value = attr.group(1), attr.group(2)

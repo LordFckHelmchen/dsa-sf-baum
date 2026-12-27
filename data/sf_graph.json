@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 377,
-  "edges": 880
+  "nodes": 378,
+  "edges": 881
  },
  "nodes": [
   {
@@ -2693,6 +2693,12 @@
    "type": "external",
    "external": true,
    "url": "https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html"
+  },
+  {
+   "id": "sfext:passende-kampfstilsonderfertigkeit",
+   "label": "passende Kampfstilsonderfertigkeit",
+   "type": "external",
+   "external": true
   },
   {
    "id": "sfext:provozieren",
@@ -8671,6 +8677,13 @@
    "kind": "enables",
    "mode": "and",
    "label": "Weg des Offiziers"
+  },
+  {
+   "source": "sfext:passende-kampfstilsonderfertigkeit",
+   "target": "sf:kampfstil-kombination",
+   "kind": "sf",
+   "mode": "and",
+   "label": "passende Kampfstilsonderfertigkeit"
   },
   {
    "source": "sfext:provozieren",

@@ -201,7 +201,7 @@ def test_enables_edge_resolves_articles_fallback(tmp_path, monkeypatch):
     assert edge["target"] == "sf:ziel"
 
 
-def test_non_specific_style_prerequisite_is_review_only(tmp_path, monkeypatch):
+def test_non_specific_style_prerequisite_uses_generic_placeholder(tmp_path, monkeypatch):
     text = "ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein"
     graph = run_parser(
         tmp_path,
@@ -215,11 +215,21 @@ def test_non_specific_style_prerequisite_is_review_only(tmp_path, monkeypatch):
         ],
     )
 
-    assert not any(node["type"] == "external" for node in graph["nodes"])
-    assert graph["edges"] == []
+    assert not any("zweiten Kampfstil" in node["label"] for node in graph["nodes"])
+    assert any(
+        node["id"] == "sfext:passende-kampfstilsonderfertigkeit"
+        and node["label"] == "passende Kampfstilsonderfertigkeit"
+        for node in graph["nodes"]
+    )
+    assert {(edge["source"], edge["target"], edge["label"]) for edge in graph["edges"]} == {
+        (
+            "sfext:passende-kampfstilsonderfertigkeit",
+            "sf:kampfstil-kombination",
+            "passende Kampfstilsonderfertigkeit",
+        )
+    }
     review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
     assert text in review
-    assert "Unparseable" in review
 
 
 def test_generic_placeholder_removed_when_enables_exists(tmp_path, monkeypatch):

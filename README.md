@@ -64,7 +64,7 @@ uv run pytest
 - `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
 - `dist/sf-baum.html` — interactive visualization (single file, open offline)
 
-The generated page shows a continuous build version in the header stats: `<project version>+<first-parent commit count>.<short commit hash>`, for example `0.1.0+15.ec7bcc6`. If Git history is unavailable, it uses `<project version>+local`.
+The generated page shows a continuous build version in the header stats: `<project version>+<commits since latest tag>.<short commit hash>`, for example `0.2.0+0.e519a48`. Without tags, the total first-parent commit count is used. If Git history is unavailable, it uses `<project version>+local`.
 
 ## Weekly data update
 

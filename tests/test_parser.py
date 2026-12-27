@@ -267,6 +267,30 @@ def test_generic_placeholder_kept_without_enables_and_noted(tmp_path, monkeypatc
     assert "Generic style prerequisite without concrete style link" in review
 
 
+def test_adersin_source_rule_corrects_matching_style_links(tmp_path, monkeypatch):
+    table = (
+        '<table><tr><td><strong>Passender Kampfstil: </strong></td>'
+        '<td><a href="al-drakorhim-stil.html">Alter Adersin-Stil</a></td></tr></table>'
+    )
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "al-drakorhim-stil", "title": "Al’Drakorhim-Stil", "prereq": "keine"},
+            {"name": "alter-adersin-stil", "title": "Alter Adersin-Stil", "prereq": "keine"},
+            {"name": "Vorbeiziehen", "title": "Vorbeiziehen", "prereq": "keine", "fields": table},
+            {"name": "Windmuehle", "title": "Windmühle", "prereq": "keine", "fields": table},
+        ],
+    )
+
+    enables = [edge for edge in graph["edges"] if edge["kind"] == "enables"]
+    assert {(edge["source"], edge["target"], edge["label"]) for edge in enables} == {
+        ("sf:alter-adersin-stil", "sf:vorbeiziehen", "Alter Adersin-Stil"),
+        ("sf:alter-adersin-stil", "sf:windmuehle", "Alter Adersin-Stil"),
+    }
+    assert not any(edge["source"] == "sf:al-drakorhim-stil" for edge in enables)
+
+
 def test_matching_style_table_adds_enables_edges_without_duplicates(tmp_path, monkeypatch):
     table = (
         '<table><tr><td><strong>Passender Kampfstil: </strong></td>'

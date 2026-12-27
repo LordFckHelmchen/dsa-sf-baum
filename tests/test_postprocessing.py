@@ -122,6 +122,17 @@ def test_link_suffix_rule_contract():
     assert apply_rules(text, scope="condition_text") == (text, [])
 
 
+def test_adersin_matching_style_link_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-adersin-matching-style-link")
+    html = '<a href="SF_Kampfstilsonderfertigkeiten/al-drakorhim-stil.html">Alter Adersin-Stil</a>'
+    expected = html.replace("al-drakorhim-stil.html", "alter-adersin-stil.html")
+
+    assert rule.scope == "matching_style_field"
+    assert apply_rules(html, scope="matching_style_field") == (expected, [rule.id])
+    assert apply_rules(expected, scope="matching_style_field") == (expected, [])
+    assert apply_rules(html, scope="condition_text") == (html, [])
+
+
 def test_matching_style_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-matching-style-field")
     html = '<p><strong>Passende Kampfstile:</strong> <a href="StyleA.html">Test-Stil</a></p>'

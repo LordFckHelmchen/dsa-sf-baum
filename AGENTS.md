@@ -8,6 +8,7 @@ Conventions for this repo (for AI agents and contributors):
 - **Tests:** Use pytest (`uv run pytest`). Cover parser behavior and generated HTML (self-contained output, embedded graph data, fallback content).
 - **TDD:** All development must follow Test-Driven Development. Always start with a new test and confirm that it fails (red). Implement or fix the code until the test passes (green). Only then refactor, keeping the test suite green. Every bug fix must include a regression test for the reported case.
 - **Clarify before coding:** Never assume. Always ask when something is unclear. Do not start coding until all necessary information has been clarified with the user.
+- **JSON data:** New JSON data files may only be added together with a corresponding schema in `schemas/` and validation tests.
 - **Language:** English by default. German only where explicitly noted: app user-facing chat responses and rule terms/labels from the DSA rule wiki (data).
 - **Do not version:** `data/raw/`, `dist/`, `.venv/`.
 - Before making changes: read README.md and the affected code; keep changes small and focused.

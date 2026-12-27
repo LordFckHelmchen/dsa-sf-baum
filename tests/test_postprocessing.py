@@ -133,6 +133,17 @@ def test_adersin_matching_style_link_rule_contract():
     assert apply_rules(html, scope="condition_text") == (html, [])
 
 
+def test_html_title_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "extract-html-title-for-missing-heading")
+    html = "<html><head><title>Eidechsenkrieger-Stil - DSA Regel-Wiki</title></head></html>"
+    empty = "<html><head></head></html>"
+
+    assert rule.scope == "page_title"
+    assert apply_rules(html, scope="page_title") == ("Eidechsenkrieger-Stil", [rule.id])
+    assert apply_rules(empty, scope="page_title") == (empty, [])
+    assert apply_rules(html, scope="condition_text") == (html, [])
+
+
 def test_matching_style_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-matching-style-field")
     html = '<p><strong>Passende Kampfstile:</strong> <a href="StyleA.html">Test-Stil</a></p>'

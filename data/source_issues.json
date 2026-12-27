@@ -40,6 +40,26 @@
     "status": "open"
   },
   {
+    "id": "eidechsenkrieger-missing-heading",
+    "rule_id": "extract-html-title-for-missing-heading",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eidechsenkrieger-stil.html",
+    "field": "HTML title",
+    "raw_text": "<title>Eidechsenkrieger-Stil - DSA Regel-Wiki</title>",
+    "description": "The page has no usable h1/h2 heading or manifest title, but provides the ability name in its HTML title element.",
+    "status": "open"
+  },
+  {
+    "id": "geisterkrieger-missing-heading",
+    "rule_id": "extract-html-title-for-missing-heading",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/geisterkrieger-stil.html",
+    "field": "HTML title",
+    "raw_text": "<title>Geisterkrieger-Stil - DSA Regel-Wiki</title>",
+    "description": "The page has no usable h1/h2 heading or manifest title, but provides the ability name in its HTML title element.",
+    "status": "open"
+  },
+  {
     "id": "nachladespezialist-schnellladen-suffix",
     "rule_id": "strip-trailing-parenthetical-for-link-resolution",
     "category": "variant",

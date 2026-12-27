@@ -57,6 +57,23 @@ def test_parse_title_keeps_slash_in_ability_name():
     )
 
 
+@pytest.mark.parametrize(
+    ("filename", "expected"),
+    [
+        ("eidechsenkrieger-stil", "Eidechsenkrieger-Stil"),
+        ("geisterkrieger-stil", "Geisterkrieger-Stil"),
+    ],
+)
+def test_page_title_uses_html_title_without_heading_or_manifest_title(filename, expected):
+    html = f"<html><head><title>{expected} - DSA Regel-Wiki</title></head></html>"
+
+    assert parser.page_title(
+        html,
+        {"title": None},
+        f"https://dsa.ulisses-regelwiki.de/{filename}.html",
+    ) == expected
+
+
 def test_praeziser_schuss_source_variant_uses_stage_chain(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

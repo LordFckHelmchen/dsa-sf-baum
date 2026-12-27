@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DSA SF-Baum source issues",
+  "description": "Source data irregularities and their associated post-processing rules.",
+  "type": "array",
+  "items": {
+    "$ref": "#/$defs/sourceIssue"
+  },
+  "$defs": {
+    "sourceIssue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "rule_id", "url", "field", "raw_text", "description", "status"],
+      "properties": {
+        "id": {
+          "description": "Stable unique identifier for the source issue.",
+          "type": "string",
+          "minLength": 1
+        },
+        "rule_id": {
+          "description": "Identifier of the post-processing rule that handles the issue.",
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "description": "URL of the rule-wiki page containing the issue.",
+          "type": "string",
+          "format": "uri"
+        },
+        "field": {
+          "description": "Name of the wiki field containing the irregular text.",
+          "type": "string",
+          "minLength": 1
+        },
+        "raw_text": {
+          "description": "Original source text that triggered the issue.",
+          "type": "string",
+          "minLength": 1
+        },
+        "description": {
+          "description": "Explanation of the source irregularity and why the rule is needed.",
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "description": "Lifecycle status: open while the rule is active, fixed after the source issue is resolved.",
+          "type": "string",
+          "enum": ["open", "fixed"]
+        }
+      }
+    }
+  }
+}

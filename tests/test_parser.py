@@ -151,6 +151,25 @@ def test_sf_prefix_reference_resolves_to_stage_node(tmp_path, monkeypatch):
     assert not any(node["label"].startswith("SF Präziser") for node in graph["nodes"])
 
 
+def test_prerequisite_link_decodes_html_entities(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "StyleA", "title": "Test-Stil", "prereq": "keine"},
+            {
+                "name": "Source",
+                "title": "Source",
+                "prereq": '<a href="StyleA.html">Fischotter &amp; Vielfraß</a>',
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["target"] == "sf:source")
+    assert edge["source"] == "sf:test-stil"
+    assert edge["label"] == "Fischotter & Vielfraß"
+
+
 @pytest.mark.parametrize("prereq", ["Alpha / Beta", "Alpha/SF Beta"])
 def test_slash_or_separator(tmp_path, monkeypatch, prereq):
     graph = run_parser(
@@ -306,6 +325,24 @@ def test_adersin_source_rule_corrects_matching_style_links(tmp_path, monkeypatch
         ("sf:alter-adersin-stil", "sf:windmuehle", "Alter Adersin-Stil"),
     }
     assert not any(edge["source"] == "sf:al-drakorhim-stil" for edge in enables)
+
+
+def test_matching_style_label_decodes_html_entities(tmp_path, monkeypatch):
+    table = (
+        '<table><tr><td><strong>Passender Kampfstil: </strong></td>'
+        '<td><a href="StyleA.html">Fischotter &amp; Vielfraß</a></td></tr></table>'
+    )
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "StyleA", "title": "Test-Stil", "prereq": "keine"},
+            {"name": "Extended", "title": "Extended", "prereq": "KK 13", "fields": table},
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["kind"] == "enables")
+    assert edge["label"] == "Fischotter & Vielfraß"
 
 
 def test_matching_style_table_adds_enables_edges_without_duplicates(tmp_path, monkeypatch):

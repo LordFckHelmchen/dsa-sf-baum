@@ -72,7 +72,8 @@ def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
     links: dict[str, str] = {}
 
     def replace_anchor(match: re.Match) -> str:
-        text = re.sub(r"\s+", " ", strip_tags(match.group(2))).strip()
+        text = html_lib.unescape(strip_tags(match.group(2)))
+        text = re.sub(r"\s+", " ", text).strip()
         if text and text not in links:
             links[text] = urllib.parse.urljoin(BASE, match.group(1))
         return text

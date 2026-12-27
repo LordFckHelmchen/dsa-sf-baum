@@ -8137,7 +8137,7 @@
    "target": "sf:miese-tricks",
    "kind": "enables",
    "mode": "and",
-   "label": "Tierkrieger-Stil (Feuermolch, Fischotter &amp; Vielfraß)"
+   "label": "Tierkrieger-Stil (Feuermolch, Fischotter & Vielfraß)"
   },
   {
    "source": "sf:tierkrieger-stil",

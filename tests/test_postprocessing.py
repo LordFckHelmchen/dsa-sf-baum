@@ -133,6 +133,17 @@ def test_adersin_matching_style_link_rule_contract():
     assert apply_rules(html, scope="condition_text") == (html, [])
 
 
+def test_sefirasab_truncated_label_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-sefirasab-matching-style-label")
+    html = '<a href="SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/sefirasab-stil.html">Sefirasab-Sti</a>'
+    expected = html.replace("Sefirasab-Sti", "Sefirasab-Stil")
+
+    assert rule.scope == "matching_style_field"
+    assert apply_rules(html, scope="matching_style_field") == (expected, [rule.id])
+    assert apply_rules(expected, scope="matching_style_field") == (expected, [])
+    assert apply_rules(html, scope="condition_text") == (html, [])
+
+
 def test_html_title_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "extract-html-title-for-missing-heading")
     html = "<html><head><title>Eidechsenkrieger-Stil - DSA Regel-Wiki</title></head></html>"

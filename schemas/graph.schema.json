@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DSA SF-Baum graph",
+  "description": "Structured dependency graph generated from DSA combat special abilities.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["meta", "nodes", "edges"],
+  "properties": {
+    "meta": {
+      "description": "Metadata about the source and size of the graph.",
+      "$ref": "#/$defs/meta"
+    },
+    "nodes": {
+      "description": "Nodes representing abilities, attributes, skills, and external references.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/node"
+      }
+    },
+    "edges": {
+      "description": "Directed prerequisite or unlocking relationships between nodes.",
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/edge"
+      }
+    }
+  },
+  "$defs": {
+    "meta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "detail_pages", "nodes", "edges"],
+      "properties": {
+        "source": {
+          "description": "Name and URL of the source rule wiki.",
+          "type": "string",
+          "minLength": 1
+        },
+        "detail_pages": {
+          "description": "Number of crawled detail pages used to build the graph.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "nodes": {
+          "description": "Number of nodes in the graph; expected to match the nodes array length.",
+          "type": "integer",
+          "minimum": 0
+        },
+        "edges": {
+          "description": "Number of edges in the graph; expected to match the edges array length.",
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "node": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "label", "type"],
+      "properties": {
+        "id": {
+          "description": "Stable unique identifier for the node.",
+          "type": "string",
+          "minLength": 1
+        },
+        "label": {
+          "description": "Human-readable name shown in the visualization.",
+          "type": "string",
+          "minLength": 1
+        },
+        "type": {
+          "description": "Kind of graph node.",
+          "type": "string",
+          "enum": ["sf", "attribute", "skill", "external"]
+        },
+        "url": {
+          "description": "Source rule-wiki URL for a crawled or referenced page; omitted for generic nodes.",
+          "type": "string",
+          "format": "uri"
+        },
+        "ap": {
+          "description": "Adventure-point cost text from the source page; optional when no AP value is available.",
+          "type": "string"
+        },
+        "techniques": {
+          "description": "Combat-technique text associated with the ability; optional.",
+          "type": "string"
+        },
+        "external": {
+          "description": "Whether the node represents an external or not fully crawled ability; optional.",
+          "type": "boolean"
+        }
+      }
+    },
+    "edge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source", "target", "kind", "mode"],
+      "properties": {
+        "source": {
+          "description": "Identifier of the prerequisite or source node.",
+          "type": "string",
+          "minLength": 1
+        },
+        "target": {
+          "description": "Identifier of the dependent or target node.",
+          "type": "string",
+          "minLength": 1
+        },
+        "kind": {
+          "description": "Type of relationship between the nodes.",
+          "type": "string",
+          "enum": ["sf", "attribute", "skill", "enables", "stage_chain"]
+        },
+        "mode": {
+          "description": "Whether the prerequisite is required in addition to others (and) or as an alternative (or).",
+          "type": "string",
+          "enum": ["and", "or"]
+        },
+        "label": {
+          "description": "Human-readable prerequisite text or reference label; omitted for implicit stage-chain edges.",
+          "type": "string",
+          "minLength": 1
+        },
+        "implicit": {
+          "description": "Whether the edge was inferred from the stage hierarchy rather than explicitly named in the source text.",
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

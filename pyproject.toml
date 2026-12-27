@@ -16,5 +16,6 @@ module-root = "src"
 
 [dependency-groups]
 dev = [
+    "jsonschema>=4.26.0",
     "pytest>=9.2.0",
 ]

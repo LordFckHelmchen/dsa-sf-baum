@@ -15,6 +15,30 @@ def test_compact_attribute_rule_contract():
     assert apply_rules("KK 15") == ("KK 15", [])
 
 
+def test_praeziser_schuss_short_name_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-praeziser-schuss-reference")
+    text = "IN 15, Präziser Schuss I; Stufe III: IN 17, Präziser Schuss II"
+
+    assert rule.scope == "condition_text"
+    assert apply_rules(text) == (
+        "IN 15, Präziser Schuss/Wurf I; Stufe III: IN 17, Präziser Schuss/Wurf II",
+        [rule.id],
+    )
+    assert apply_rules("Präziser Schuss/Wurf I") == ("Präziser Schuss/Wurf I", [])
+
+
+def test_stage_marker_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-stage-marker-semicolon")
+    text = "Stufe I: IN 13; Stufe II; IN 15"
+
+    assert rule.scope == "prerequisite_text"
+    assert apply_rules(text, scope="prerequisite_text") == (
+        "Stufe I: IN 13; Stufe II: IN 15",
+        [rule.id],
+    )
+    assert apply_rules(text, scope="condition_text") == (text, [])
+
+
 def test_rule_report_lists_active_and_fixed_rules():
     active = Rule("active-rule", "Active description", lambda text: text.upper())
     fixed = Rule("fixed-rule", "Fixed description", lambda text: text, status="fixed")

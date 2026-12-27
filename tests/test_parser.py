@@ -57,6 +57,36 @@ def test_parse_title_keeps_slash_in_ability_name():
     )
 
 
+def test_praeziser_schuss_source_variant_uses_stage_chain(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_PraeziserSchussWurf",
+                "title": "Präziser Schuss/Wurf I-III",
+                "prereq": (
+                    "Stufe I: IN 13; Stufe II; IN 15, Präziser Schuss I; "
+                    "Stufe III: IN 17, Präziser Schuss II"
+                ),
+            }
+        ],
+    )
+
+    assert not any(node["id"] == "sfext:praeziser-schuss" for node in graph["nodes"])
+    assert {(edge["source"], edge["target"], edge["kind"]) for edge in graph["edges"]} == {
+        ("attr:IN:13", "sf:praeziser-schuss-wurf:1", "attribute"),
+        ("attr:IN:15", "sf:praeziser-schuss-wurf:2", "attribute"),
+        ("sf:praeziser-schuss-wurf:1", "sf:praeziser-schuss-wurf:2", "stage_chain"),
+        ("attr:IN:17", "sf:praeziser-schuss-wurf:3", "attribute"),
+        ("sf:praeziser-schuss-wurf:2", "sf:praeziser-schuss-wurf:3", "stage_chain"),
+    }
+    assert {
+        edge["label"] for edge in graph["edges"] if edge["kind"] == "stage_chain"
+    } == {"Präziser Schuss/Wurf I", "Präziser Schuss/Wurf II"}
+    assert not any(edge.get("implicit") for edge in graph["edges"])
+
+
 def test_sf_prefix_reference_resolves_to_stage_node(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

@@ -322,6 +322,7 @@ def main() -> None:
             page_stages = []
         else:
             prereq_text, links = html_to_text(prereq_html)
+            prereq_text, _ = apply_rules(prereq_text, scope="prerequisite_text")
             groups = split_stage_groups(prereq_text)
             page_stages = [roman_to_int(g[0]) for g in groups if g[0]] if len(groups) > 1 or groups[0][0] else stages
 

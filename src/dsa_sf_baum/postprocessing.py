@@ -25,6 +25,18 @@ def _strip_trailing_parenthetical(text: str) -> str:
     return re.sub(r"\s*\([^)]*\)\s*$", "", text).strip()
 
 
+def _normalize_praeziser_schuss_reference(text: str) -> str:
+    return re.sub(
+        r"\bPräziser Schuss(?=\s+I{1,3}\b)",
+        "Präziser Schuss/Wurf",
+        text,
+    )
+
+
+def _normalize_stage_marker_semicolon(text: str) -> str:
+    return re.sub(r"(\bStufe\s+[IVX]+)\s*;", r"\1:", text, flags=re.IGNORECASE)
+
+
 def _normalize_matching_style_field(page_html: str) -> str:
     match = re.search(
         r"<strong>\s*Passende Kampfstile\s*:\s*</strong>(.*?)</p>",
@@ -39,6 +51,17 @@ RULES = [
         id="normalize-attribute-threshold-spacing",
         description="Normalize compact attribute thresholds such as `KK15` to `KK 15`.",
         transform=_normalize_attribute_threshold,
+    ),
+    Rule(
+        id="normalize-praeziser-schuss-reference",
+        description="Expand the abbreviated `Präziser Schuss` stage references to the canonical `Präziser Schuss/Wurf` name.",
+        transform=_normalize_praeziser_schuss_reference,
+    ),
+    Rule(
+        id="normalize-stage-marker-semicolon",
+        description="Normalize a stage marker followed by a semicolon to the colon form expected by the parser.",
+        transform=_normalize_stage_marker_semicolon,
+        scope="prerequisite_text",
     ),
     Rule(
         id="strip-trailing-parenthetical-for-link-resolution",

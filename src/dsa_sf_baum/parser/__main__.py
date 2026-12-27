@@ -246,6 +246,12 @@ def main() -> None:
         text, _ = apply_rules(text, scope="condition_text")
         if not text:
             return None
+        if (
+            ";" in text
+            and re.search(r"\bKampfstil\b", text, flags=re.IGNORECASE)
+            and re.search(r"\bVoraussetzungen\b", text, flags=re.IGNORECASE)
+        ):
+            return None
         attr = ATTR_RE.match(text)
         if attr:
             key, value = attr.group(1), attr.group(2)

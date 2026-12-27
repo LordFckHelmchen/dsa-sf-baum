@@ -25,6 +25,7 @@ def test_rule_report_lists_active_and_fixed_rules():
             "url": "https://example.com/active",
             "status": "open",
             "raw_text": "KK15",
+            "category": "error",
         },
         {
             "id": "source-fixed",
@@ -32,6 +33,7 @@ def test_rule_report_lists_active_and_fixed_rules():
             "url": "https://example.com/fixed",
             "status": "fixed",
             "raw_text": "KK 15",
+            "category": "variant",
         },
     ]
 
@@ -43,6 +45,8 @@ def test_rule_report_lists_active_and_fixed_rules():
     assert "`fixed-rule`" in report
     assert "https://example.com/active" in report
     assert "https://example.com/fixed" in report
+    assert "error" in report
+    assert "variant" in report
 
 
 def test_source_issue_status_matches_rule_status():
@@ -71,3 +75,24 @@ def test_rule_report_sorts_source_issues_by_id():
     report = build_rule_report([rule], issues)
 
     assert report.index("a-issue") < report.index("z-issue")
+
+
+def test_link_suffix_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "strip-trailing-parenthetical-for-link-resolution")
+    text = "Finte I/II/III (je nach Antäuschen-Stufe)"
+
+    assert rule.scope == "link_resolution"
+    assert apply_rules(text, scope="link_resolution") == ("Finte I/II/III", [rule.id])
+    assert apply_rules(text, scope="condition_text") == (text, [])
+
+
+def test_matching_style_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-matching-style-field")
+    html = '<p><strong>Passende Kampfstile:</strong> <a href="StyleA.html">Test-Stil</a></p>'
+
+    assert rule.scope == "matching_style_field"
+    assert apply_rules(html, scope="matching_style_field") == (
+        '<a href="StyleA.html">Test-Stil</a>',
+        [rule.id],
+    )
+    assert apply_rules(html, scope="condition_text") == (html, [])

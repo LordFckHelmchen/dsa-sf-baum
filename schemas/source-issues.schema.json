@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "DSA SF-Baum source issues",
-  "description": "Source data irregularities and their associated post-processing rules.",
+  "description": "Source errors and valid source variants with their associated post-processing rules.",
   "type": "array",
   "items": {
     "$ref": "#/$defs/sourceIssue"
@@ -10,7 +10,7 @@
     "sourceIssue": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "rule_id", "url", "field", "raw_text", "description", "status"],
+      "required": ["id", "rule_id", "category", "url", "field", "raw_text", "description", "status"],
       "properties": {
         "id": {
           "description": "Stable unique identifier for the source issue.",
@@ -21,6 +21,11 @@
           "description": "Identifier of the post-processing rule that handles the issue.",
           "type": "string",
           "minLength": 1
+        },
+        "category": {
+          "description": "Whether the entry records a source error or a valid source variant.",
+          "type": "string",
+          "enum": ["error", "variant"]
         },
         "url": {
           "description": "URL of the rule-wiki page containing the issue.",

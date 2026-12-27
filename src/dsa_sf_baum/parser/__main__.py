@@ -122,12 +122,8 @@ def extract_matching_styles(page_html: str) -> str | None:
     )
     if match:
         return match.group(1)
-    match = re.search(
-        r"<strong>\s*Passende Kampfstile\s*:\s*</strong>(.*?)</p>",
-        page_html,
-        re.DOTALL | re.IGNORECASE,
-    )
-    return match.group(1) if match else None
+    normalized, _ = apply_rules(page_html, scope="matching_style_field")
+    return normalized if normalized != page_html else None
 
 
 def page_title(page_html: str, entry: dict, url: str) -> str:
@@ -205,7 +201,7 @@ def main() -> None:
 
         target_url = links.get(raw) or links.get(text) or links.get(base)
         if target_url is None:
-            anchor_text = re.sub(r"\s*\([^)]*\)\s*$", "", text).strip()
+            anchor_text, _ = apply_rules(text, scope="link_resolution")
             target_url = links.get(anchor_text)
         slug = None
         stages: list[int] = []
@@ -247,7 +243,7 @@ def main() -> None:
 
     def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> list[dict] | None:
         text = raw.strip().rstrip(".;").strip()
-        text, _ = apply_rules(text)
+        text, _ = apply_rules(text, scope="condition_text")
         if not text:
             return None
         attr = ATTR_RE.match(text)

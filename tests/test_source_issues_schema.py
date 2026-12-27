@@ -29,3 +29,10 @@ def test_schema_rejects_invalid_status_and_missing_required_fields():
     del value[0]["url"]
 
     assert not schema_validator().is_valid(value)
+
+
+def test_schema_rejects_invalid_category():
+    value = source_issues()
+    value[0]["category"] = "unknown"
+
+    assert not schema_validator().is_valid(value)

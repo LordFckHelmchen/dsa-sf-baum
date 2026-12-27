@@ -41,6 +41,21 @@ def _normalize_stage_marker_comma(text: str) -> str:
     return re.sub(r"(\bStufe\s+[IVX]+)\s*,", r"\1:", text, flags=re.IGNORECASE)
 
 
+_ADERSIN_LINK_RE = re.compile(
+    r'<a\s+[^>]*href="[^"]*al-drakorhim-stil\.html"[^>]*>Alter Adersin-Stil</a>',
+    re.IGNORECASE,
+)
+
+
+def _normalize_adersin_matching_style_link(page_html: str) -> str:
+    return _ADERSIN_LINK_RE.sub(
+        lambda match: match.group(0).replace(
+            "al-drakorhim-stil.html", "alter-adersin-stil.html"
+        ),
+        page_html,
+    )
+
+
 def _normalize_matching_style_field(page_html: str) -> str:
     match = re.search(
         r"<strong>\s*Passende Kampfstile\s*:\s*</strong>(.*?)</p>",
@@ -78,6 +93,12 @@ RULES = [
         description="Normalize linked references with a trailing parenthetical suffix for exact anchor lookup.",
         transform=_strip_trailing_parenthetical,
         scope="link_resolution",
+    ),
+    Rule(
+        id="normalize-adersin-matching-style-link",
+        description="Correct the Alter Adersin-Stil link target when the wiki pairs its label with the Al’Drakorhim-Stil URL.",
+        transform=_normalize_adersin_matching_style_link,
+        scope="matching_style_field",
     ),
     Rule(
         id="normalize-matching-style-field",

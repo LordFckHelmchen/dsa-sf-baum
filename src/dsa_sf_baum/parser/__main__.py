@@ -120,9 +120,10 @@ def extract_matching_styles(page_html: str) -> str | None:
         page_html,
         re.DOTALL | re.IGNORECASE,
     )
+    fragment = match.group(1) if match else page_html
+    normalized, _ = apply_rules(fragment, scope="matching_style_field")
     if match:
-        return match.group(1)
-    normalized, _ = apply_rules(page_html, scope="matching_style_field")
+        return normalized
     return normalized if normalized != page_html else None
 
 

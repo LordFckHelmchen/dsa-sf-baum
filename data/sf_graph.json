@@ -3,7 +3,7 @@
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
   "nodes": 378,
-  "edges": 881
+  "edges": 879
  },
  "nodes": [
   {
@@ -4976,20 +4976,6 @@
    "label": "Al’Drakorhim-Stil"
   },
   {
-   "source": "sf:al-drakorhim-stil",
-   "target": "sf:vorbeiziehen",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Alter Adersin-Stil"
-  },
-  {
-   "source": "sf:al-drakorhim-stil",
-   "target": "sf:windmuehle",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Alter Adersin-Stil"
-  },
-  {
    "source": "sf:alter-adersin-stil",
    "target": "sf:binden",
    "kind": "enables",
@@ -5001,14 +4987,14 @@
    "target": "sf:vorbeiziehen",
    "kind": "enables",
    "mode": "and",
-   "label": "Vorbeiziehen"
+   "label": "Alter Adersin-Stil"
   },
   {
    "source": "sf:alter-adersin-stil",
    "target": "sf:windmuehle",
    "kind": "enables",
    "mode": "and",
-   "label": "Windmühle"
+   "label": "Alter Adersin-Stil"
   },
   {
    "source": "sf:amazonen-stil",

@@ -1,5 +1,25 @@
 [
   {
+    "id": "adersin-link-target-vorbeiziehen",
+    "rule_id": "normalize-adersin-matching-style-link",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Vorbeiziehen.html",
+    "field": "Passender Kampfstil",
+    "raw_text": "Alter Adersin-Stil",
+    "description": "The wiki pairs the Alter Adersin-Stil link text with the Al’Drakorhim-Stil URL instead of the Alter Adersin-Stil page.",
+    "status": "open"
+  },
+  {
+    "id": "adersin-link-target-windmuehle",
+    "rule_id": "normalize-adersin-matching-style-link",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html",
+    "field": "Passender Kampfstil",
+    "raw_text": "Alter Adersin-Stil",
+    "description": "The wiki pairs the Alter Adersin-Stil link text with the Al’Drakorhim-Stil URL instead of the Alter Adersin-Stil page.",
+    "status": "open"
+  },
+  {
     "id": "antaeuschen-finte-suffix",
     "rule_id": "strip-trailing-parenthetical-for-link-resolution",
     "category": "variant",

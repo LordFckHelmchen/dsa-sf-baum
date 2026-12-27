@@ -2,7 +2,7 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 379,
+  "nodes": 377,
   "edges": 881
  },
  "nodes": [
@@ -1690,7 +1690,10 @@
   {
    "id": "sf:praeziser-schuss-wurf:2",
    "label": "Präziser Schuss/Wurf II",
-   "type": "sf"
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html",
+   "ap": "Stufe I/II/III: 15/20/25 Abenteuerpunkte",
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
   },
   {
    "id": "sf:praeziser-schuss-wurf:3",
@@ -2685,20 +2688,8 @@
    "url": "https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html"
   },
   {
-   "id": "sfext:in-13-stufe-ii-in-15",
-   "label": "IN 13; Stufe II; IN 15",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:ko-13-stufe",
    "label": "KO 13; Stufe II",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:praeziser-schuss",
-   "label": "Präziser Schuss I",
    "type": "external",
    "external": true
   },
@@ -3810,6 +3801,13 @@
   },
   {
    "source": "attr:IN:13",
+   "target": "sf:praeziser-schuss-wurf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 13"
+  },
+  {
+   "source": "attr:IN:13",
    "target": "sf:sappeur-stil",
    "kind": "attribute",
    "mode": "and",
@@ -3867,6 +3865,13 @@
   {
    "source": "attr:IN:15",
    "target": "sf:kampfreflexe:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN 15"
+  },
+  {
+   "source": "attr:IN:15",
+   "target": "sf:praeziser-schuss-wurf:2",
    "kind": "attribute",
    "mode": "and",
    "label": "IN 15"
@@ -7086,10 +7091,10 @@
   },
   {
    "source": "sf:praeziser-schuss-wurf:1",
-   "target": "sf:praeziser-schuss-wurf:3",
+   "target": "sf:praeziser-schuss-wurf:2",
    "kind": "stage_chain",
    "mode": "and",
-   "implicit": true
+   "label": "Präziser Schuss/Wurf I"
   },
   {
    "source": "sf:praeziser-schuss-wurf:1",
@@ -7104,6 +7109,13 @@
    "kind": "sf",
    "mode": "and",
    "label": "Präziser Schuss/Wurf I"
+  },
+  {
+   "source": "sf:praeziser-schuss-wurf:2",
+   "target": "sf:praeziser-schuss-wurf:3",
+   "kind": "stage_chain",
+   "mode": "and",
+   "label": "Präziser Schuss/Wurf II"
   },
   {
    "source": "sf:praeziser-schuss-wurf:2",
@@ -8660,32 +8672,11 @@
    "label": "Weg des Offiziers"
   },
   {
-   "source": "sfext:in-13-stufe-ii-in-15",
-   "target": "sf:praeziser-schuss-wurf:1",
-   "kind": "sf",
-   "mode": "and",
-   "label": "IN 13; Stufe II; IN 15"
-  },
-  {
    "source": "sfext:ko-13-stufe",
    "target": "sf:belastungsgewoehnung:1",
    "kind": "sf",
    "mode": "and",
    "label": "KO 13; Stufe II"
-  },
-  {
-   "source": "sfext:praeziser-schuss",
-   "target": "sf:praeziser-schuss-wurf:1",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Präziser Schuss I"
-  },
-  {
-   "source": "sfext:praeziser-schuss",
-   "target": "sf:praeziser-schuss-wurf:3",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Präziser Schuss II"
   },
   {
    "source": "sfext:provozieren",

@@ -20,6 +20,26 @@
     "status": "open"
   },
   {
+    "id": "praeziser-schuss-wurf-short-name",
+    "rule_id": "normalize-praeziser-schuss-reference",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "Präziser Schuss I",
+    "description": "The prerequisite field abbreviates the page title's `Präziser Schuss/Wurf` name for stages I and II.",
+    "status": "open"
+  },
+  {
+    "id": "praeziser-schuss-wurf-stage-separator",
+    "rule_id": "normalize-stage-marker-semicolon",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "Stufe II;",
+    "description": "The second stage marker uses a semicolon instead of the colon used by the other stage markers.",
+    "status": "open"
+  },
+  {
     "id": "waffenwurf-kk15-spacing",
     "rule_id": "normalize-attribute-threshold-spacing",
     "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",

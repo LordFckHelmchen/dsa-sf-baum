@@ -1,10 +1,16 @@
 # DSA SF-Baum
 
+**[Open the interactive graph on GitHub Pages](https://lordfckhelmchen.github.io/dsa-sf-baum/)**
+
 Dependency tree of the profane combat special abilities from the [DSA rule wiki](https://dsa.ulisses-regelwiki.de/) (Das Schwarze Auge, 5th edition).
 
 The project crawls the official rule wiki pages, extracts the textual **prerequisites** of the special abilities, turns them into a structured graph and generates an interactive HTML visualization from it.
 
-## How it works
+## Local development
+
+The following sections describe how to run and change the project locally.
+
+### How it works
 
 The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Further documentation goes to `docs/`; `README.md` and `AGENTS.md` remain at the repo root.
 
@@ -29,7 +35,7 @@ The details panel groups matching fighting styles under `Passende Kampfstil-Sond
 
 See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).
 
-## Usage
+### Usage
 
 Requires [uv](https://docs.astral.sh/uv/). The project demands **Python 3.14** (pinned in `.python-version`; uv downloads the interpreter automatically if needed). Project metadata is in `pyproject.toml` (build backend: `uv_build`), the lock file in `uv.lock`. There are no external runtime dependencies.
 
@@ -42,13 +48,23 @@ uv run python -m dsa_sf_baum.generator   # creates dist/sf-baum.html
 
 `dist/`, `data/raw/` and `.venv/` are not versioned and are regenerated as needed.
 
-## Tests
+### Tests
 
 Run the unit and integration tests with:
 
 ```bash
 uv run pytest
 ```
+
+### Output
+
+- `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)
+- `data/pages.json` — manifest of all crawled pages
+- `data/review_list.md` — ambiguous or unparseable prerequisites
+- `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
+- `dist/sf-baum.html` — interactive visualization (single file, open offline)
+
+The generated page shows a continuous build version in the header stats: `<project version>+<first-parent commit count>.<short commit hash>`, for example `0.1.0+15.ec7bcc6`. If Git history is unavailable, it uses `<project version>+local`.
 
 ## Weekly data update
 
@@ -59,16 +75,6 @@ Generated manifests, graph edges, unclassified links and review items use canoni
 If the tracked files under `data/` changed, the workflow commits them together with the report on a branch `update/<date>-<run id>` and opens a pull request. Merging that PR updates the database and triggers the Pages deployment. Without data changes no PR is opened.
 
 The report also contains **source consistency checks** (`src/dsa_sf_baum/consistency.py`): parser conflicts from `data/review_list.md` (ambiguous or unparseable references) and references to rule wiki pages that were never crawled (missing matching fighting styles, extended ability targets, external graph nodes without a manifest entry). This makes it possible to report inconsistencies directly to Ulisses.
-
-## Output
-
-- `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)
-- `data/pages.json` — manifest of all crawled pages
-- `data/review_list.md` — ambiguous or unparseable prerequisites
-- `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
-- `dist/sf-baum.html` — interactive visualization (single file, open offline)
-
-The generated page shows a continuous build version in the header stats: `<project version>+<first-parent commit count>.<short commit hash>`, for example `0.1.0+15.ec7bcc6`. If Git history is unavailable, it uses `<project version>+local`.
 
 ## Note
 

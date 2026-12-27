@@ -227,8 +227,8 @@ def main() -> None:
 
         if slug is None:
             node_id = f"sfext:{slugify(base)}"
-            add_node(node_id, raw, "external", external=True)
-            return [(node_id, raw, "sf")]
+            add_node(node_id, text, "external", external=True)
+            return [(node_id, text, "sf")]
 
         base_label = sf_index[slug]["base"]
         edge_kind = "stage_chain" if slug == current_slug else "sf"
@@ -260,10 +260,18 @@ def main() -> None:
             return [{"node": node_id, "kind": "skill", "label": f"{name} {value}"}]
         if re.search(r"[A-Za-zÄÖÜäöü]", text):
             conditions = []
-            for node_id, label, edge_kind in resolve_sf_reference(text, links, current_slug):
+            resolved = resolve_sf_reference(text, links, current_slug)
+            source_label = re.sub(
+                r"^(?:Sonderfertigkeit|SF)\s+", "", text, flags=re.IGNORECASE
+            ).strip()
+            for node_id, label, edge_kind in resolved:
                 node_type = "external" if node_id.startswith("sfext:") else "sf"
                 add_node(node_id, label, node_type)
-                conditions.append({"node": node_id, "kind": edge_kind, "label": label})
+                conditions.append({
+                    "node": node_id,
+                    "kind": edge_kind,
+                    "label": source_label if len(resolved) == 1 else label,
+                })
             return conditions
         return None
 
@@ -355,11 +363,7 @@ def main() -> None:
                         for sub in re.split(r"\s+und\s+", alternative, flags=re.IGNORECASE):
                             sub_conditions = classify_condition(sub, links, slug) or []
                             for sub_condition in sub_conditions:
-                                label = (
-                                    sub_condition.get("label", sub.strip())
-                                    if len(sub_conditions) > 1
-                                    else sub.strip()
-                                )
+                                label = sub_condition.get("label", sub.strip())
                                 edges.append({"source": sub_condition["node"], "target": node_id,
                                               "kind": sub_condition["kind"], "mode": "and", "label": label})
                                 if sub_condition["kind"] == "stage_chain":
@@ -369,11 +373,7 @@ def main() -> None:
                         review.append(f"Unparseable: '{alternative.strip()}' in {title} ({url})")
                         continue
                     for condition in conditions:
-                        label = (
-                            condition.get("label", alternative.strip())
-                            if len(conditions) > 1
-                            else alternative.strip()
-                        )
+                        label = condition.get("label", alternative.strip())
                         edges.append({"source": condition["node"], "target": node_id,
                                       "kind": condition["kind"], "mode": mode, "label": label})
                         if condition["kind"] == "stage_chain":

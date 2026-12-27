@@ -2635,7 +2635,7 @@
   },
   {
    "id": "sfext:anfuehrer",
-   "label": "Sonderfertigkeit Anführer",
+   "label": "Anführer",
    "type": "external",
    "external": true
   },
@@ -4324,7 +4324,7 @@
    "target": "sf:waffenwurf",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK15"
+   "label": "KK 15"
   },
   {
    "source": "attr:KK:15",
@@ -4338,14 +4338,14 @@
    "target": "sf:windmuehle",
    "kind": "attribute",
    "mode": "or",
-   "label": "KK15"
+   "label": "KK 15"
   },
   {
    "source": "attr:KK:15",
    "target": "sf:wuchtiger-wurf",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK15"
+   "label": "KK 15"
   },
   {
    "source": "attr:KK:15",
@@ -4359,7 +4359,7 @@
    "target": "sf:zertruemmern",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK15"
+   "label": "KK 15"
   },
   {
    "source": "attr:KK:15",
@@ -5353,14 +5353,14 @@
    "target": "sf:neetha-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Berittener Kampf"
+   "label": "Berittener Kampf"
   },
   {
    "source": "sf:berittener-kampf",
    "target": "sf:punin-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Berittener Kampf"
+   "label": "Berittener Kampf"
   },
   {
    "source": "sf:berittener-kampf",
@@ -5780,7 +5780,7 @@
    "target": "sf:eidechsenkrieger-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Einhändiger Kampf"
+   "label": "Einhändiger Kampf"
   },
   {
    "source": "sf:eisenhagel:1",
@@ -6067,14 +6067,14 @@
    "target": "sf:hornissenschwarm-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Formation"
+   "label": "Formation"
   },
   {
    "source": "sf:formation",
    "target": "sf:kha-formation",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Formation"
+   "label": "Formation"
   },
   {
    "source": "sf:gardisten-stil",
@@ -6564,7 +6564,7 @@
    "target": "sf:ishannah-al-kira-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Klingenfänger"
+   "label": "Klingenfänger"
   },
   {
    "source": "sf:klingentaenzer",
@@ -6613,7 +6613,7 @@
    "target": "sf:ferdoker-lanzerinnen-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Lanzenangriff"
+   "label": "Lanzenangriff"
   },
   {
    "source": "sf:lanzenangriff",
@@ -6641,7 +6641,7 @@
    "target": "sf:turnierreiterei",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Lanzenangriff"
+   "label": "Lanzenangriff"
   },
   {
    "source": "sf:leddici-stil",
@@ -7068,7 +7068,7 @@
    "target": "sf:betaeubendes-geschoss",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Präziser Schuss/Wurf I"
+   "label": "Präziser Schuss/Wurf I"
   },
   {
    "source": "sf:praeziser-schuss-wurf:1",
@@ -8237,14 +8237,14 @@
    "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Ungeheuer-Taktik"
+   "label": "Ungeheuer-Taktik"
   },
   {
    "source": "sf:ungeheuer-taktik-einzelne-spezies",
    "target": "sf:ungeheuer-schlaechter-einzelne-spezies",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Ungeheuer-Taktik (gleiche Spezies)"
+   "label": "Ungeheuer-Taktik (gleiche Spezies)"
   },
   {
    "source": "sf:unterlaufen:1",
@@ -8440,7 +8440,7 @@
    "target": "sf:gegenhalten",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Wuchtschlag II"
+   "label": "Wuchtschlag II"
   },
   {
    "source": "sf:wuchtschlag:2",
@@ -8587,14 +8587,14 @@
    "target": "sf:gefechtsformation",
    "kind": "sf",
    "mode": "and",
-   "label": "Sonderfertigkeit Anführer"
+   "label": "Anführer"
   },
   {
    "source": "sfext:anfuehrer",
    "target": "sf:hornissenschwarm-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Anführer"
+   "label": "Anführer"
   },
   {
    "source": "sfext:anfuehrer",
@@ -8797,7 +8797,7 @@
    "target": "sf:geisterkrieger-stil",
    "kind": "sf",
    "mode": "and",
-   "label": "SF Tradition (Animisten)"
+   "label": "Tradition (Animisten)"
   },
   {
    "source": "sfext:tradition-animisten-in-der-auspraegung-tierkrieger",

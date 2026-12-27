@@ -75,6 +75,7 @@ def test_sf_prefix_reference_resolves_to_stage_node(tmp_path, monkeypatch):
     assert len(edges) == 1
     assert edges[0]["source"] == "sf:praeziser-schuss-wurf:1"
     assert edges[0]["mode"] == "and"
+    assert edges[0]["label"] == "Präziser Schuss/Wurf I"
     assert not any(node["label"].startswith("SF Präziser") for node in graph["nodes"])
 
 
@@ -323,6 +324,10 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
         ("attr:GE:15", "and"),
         ("attr:KK:15", "or"),
     }
+    assert {edge["source"]: edge["label"] for edge in edges} == {
+        "attr:GE:15": "GE 15",
+        "attr:KK:15": "KK 15",
+    }
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
 
 
@@ -362,6 +367,102 @@ def test_conjunctive_sf_references_create_separate_edges(tmp_path, monkeypatch):
     edges = [edge for edge in graph["edges"] if edge["target"] == "sf:gefechtsformation"]
     assert {edge["source"] for edge in edges} == {"sf:anfuehrer", "sf:formation"}
     assert not any(node["id"] == "sfext:anfuehrer-und-formation" for node in graph["nodes"])
+
+
+@pytest.mark.parametrize("prefix", ["Sonderfertigkeit", "SF"])
+def test_external_conjunctive_sf_reference_omits_prefix_from_node_label(
+    tmp_path, monkeypatch, prefix
+):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Formation", "title": "Formation"},
+            {
+                "name": "Source",
+                "title": "Source",
+                "prereq": (
+                    f'{prefix} <a href="Missing.html">Anführer</a> und '
+                    '<a href="Formation.html">Formation</a>'
+                ),
+            },
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sfext:anfuehrer")
+    assert node["label"] == "Anführer"
+    edge = next(edge for edge in graph["edges"] if edge["source"] == "sfext:anfuehrer")
+    assert edge["label"] == "Anführer"
+
+
+@pytest.mark.parametrize(
+    ("anchor_text", "expected_label"),
+    [
+        ("Ungeheuer-Taktik (gleiche Spezies)", "Ungeheuer-Taktik (gleiche Spezies)"),
+        ("Ungeheuer-Taktik", "Ungeheuer-Taktik"),
+    ],
+)
+def test_sf_reference_label_preserves_source_qualifier(
+    tmp_path, monkeypatch, anchor_text, expected_label
+):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Ungeheuer_Taktik", "title": "Ungeheuer-Taktik (einzelne Spezies)"},
+            {
+                "name": "Ungeheuer_Schlaechter",
+                "title": "Ungeheuer-Schlächter (einzelne Spezies)",
+                "prereq": f'SF <a href="KSF_Ungeheuer_Taktik.html">{anchor_text}</a>',
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["target"] == "sf:ungeheuer-schlaechter-einzelne-spezies")
+    assert edge["label"] == expected_label
+
+
+def test_reference_label_preserves_weapon_technique_qualifier(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Schnellladen", "title": "Schnellladen (Kampftechnik)"},
+            {
+                "name": "Eisenhagel",
+                "title": "Eisenhagel I-II",
+                "prereq": (
+                    'Stufe I: FF 15, <a href="KSF_Schnellladen.html">'
+                    'Schnellladen (Wurfwaffen)</a>'
+                ),
+            },
+        ],
+    )
+
+    edge = next(
+        edge
+        for edge in graph["edges"]
+        if edge["source"] == "sf:schnellladen-kampftechnik"
+        and edge["target"] == "sf:eisenhagel:1"
+    )
+    assert edge["label"] == "Schnellladen (Wurfwaffen)"
+
+
+def test_single_external_sf_reference_uses_canonical_edge_label(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "Source",
+                "title": "Source",
+                "prereq": 'SF <a href="Missing.html">Anführer</a>',
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["target"] == "sf:source")
+    assert edge["label"] == "Anführer"
 
 
 def test_ability_name_with_und_is_not_split(tmp_path, monkeypatch):

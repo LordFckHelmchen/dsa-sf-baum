@@ -45,8 +45,8 @@ def build_rule_report(
     rules: Iterable[Rule] | None = None,
     source_issues: Iterable[dict] | None = None,
 ) -> str:
-    rules_list = list(RULES if rules is None else rules)
-    issues_list = list(source_issues or [])
+    rules_list = sorted(RULES if rules is None else rules, key=lambda rule: rule.id)
+    issues_list = sorted(source_issues or [], key=lambda issue: issue.get("id", ""))
     active = [rule for rule in rules_list if rule.status == "active"]
     fixed = [rule for rule in rules_list if rule.status == "fixed"]
     lines = [

@@ -52,3 +52,22 @@ def test_source_issue_status_matches_rule_status():
         statuses = {issue["status"] for issue in issues if issue["rule_id"] == rule.id}
         expected = "open" if rule.status == "active" else "fixed"
         assert statuses == {expected}
+
+
+def test_source_issues_are_sorted_by_id():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    ids = [issue["id"] for issue in issues]
+
+    assert ids == sorted(ids)
+
+
+def test_rule_report_sorts_source_issues_by_id():
+    rule = Rule("rule", "Description", lambda text: text)
+    issues = [
+        {"id": "z-issue", "rule_id": "rule", "url": "https://example.com/z"},
+        {"id": "a-issue", "rule_id": "rule", "url": "https://example.com/a"},
+    ]
+
+    report = build_rule_report([rule], issues)
+
+    assert report.index("a-issue") < report.index("z-issue")

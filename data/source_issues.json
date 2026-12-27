@@ -10,6 +10,16 @@
     "status": "open"
   },
   {
+    "id": "belastungsgewoehnung-stage-separator",
+    "rule_id": "normalize-stage-marker-comma",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html",
+    "field": "Voraussetzungen",
+    "raw_text": "Stufe II,",
+    "description": "The second stage marker uses a comma instead of the colon used by the first stage marker.",
+    "status": "open"
+  },
+  {
     "id": "nachladespezialist-schnellladen-suffix",
     "rule_id": "strip-trailing-parenthetical-for-link-resolution",
     "category": "variant",

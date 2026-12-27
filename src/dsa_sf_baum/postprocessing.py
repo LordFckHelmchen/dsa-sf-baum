@@ -37,6 +37,10 @@ def _normalize_stage_marker_semicolon(text: str) -> str:
     return re.sub(r"(\bStufe\s+[IVX]+)\s*;", r"\1:", text, flags=re.IGNORECASE)
 
 
+def _normalize_stage_marker_comma(text: str) -> str:
+    return re.sub(r"(\bStufe\s+[IVX]+)\s*,", r"\1:", text, flags=re.IGNORECASE)
+
+
 def _normalize_matching_style_field(page_html: str) -> str:
     match = re.search(
         r"<strong>\s*Passende Kampfstile\s*:\s*</strong>(.*?)</p>",
@@ -61,6 +65,12 @@ RULES = [
         id="normalize-stage-marker-semicolon",
         description="Normalize a stage marker followed by a semicolon to the colon form expected by the parser.",
         transform=_normalize_stage_marker_semicolon,
+        scope="prerequisite_text",
+    ),
+    Rule(
+        id="normalize-stage-marker-comma",
+        description="Normalize a stage marker followed by a comma to the colon form expected by the parser.",
+        transform=_normalize_stage_marker_comma,
         scope="prerequisite_text",
     ),
     Rule(

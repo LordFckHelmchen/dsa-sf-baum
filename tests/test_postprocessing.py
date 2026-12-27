@@ -39,6 +39,18 @@ def test_stage_marker_rule_contract():
     assert apply_rules(text, scope="condition_text") == (text, [])
 
 
+def test_stage_marker_comma_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-stage-marker-comma")
+    text = "Stufe I: KO 13; Stufe II, KO 15"
+
+    assert rule.scope == "prerequisite_text"
+    assert apply_rules(text, scope="prerequisite_text") == (
+        "Stufe I: KO 13; Stufe II: KO 15",
+        [rule.id],
+    )
+    assert apply_rules(text, scope="condition_text") == (text, [])
+
+
 def test_rule_report_lists_active_and_fixed_rules():
     active = Rule("active-rule", "Active description", lambda text: text.upper())
     fixed = Rule("fixed-rule", "Fixed description", lambda text: text, status="fixed")

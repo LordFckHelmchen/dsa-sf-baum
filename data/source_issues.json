@@ -1,0 +1,72 @@
+[
+  {
+    "id": "antaeuschen-finte-suffix",
+    "rule_id": "strip-trailing-parenthetical-for-link-resolution",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html",
+    "field": "Voraussetzungen",
+    "raw_text": "Finte I/II/III (je nach Antäuschen-Stufe)",
+    "description": "The wiki appends a stage-dependent parenthetical to a linked multi-stage ability reference.",
+    "status": "open"
+  },
+  {
+    "id": "nachladespezialist-schnellladen-suffix",
+    "rule_id": "strip-trailing-parenthetical-for-link-resolution",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html",
+    "field": "Voraussetzungen",
+    "raw_text": "Schnellladen (der jeweiligen Kampftechnik)",
+    "description": "The wiki appends a parenthetical explanation to a linked ability reference.",
+    "status": "open"
+  },
+  {
+    "id": "waffenwurf-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open",
+    "category": "error"
+  },
+  {
+    "id": "windmuehle-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html",
+    "field": "Voraussetzungen",
+    "raw_text": "GE 15 oder KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open",
+    "category": "error"
+  },
+  {
+    "id": "wuchtiger-wurf-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open",
+    "category": "error"
+  },
+  {
+    "id": "wuergegriff-matching-style-paragraph",
+    "rule_id": "normalize-matching-style-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html",
+    "field": "Passende Kampfstile",
+    "raw_text": "Passende Kampfstile: Unauer Schule · Zyklopäisches Ringen",
+    "description": "The wiki uses a paragraph with a plural field label instead of the older table format.",
+    "status": "open"
+  },
+  {
+    "id": "zertruemmern-kk15-spacing",
+    "rule_id": "normalize-attribute-threshold-spacing",
+    "url": "https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html",
+    "field": "Voraussetzungen",
+    "raw_text": "KK15",
+    "description": "The wiki omits the space between the attribute abbreviation and value.",
+    "status": "open",
+    "category": "error"
+  }
+]

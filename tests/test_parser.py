@@ -260,3 +260,46 @@ def test_matching_style_paragraph_adds_enables_edges(tmp_path, monkeypatch):
     assert edge["source"] == "sf:test-stil"
     assert edge["target"] == "sf:extended"
     assert edge["label"] == "Test-Stil"
+
+
+def test_multi_stage_reference_without_stage_creates_edges_for_each_stage(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Ausfall", "title": "Ausfall I-II"},
+            {
+                "name": "Machtvoller_Ausfall",
+                "title": "Machtvoller Ausfall",
+                "prereq": '<a href="KSF_Ausfall.html">Ausfall</a>',
+            },
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:machtvoller-ausfall"]
+    assert {edge["source"] for edge in edges} == {"sf:ausfall:1", "sf:ausfall:2"}
+    assert not any(node["id"] == "sf:ausfall" for node in graph["nodes"])
+    review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
+    assert "Ambiguous stage reference without stage number: 'Ausfall'" not in review
+
+
+def test_linked_multi_stage_reference_with_suffix_creates_edges_for_each_stage(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "KSF_Finte", "title": "Finte I-III"},
+            {
+                "name": "ESF_Antaeuschen",
+                "title": "Antäuschen",
+                "prereq": '<a href="KSF_Finte.html">Finte I/II/III</a> (je nach Antäuschen-Stufe)',
+            },
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:antaeuschen"]
+    assert {edge["source"] for edge in edges} == {"sf:finte:1", "sf:finte:2", "sf:finte:3"}
+    assert not any(node["id"] == "sf:finte" for node in graph["nodes"])
+    review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
+    assert "Ambiguous stage reference without stage number: 'Finte" not in review
+    assert "Complex reference interpreted as finte" not in review

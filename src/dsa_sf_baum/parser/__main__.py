@@ -193,14 +193,19 @@ def main() -> None:
             if value is not None:
                 node[key] = value
 
-    def resolve_sf_reference(raw: str, links: dict[str, str], current_slug: str) -> tuple[str, str, str]:
-        """Resolve a condition to (node_id, label, edge_kind)."""
+    def resolve_sf_reference(
+        raw: str, links: dict[str, str], current_slug: str
+    ) -> list[tuple[str, str, str]]:
+        """Resolve a condition to stage-specific node references."""
         text = re.sub(r"^(?:Sonderfertigkeit|SF)\s+", "", raw, flags=re.IGNORECASE).strip()
         match = SF_STAGE_RE.match(text)
         base = match.group(1).strip()
         stage = match.group(2).upper() if match.group(2) else None
 
         target_url = links.get(raw) or links.get(text) or links.get(base)
+        if target_url is None:
+            anchor_text = re.sub(r"\s*\([^)]*\)\s*$", "", text).strip()
+            target_url = links.get(anchor_text)
         slug = None
         stages: list[int] = []
         if target_url and target_url in url_to_slug:
@@ -226,23 +231,20 @@ def main() -> None:
         if slug is None:
             node_id = f"sfext:{slugify(base)}"
             add_node(node_id, raw, "external", external=True)
-            return node_id, raw, "sf"
+            return [(node_id, raw, "sf")]
 
         base_label = sf_index[slug]["base"]
-        if stage:
-            node_id = f"sf:{slug}:{roman_to_int(stage)}"
-            label = f"{base_label} {stage}"
-        elif len(stages) > 1:
-            node_id = f"sf:{slug}"
-            label = base_label
-            review.append(f"Ambiguous stage reference without stage number: '{raw}' (on {slug})")
-        else:
-            node_id = f"sf:{slug}"
-            label = base_label
         edge_kind = "stage_chain" if slug == current_slug else "sf"
-        return node_id, label, edge_kind
+        if stage:
+            return [(f"sf:{slug}:{roman_to_int(stage)}", f"{base_label} {stage}", edge_kind)]
+        if len(stages) > 1:
+            return [
+                (f"sf:{slug}:{number}", f"{base_label} {int_to_roman(number)}", edge_kind)
+                for number in stages
+            ]
+        return [(f"sf:{slug}", base_label, edge_kind)]
 
-    def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> dict | None:
+    def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> list[dict] | None:
         text = raw.strip().rstrip(".;").strip()
         if not text:
             return None
@@ -251,18 +253,20 @@ def main() -> None:
             key, value = attr.group(1), attr.group(2)
             node_id = f"attr:{key}:{value}"
             add_node(node_id, f"{key} ≥{value}", "attribute")
-            return {"node": node_id, "kind": "attribute"}
+            return [{"node": node_id, "kind": "attribute"}]
         skill = SKILL_RE.match(text)
         if skill and not re.fullmatch(r"(I|II|III)", skill.group(2)):
             name, value = skill.group(1).strip(), skill.group(2)
             node_id = f"skill:{slugify(name)}:{value}"
             add_node(node_id, f"{name} ≥{value}", "skill")
-            return {"node": node_id, "kind": "skill"}
+            return [{"node": node_id, "kind": "skill"}]
         if re.search(r"[A-Za-zÄÖÜäöü]", text):
-            node_id, label, edge_kind = resolve_sf_reference(text, links, current_slug)
-            node_type = "external" if node_id.startswith("sfext:") else "sf"
-            add_node(node_id, label, node_type)
-            return {"node": node_id, "kind": edge_kind}
+            conditions = []
+            for node_id, label, edge_kind in resolve_sf_reference(text, links, current_slug):
+                node_type = "external" if node_id.startswith("sfext:") else "sf"
+                add_node(node_id, label, node_type)
+                conditions.append({"node": node_id, "kind": edge_kind, "label": label})
+            return conditions
         return None
 
     # second pass: parse every detail page
@@ -318,24 +322,35 @@ def main() -> None:
                 alternatives = re.split(r"\s+oder\s+|\s+/\s+|/(?=\s*SF\s+)", part, flags=re.IGNORECASE)
                 for alt_index, alternative in enumerate(alternatives):
                     mode = "or" if alt_index > 0 else "and"
-                    condition = classify_condition(alternative, links, slug)
-                    if condition is None and re.search(r"\s+und\s+", alternative, re.IGNORECASE):
+                    conditions = classify_condition(alternative, links, slug)
+                    if not conditions and re.search(r"\s+und\s+", alternative, re.IGNORECASE):
                         # try splitting conjunctive conditions that did not classify as a whole
                         for sub in re.split(r"\s+und\s+", alternative, flags=re.IGNORECASE):
-                            sub_condition = classify_condition(sub, links, slug)
-                            if sub_condition:
+                            sub_conditions = classify_condition(sub, links, slug) or []
+                            for sub_condition in sub_conditions:
+                                label = (
+                                    sub_condition.get("label", sub.strip())
+                                    if len(sub_conditions) > 1
+                                    else sub.strip()
+                                )
                                 edges.append({"source": sub_condition["node"], "target": node_id,
-                                              "kind": sub_condition["kind"], "mode": "and", "label": sub.strip()})
+                                              "kind": sub_condition["kind"], "mode": "and", "label": label})
                                 if sub_condition["kind"] == "stage_chain":
                                     explicit_chains.add((sub_condition["node"], node_id))
                         continue
-                    if condition is None:
+                    if not conditions:
                         review.append(f"Unparseable: '{alternative.strip()}' in {title} ({url})")
                         continue
-                    edges.append({"source": condition["node"], "target": node_id,
-                                  "kind": condition["kind"], "mode": mode, "label": alternative.strip()})
-                    if condition["kind"] == "stage_chain":
-                        explicit_chains.add((condition["node"], node_id))
+                    for condition in conditions:
+                        label = (
+                            condition.get("label", alternative.strip())
+                            if len(conditions) > 1
+                            else alternative.strip()
+                        )
+                        edges.append({"source": condition["node"], "target": node_id,
+                                      "kind": condition["kind"], "mode": mode, "label": label})
+                        if condition["kind"] == "stage_chain":
+                            explicit_chains.add((condition["node"], node_id))
 
         # implicit stage chains where the previous stage is not named explicitly
         if len(page_stages) > 1:

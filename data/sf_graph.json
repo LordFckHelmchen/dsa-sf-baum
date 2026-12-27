@@ -2,7 +2,7 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 286,
-  "nodes": 382,
+  "nodes": 381,
   "edges": 879
  },
  "nodes": [
@@ -2703,12 +2703,6 @@
    "external": true
   },
   {
-   "id": "sfext:kk15",
-   "label": "KK15",
-   "type": "external",
-   "external": true
-  },
-  {
    "id": "sfext:ko-13-stufe",
    "label": "KO 13; Stufe II",
    "type": "external",
@@ -4325,6 +4319,13 @@
   },
   {
    "source": "attr:KK:15",
+   "target": "sf:waffenwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK15"
+  },
+  {
+   "source": "attr:KK:15",
    "target": "sf:weitwurf",
    "kind": "attribute",
    "mode": "and",
@@ -4332,10 +4333,31 @@
   },
   {
    "source": "attr:KK:15",
+   "target": "sf:windmuehle",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK15"
+  },
+  {
+   "source": "attr:KK:15",
    "target": "sf:wuchtschlag:2",
    "kind": "attribute",
    "mode": "and",
    "label": "KK 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:zertruemmern",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK15"
   },
   {
    "source": "attr:KK:15",
@@ -8641,34 +8663,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "IN 13; Stufe II; IN 15"
-  },
-  {
-   "source": "sfext:kk15",
-   "target": "sf:waffenwurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "KK15"
-  },
-  {
-   "source": "sfext:kk15",
-   "target": "sf:windmuehle",
-   "kind": "sf",
-   "mode": "or",
-   "label": "KK15"
-  },
-  {
-   "source": "sfext:kk15",
-   "target": "sf:wuchtiger-wurf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "KK15"
-  },
-  {
-   "source": "sfext:kk15",
-   "target": "sf:zertruemmern",
-   "kind": "sf",
-   "mode": "and",
-   "label": "KK15"
   },
   {
    "source": "sfext:ko-13-stufe",

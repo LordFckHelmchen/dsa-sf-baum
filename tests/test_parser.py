@@ -303,3 +303,24 @@ def test_linked_multi_stage_reference_with_suffix_creates_edges_for_each_stage(t
     review = (tmp_path / "data" / "review_list.md").read_text(encoding="utf-8")
     assert "Ambiguous stage reference without stage number: 'Finte" not in review
     assert "Complex reference interpreted as finte" not in review
+
+
+def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "Windmuehle",
+                "title": "Windmühle",
+                "prereq": "GE 15 oder KK15",
+            },
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:windmuehle"]
+    assert {(edge["source"], edge["mode"]) for edge in edges} == {
+        ("attr:GE:15", "and"),
+        ("attr:KK:15", "or"),
+    }
+    assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])

@@ -355,11 +355,7 @@ def main() -> None:
                         for sub in re.split(r"\s+und\s+", alternative, flags=re.IGNORECASE):
                             sub_conditions = classify_condition(sub, links, slug) or []
                             for sub_condition in sub_conditions:
-                                label = (
-                                    sub_condition.get("label", sub.strip())
-                                    if len(sub_conditions) > 1
-                                    else sub.strip()
-                                )
+                                label = sub_condition.get("label", sub.strip())
                                 edges.append({"source": sub_condition["node"], "target": node_id,
                                               "kind": sub_condition["kind"], "mode": "and", "label": label})
                                 if sub_condition["kind"] == "stage_chain":
@@ -369,11 +365,7 @@ def main() -> None:
                         review.append(f"Unparseable: '{alternative.strip()}' in {title} ({url})")
                         continue
                     for condition in conditions:
-                        label = (
-                            condition.get("label", alternative.strip())
-                            if len(conditions) > 1
-                            else alternative.strip()
-                        )
+                        label = condition.get("label", alternative.strip())
                         edges.append({"source": condition["node"], "target": node_id,
                                       "kind": condition["kind"], "mode": mode, "label": label})
                         if condition["kind"] == "stage_chain":

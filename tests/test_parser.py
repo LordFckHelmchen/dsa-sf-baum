@@ -75,6 +75,7 @@ def test_sf_prefix_reference_resolves_to_stage_node(tmp_path, monkeypatch):
     assert len(edges) == 1
     assert edges[0]["source"] == "sf:praeziser-schuss-wurf:1"
     assert edges[0]["mode"] == "and"
+    assert edges[0]["label"] == "Präziser Schuss/Wurf I"
     assert not any(node["label"].startswith("SF Präziser") for node in graph["nodes"])
 
 
@@ -323,6 +324,10 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
         ("attr:GE:15", "and"),
         ("attr:KK:15", "or"),
     }
+    assert {edge["source"]: edge["label"] for edge in edges} == {
+        "attr:GE:15": "GE 15",
+        "attr:KK:15": "KK 15",
+    }
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
 
 
@@ -386,6 +391,25 @@ def test_external_conjunctive_sf_reference_omits_prefix_from_node_label(
 
     node = next(node for node in graph["nodes"] if node["id"] == "sfext:anfuehrer")
     assert node["label"] == "Anführer"
+    edge = next(edge for edge in graph["edges"] if edge["source"] == "sfext:anfuehrer")
+    assert edge["label"] == "Anführer"
+
+
+def test_single_external_sf_reference_uses_canonical_edge_label(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "Source",
+                "title": "Source",
+                "prereq": 'SF <a href="Missing.html">Anführer</a>',
+            },
+        ],
+    )
+
+    edge = next(edge for edge in graph["edges"] if edge["target"] == "sf:source")
+    assert edge["label"] == "Anführer"
 
 
 def test_ability_name_with_und_is_not_split(tmp_path, monkeypatch):

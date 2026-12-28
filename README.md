@@ -35,6 +35,8 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
 
 The advanced search opens a multi-select menu for base combat techniques, collective technique labels present in the source data, and `Andere` (SFs without a mappable technique). Collective labels remain separate options and are not expanded into base-technique filters. Selections are combined with OR and include recursive prerequisites; `Zweihänder` is offered as a collective option and also maps to both two-handed categories.
 
+Implicit stage-chain edges are rendered as regular prerequisite edges without an implicit label; their `implicit` metadata remains in the graph data.
+
 The details panel groups matching fighting styles under `Passende Kampfstil-Sonderfertigkeit` with plain style-name sub-bullets.
 
 See `AGENTS.md` for the conventions (Conventional Commits, toolchain, language rules).

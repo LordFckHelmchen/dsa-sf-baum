@@ -225,6 +225,21 @@ def test_collective_technique_options_come_from_raw_data():
     assert result["Andere"] == ["sf:none"]
 
 
+def test_nahkampfkampftechniken_is_merged_with_nahkampftechniken():
+    graph = {
+        "nodes": [
+            {"id": "sf:correct", "label": "Correct", "type": "sf", "techniques": "alle Nahkampftechniken"},
+            {"id": "sf:typo", "label": "Typo", "type": "sf", "techniques": "alle Nahkampfkampftechniken"},
+        ],
+        "edges": [],
+    }
+
+    result = generator.technique_filter(graph)
+
+    assert result["alle Nahkampftechniken"] == ["sf:correct", "sf:typo"]
+    assert "alle Nahkampfkampftechniken" not in result
+
+
 def test_advanced_search_offers_technique_multi_select(tmp_path, monkeypatch):
     graph = sample_graph()
     graph["nodes"][0]["techniques"] = "Schwerter"

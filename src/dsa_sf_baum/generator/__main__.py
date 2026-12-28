@@ -54,6 +54,9 @@ TECHNIQUE_ALIASES = {
     "Zweihänder": ("Zweihandhiebwaffen", "Zweihandschwerter"),
     "Schleudern oder Wurfwaffen": ("Schleudern", "Wurfwaffen"),
 }
+COLLECTIVE_ALIASES = {
+    "alle Nahkampfkampftechniken": "alle Nahkampftechniken",
+}
 
 
 def generic_techniques(base: str, raw: str) -> set[str]:
@@ -66,7 +69,6 @@ def generic_techniques(base: str, raw: str) -> set[str]:
         return techniques
     if base in {
         "alle Nahkampftechniken",
-        "alle Nahkampfkampftechniken",
         "alle Nahkampftechniken mit Parade",
         "alle Nahkampfwaffen",
         "alle Parierwaffen",
@@ -85,6 +87,7 @@ def normalize_techniques(value: str | None) -> set[str]:
     techniques = set()
     for item in re.split(r"\s*,\s*", value):
         base = re.sub(r"\s*\(.*$", "", item.strip()).strip()
+        base = COLLECTIVE_ALIASES.get(base, base)
         if base in TECHNIQUE_ALIASES:
             techniques.update(TECHNIQUE_ALIASES[base])
         elif base in BASE_TECHNIQUES:
@@ -101,8 +104,9 @@ def collective_techniques(value: str | None) -> set[str]:
     for item in re.split(r"\s*,\s*", value):
         raw = item.strip()
         base = re.sub(r"\s*\(.*$", "", raw).strip()
-        if base.startswith("alle") or base in {"Zweihänder", "Schleudern oder Wurfwaffen"}:
-            labels.add(raw)
+        canonical = COLLECTIVE_ALIASES.get(base, base)
+        if canonical.startswith("alle") or canonical in {"Zweihänder", "Schleudern oder Wurfwaffen"}:
+            labels.add(raw.replace(base, canonical, 1))
     return labels
 
 

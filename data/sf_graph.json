@@ -922,7 +922,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html",
    "ap": "20 Abenteuerpunkte",
-   "techniques": "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen"
+   "techniques": "alle Nahkampftechniken, die über einen PA-Wert verfügen"
   },
   {
    "id": "sf:geisterkrieger-stil",

@@ -50,6 +50,16 @@
     "status": "open"
   },
   {
+    "id": "gegenhalten-nahkampfkampftechniken",
+    "rule_id": "normalize-nahkampfkampftechniken",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html",
+    "field": "Kampftechniken",
+    "raw_text": "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen",
+    "description": "The wiki repeats 'Kampf' in the technique label 'Nahkampfkampftechniken' instead of using 'Nahkampftechniken'.",
+    "status": "open"
+  },
+  {
     "id": "geisterkrieger-missing-heading",
     "rule_id": "extract-html-title-for-missing-heading",
     "category": "variant",

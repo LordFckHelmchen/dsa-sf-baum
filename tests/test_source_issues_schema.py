@@ -36,3 +36,15 @@ def test_schema_rejects_invalid_category():
     value[0]["category"] = "unknown"
 
     assert not schema_validator().is_valid(value)
+
+
+def test_nahkampfkampftechniken_source_issue_is_error():
+    issue = next(
+        issue
+        for issue in source_issues()
+        if issue["id"] == "gegenhalten-nahkampfkampftechniken"
+    )
+
+    assert issue["category"] == "error"
+    assert issue["rule_id"] == "normalize-nahkampfkampftechniken"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html"

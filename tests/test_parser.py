@@ -524,6 +524,27 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
 
 
+def test_technique_source_error_is_normalized(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_Gegenhalten",
+                "title": "Gegenhalten",
+                "prereq": "keine",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen</p>"
+                ),
+            }
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sf:gegenhalten")
+    assert node["techniques"] == "alle Nahkampftechniken, die über einen PA-Wert verfügen"
+
+
 def test_attribute_and_skill_levels_share_base_nodes(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

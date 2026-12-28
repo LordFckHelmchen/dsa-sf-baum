@@ -39,43 +39,11 @@ BASE_TECHNIQUES = (
     "Zweihandhiebwaffen",
     "Zweihandschwerter",
 )
-RANGED_TECHNIQUES = frozenset({
-    "Armbrüste",
-    "Blasrohre",
-    "Bögen",
-    "Diskusse",
-    "Schleudern",
-    "Wurfwaffen",
-})
-MELEE_TECHNIQUES = frozenset(BASE_TECHNIQUES) - RANGED_TECHNIQUES
-TWO_HANDED_TECHNIQUES = frozenset({"Zweihandhiebwaffen", "Zweihandschwerter"})
 TECHNIQUE_ALIASES = {
     "Schwert": ("Schwerter",),
     "Zweihänder": ("Zweihandhiebwaffen", "Zweihandschwerter"),
     "Schleudern oder Wurfwaffen": ("Schleudern", "Wurfwaffen"),
 }
-
-
-def generic_techniques(base: str, raw: str) -> set[str]:
-    if base == "alle":
-        return set(BASE_TECHNIQUES)
-    if base == "alle Kampftechniken":
-        techniques = set(BASE_TECHNIQUES)
-        if "außer Lanzen" in raw:
-            techniques.remove("Lanzen")
-        return techniques
-    if base in {
-        "alle Nahkampftechniken",
-        "alle Nahkampftechniken mit Parade",
-        "alle Nahkampfwaffen",
-        "alle Parierwaffen",
-    }:
-        return set(MELEE_TECHNIQUES)
-    if base == "alle Fernkampftechniken":
-        return set(RANGED_TECHNIQUES)
-    if base == "alle Zweihandwaffen":
-        return set(TWO_HANDED_TECHNIQUES)
-    return set()
 
 
 def normalize_techniques(value: str | None) -> set[str]:
@@ -88,8 +56,6 @@ def normalize_techniques(value: str | None) -> set[str]:
             techniques.update(TECHNIQUE_ALIASES[base])
         elif base in BASE_TECHNIQUES:
             techniques.add(base)
-        else:
-            techniques.update(generic_techniques(base, item.strip()))
     return techniques
 
 

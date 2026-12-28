@@ -156,21 +156,15 @@ def test_normalize_techniques_uses_base_names_and_aliases():
         "Wurfwaffen",
     }
     assert generator.normalize_techniques("–") == set()
-    assert generator.normalize_techniques("alle") == set(generator.BASE_TECHNIQUES)
-    melee = generator.normalize_techniques("alle Nahkampftechniken")
-    assert "Raufen" in melee
-    assert "Schwerter" in melee
-    assert "Bögen" not in melee
-    ranged = generator.normalize_techniques("alle Fernkampftechniken")
-    assert "Bögen" in ranged
-    assert "Raufen" not in ranged
-    assert generator.normalize_techniques("alle Zweihandwaffen") == {
-        "Zweihandhiebwaffen",
-        "Zweihandschwerter",
+    assert generator.normalize_techniques("alle") == set()
+    assert generator.normalize_techniques("alle Nahkampftechniken") == set()
+    assert generator.normalize_techniques("alle Fernkampftechniken") == set()
+    assert generator.normalize_techniques("alle Zweihandwaffen") == set()
+    assert generator.collective_techniques("alle Nahkampftechniken") == {"alle Nahkampftechniken"}
+    assert generator.collective_techniques("alle") == {"alle"}
+    assert generator.collective_techniques("alle Kampftechniken (außer Lanzen)") == {
+        "alle Kampftechniken (außer Lanzen)"
     }
-    except_lances = generator.normalize_techniques("alle Kampftechniken (außer Lanzen)")
-    assert "Lanzen" not in except_lances
-    assert "Raufen" in except_lances
     assert generator.normalize_techniques("je nach Kampfstil") == set()
 
 
@@ -223,6 +217,24 @@ def test_collective_technique_options_come_from_raw_data():
     assert result["alle (nur improvisierte Waffen)"] == ["sf:qualified"]
     assert result["Zweihänder"] == ["sf:two"]
     assert result["Andere"] == ["sf:none"]
+
+
+def test_base_filter_does_not_expand_collective_techniques():
+    graph = {
+        "nodes": [
+            {"id": "sf:blaster", "label": "Blaster", "type": "sf", "techniques": "Blasrohre"},
+            {"id": "sf:dragon", "label": "Dragon", "type": "sf", "techniques": "alle"},
+            {"id": "sf:birkholt-stil", "label": "Birkholt", "type": "sf", "techniques": "Schwerter"},
+        ],
+        "edges": [
+            {"source": "sf:birkholt-stil", "target": "sf:dragon", "kind": "enables", "mode": "and"},
+        ],
+    }
+
+    result = generator.technique_filter(graph)
+
+    assert result["Blasrohre"] == ["sf:blaster"]
+    assert result["alle"] == ["sf:birkholt-stil", "sf:dragon"]
 
 
 def test_advanced_search_offers_technique_multi_select(tmp_path, monkeypatch):

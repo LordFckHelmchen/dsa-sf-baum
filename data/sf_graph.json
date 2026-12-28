@@ -2,103 +2,43 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 288,
-  "nodes": 378,
+  "nodes": 357,
   "edges": 883
  },
  "nodes": [
   {
-   "id": "attr:FF:13",
-   "label": "FF ≥13",
+   "id": "attr:FF",
+   "label": "FF",
    "type": "attribute"
   },
   {
-   "id": "attr:FF:15",
-   "label": "FF ≥15",
+   "id": "attr:GE",
+   "label": "GE",
    "type": "attribute"
   },
   {
-   "id": "attr:FF:17",
-   "label": "FF ≥17",
+   "id": "attr:IN",
+   "label": "IN",
    "type": "attribute"
   },
   {
-   "id": "attr:GE:13",
-   "label": "GE ≥13",
+   "id": "attr:KK",
+   "label": "KK",
    "type": "attribute"
   },
   {
-   "id": "attr:GE:14",
-   "label": "GE ≥14",
+   "id": "attr:KL",
+   "label": "KL",
    "type": "attribute"
   },
   {
-   "id": "attr:GE:15",
-   "label": "GE ≥15",
+   "id": "attr:KO",
+   "label": "KO",
    "type": "attribute"
   },
   {
-   "id": "attr:GE:17",
-   "label": "GE ≥17",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:IN:13",
-   "label": "IN ≥13",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:IN:15",
-   "label": "IN ≥15",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:IN:17",
-   "label": "IN ≥17",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KK:13",
-   "label": "KK ≥13",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KK:15",
-   "label": "KK ≥15",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KK:17",
-   "label": "KK ≥17",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KL:12",
-   "label": "KL ≥12",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KO:13",
-   "label": "KO ≥13",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KO:14",
-   "label": "KO ≥14",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:KO:15",
-   "label": "KO ≥15",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:MU:13",
-   "label": "MU ≥13",
-   "type": "attribute"
-  },
-  {
-   "id": "attr:MU:15",
-   "label": "MU ≥15",
+   "id": "attr:MU",
+   "label": "MU",
    "type": "attribute"
   },
   {
@@ -2769,2080 +2709,2035 @@
    "external": true
   },
   {
-   "id": "skill:fahrzeuge:10",
-   "label": "Fahrzeuge ≥10",
+   "id": "skill:fahrzeuge",
+   "label": "Fahrzeuge",
    "type": "skill"
   },
   {
-   "id": "skill:fliegen:10",
-   "label": "Fliegen ≥10",
+   "id": "skill:fliegen",
+   "label": "Fliegen",
    "type": "skill"
   },
   {
-   "id": "skill:koerperbeherrschung:12",
-   "label": "Körperbeherrschung ≥12",
+   "id": "skill:koerperbeherrschung",
+   "label": "Körperbeherrschung",
    "type": "skill"
   },
   {
-   "id": "skill:koerperbeherrschung:4",
-   "label": "Körperbeherrschung ≥4",
+   "id": "skill:kriegskunst",
+   "label": "Kriegskunst",
    "type": "skill"
   },
   {
-   "id": "skill:koerperbeherrschung:8",
-   "label": "Körperbeherrschung ≥8",
+   "id": "skill:mechanik",
+   "label": "Mechanik",
    "type": "skill"
   },
   {
-   "id": "skill:kriegskunst:10",
-   "label": "Kriegskunst ≥10",
+   "id": "skill:reiten",
+   "label": "Reiten",
    "type": "skill"
   },
   {
-   "id": "skill:kriegskunst:4",
-   "label": "Kriegskunst ≥4",
+   "id": "skill:schwimmen",
+   "label": "Schwimmen",
    "type": "skill"
   },
   {
-   "id": "skill:kriegskunst:6",
-   "label": "Kriegskunst ≥6",
+   "id": "skill:selbstbeherrschung",
+   "label": "Selbstbeherrschung",
    "type": "skill"
   },
   {
-   "id": "skill:kriegskunst:8",
-   "label": "Kriegskunst ≥8",
+   "id": "skill:sinnesschaerfe",
+   "label": "Sinnesschärfe",
    "type": "skill"
   },
   {
-   "id": "skill:mechanik:4",
-   "label": "Mechanik ≥4",
+   "id": "skill:tierkunde",
+   "label": "Tierkunde",
    "type": "skill"
   },
   {
-   "id": "skill:reiten:10",
-   "label": "Reiten ≥10",
-   "type": "skill"
-  },
-  {
-   "id": "skill:reiten:14",
-   "label": "Reiten ≥14",
-   "type": "skill"
-  },
-  {
-   "id": "skill:schwimmen:4",
-   "label": "Schwimmen ≥4",
-   "type": "skill"
-  },
-  {
-   "id": "skill:selbstbeherrschung:4",
-   "label": "Selbstbeherrschung ≥4",
-   "type": "skill"
-  },
-  {
-   "id": "skill:sinnesschaerfe:12",
-   "label": "Sinnesschärfe ≥12",
-   "type": "skill"
-  },
-  {
-   "id": "skill:sinnesschaerfe:8",
-   "label": "Sinnesschärfe ≥8",
-   "type": "skill"
-  },
-  {
-   "id": "skill:tierkunde:10",
-   "label": "Tierkunde ≥10",
-   "type": "skill"
-  },
-  {
-   "id": "skill:tierkunde:6",
-   "label": "Tierkunde ≥6",
-   "type": "skill"
-  },
-  {
-   "id": "skill:tierkunde:8",
-   "label": "Tierkunde ≥8",
-   "type": "skill"
-  },
-  {
-   "id": "skill:verbergen:6",
-   "label": "Verbergen ≥6",
+   "id": "skill:verbergen",
+   "label": "Verbergen",
    "type": "skill"
   }
  ],
  "edges": [
   {
-   "source": "attr:FF:13",
+   "source": "attr:FF",
    "target": "sf:armbrust-ueberdrehen",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:FF:13",
+   "source": "attr:FF",
    "target": "sf:ayshara-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:FF:13",
+   "source": "attr:FF",
    "target": "sf:ballistischer-schuss",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:FF:13",
-   "target": "sf:fixierungsschuss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:geschossabwehr:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:gezielter-schuss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:irbrasch-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:kettenkugelkampf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:neersand-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:odilmar-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:rueckendeckung",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:schnellladen-kampftechnik",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:schnellziehen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:valaria-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:weitwurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:13",
-   "target": "sf:wulfgar-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 13"
-  },
-  {
-   "source": "attr:FF:15",
+   "source": "attr:FF",
    "target": "sf:eisenhagel:1",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 15"
+   "label": "FF ≥15"
   },
   {
-   "source": "attr:FF:15",
-   "target": "sf:geschossabwehr:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 15"
-  },
-  {
-   "source": "attr:FF:15",
-   "target": "sf:kernschuss:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF 15"
-  },
-  {
-   "source": "attr:FF:17",
+   "source": "attr:FF",
    "target": "sf:eisenhagel:2",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 17"
+   "label": "FF ≥17"
   },
   {
-   "source": "attr:FF:17",
+   "source": "attr:FF",
+   "target": "sf:fixierungsschuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF ≥13"
+  },
+  {
+   "source": "attr:FF",
+   "target": "sf:geschossabwehr:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF ≥13"
+  },
+  {
+   "source": "attr:FF",
+   "target": "sf:geschossabwehr:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF ≥15"
+  },
+  {
+   "source": "attr:FF",
    "target": "sf:geschossabwehr:3",
    "kind": "attribute",
    "mode": "and",
-   "label": "FF 17"
+   "label": "FF ≥17"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:achazschleicher-stil",
+   "source": "attr:FF",
+   "target": "sf:gezielter-schuss",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:adersin-stil",
+   "source": "attr:FF",
+   "target": "sf:irbrasch-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:adoru-stil",
+   "source": "attr:FF",
+   "target": "sf:kernschuss:1",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥15"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:al-drakorhim-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:alter-adersin-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:amazonen-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:ardariten-stil-passiv",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:auf-distanz-halten:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:balboram-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:beidhaendiger-kampf:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:blitzreflexe",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:blutgraetsche",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:bornlaendisches-raufen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:bruthueter-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:cerrano-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:comante-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:dajin-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:distelritter",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:dschungelschleicher-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:durchgezogener-tritt:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:efferdanez-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:einhaendiger-kampf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:eisenfaust",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:eroscham-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:fasarer-blutgruben-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:fedorino-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:festnageln",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:finte:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:gareth-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:gezielter-angriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:gladiatoren-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:graetsche",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:hand-borons-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:hruruzat-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:hylailos-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:ishannah-al-kira-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:kampf-im-wasser",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
+   "source": "attr:FF",
    "target": "sf:kettenkugelkampf",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:klingenfaenger",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:klippag-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:kreuzblock",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:leddici-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:marwan-sahib-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:meister-der-improvisierten-waffen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:metessa-galora-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
+   "source": "attr:FF",
    "target": "sf:neersand-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:oloranthe-della-cerrano-stil",
+   "source": "attr:FF",
+   "target": "sf:odilmar-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:ottajasko-rekker-stil",
+   "source": "attr:FF",
+   "target": "sf:rueckendeckung",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:phexcaer-gossen-stil",
+   "source": "attr:FF",
+   "target": "sf:schnellladen-kampftechnik",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:pikenwall",
+   "source": "attr:FF",
+   "target": "sf:schnellziehen",
    "kind": "attribute",
    "mode": "and",
-   "label": "GE 13"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:GE:13",
-   "target": "sf:praeziser-stich:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:prem-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:punin-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:rahjakavalier-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:rhodenstein-stil-passiv",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:rondras-schutz-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:rondras-trutz-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:scanlail-ni-uinin-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:seekrieger-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:seesoldaten-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:sefirasab-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:sippenkrieger-stil-des-windhags",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:tannhaus-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:tarisharim-stil-passiv",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:tierkrieger-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:tulamidischer-balayan-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:unterlaufen:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:vinsalt-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:vorstoss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:winhall-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:wurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:13",
-   "target": "sf:zweihandwaffen-kampf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 13"
-  },
-  {
-   "source": "attr:GE:14",
-   "target": "sf:myrmidonen-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 14"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:angetaeuschter-angriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:auf-distanz-halten:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:aufspiessen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:beidhaendiger-kampf:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:beschuetzer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:durchgezogener-tritt:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:entwaffnen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:finte:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:klingensturm",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:klingentaenzer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:meisterparade",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:praeziser-stich:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:riposte",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:rundumschlag:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:spiessgespann",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:sprungangriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:unterlaufen:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:vollkommener-beschuetzer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:vorbeiziehen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:windmuehle",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:wirbelangriff:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:zweifacher-reiterangriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:15",
-   "target": "sf:zweihandwaffen-doppelschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 15"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:durchgezogener-tritt:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:finte:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:machtvolle-meisterparade",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:meisterlicher-klingentaenzer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:praeziser-stich:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:rundumschlag:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:GE:17",
-   "target": "sf:wirbelangriff:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "GE 17"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:animisten-stil-der-tapo-tikaute",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:aufmerksamkeit",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:baburin-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:ballistischer-schuss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:doppelangriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:ederion-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:eslamsgrund-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:kampfreflexe:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:meisterliches-ausweichen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:nachladespezialist-kampftechnik",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:praeziser-schuss-wurf:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:sappeur-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:unauer-schule",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:13",
-   "target": "sf:verteidigungshaltung",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 13"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:angriff-nach-hinten",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:blindkampf:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:defensives-verhalten",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:extremschuss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:feindgespuer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:kampfreflexe:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:praeziser-schuss-wurf:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
-   "target": "sf:scharfschuetze:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 15"
-  },
-  {
-   "source": "attr:IN:15",
+   "source": "attr:FF",
    "target": "sf:valaria-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "IN 15"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:IN:17",
-   "target": "sf:blindkampf:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 17"
-  },
-  {
-   "source": "attr:IN:17",
-   "target": "sf:kampfreflexe:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 17"
-  },
-  {
-   "source": "attr:IN:17",
-   "target": "sf:klingentaenzer",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 17"
-  },
-  {
-   "source": "attr:IN:17",
-   "target": "sf:praeziser-schuss-wurf:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 17"
-  },
-  {
-   "source": "attr:IN:17",
-   "target": "sf:scharfschuetze:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN 17"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:aufliegende-klinge",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:bannstrahler-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:beni-uchak-ni-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:betaeubungsschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:betaeubungswurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:binden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:bornlaendisches-raufen",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:boxer-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:cendrasch-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:doppelangriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:eisenfaust",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:ellbogenangriff:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:fasarer-blutgruben-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:festnageln",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:fussfeger",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:gladiatoren-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:hammerfaust-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:hardas-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:herunterstossen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:kettenkugelkampf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:meister-der-improvisierten-waffen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:mercenario-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:neersand-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:ottajasko-rekker-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:pelleas-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:phexcaer-gossen-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:querschuss:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:rabengarde-stil-passiv",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:rondras-schutz-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:rondras-trutz-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:schildspalter",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:schildstoss",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:schwinger",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:schwitzkasten",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:sonnenlegion-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:thorwal-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:tierkrieger-stil",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:umwickeln",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:wuchtschlag:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:xorlosch-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:yppolitaner-stil-passiv",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:zu-fall-bringen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:13",
-   "target": "sf:zyklopaeisches-ringen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 13"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:auflaufen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:aufspiessen",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:drehschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:drehwurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:ellbogenangriff:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:harpunieren",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:kraftvoller-speerwurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:lanzenfuehrung",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:maechtiger-rundumschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:meisterparade",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:querschuss:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:reissangriff",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:schildschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:spiessgespann",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:sprungwurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:waffenwurf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
+   "source": "attr:FF",
    "target": "sf:weitwurf",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK 15"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:KK:15",
-   "target": "sf:windmuehle",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:wuchtiger-wurf",
+   "source": "attr:FF",
+   "target": "sf:wulfgar-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK 15"
+   "label": "FF ≥13"
   },
   {
-   "source": "attr:KK:15",
-   "target": "sf:wuchtschlag:2",
+   "source": "attr:GE",
+   "target": "sf:achazschleicher-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK 15"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:KK:15",
-   "target": "sf:zertruemmern",
+   "source": "attr:GE",
+   "target": "sf:adersin-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "KK 15"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:KK:15",
-   "target": "sf:zweihandwaffen-doppelschlag",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:15",
-   "target": "sf:zweihandwaffen-kampf",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 15"
-  },
-  {
-   "source": "attr:KK:17",
-   "target": "sf:ellbogenangriff:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 17"
-  },
-  {
-   "source": "attr:KK:17",
-   "target": "sf:machtvolle-meisterparade",
-   "kind": "attribute",
-   "mode": "or",
-   "label": "KK 17"
-  },
-  {
-   "source": "attr:KK:17",
-   "target": "sf:querschuss:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 17"
-  },
-  {
-   "source": "attr:KK:17",
-   "target": "sf:wuchtschlag:3",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK 17"
-  },
-  {
-   "source": "attr:KL:12",
-   "target": "sf:hornissenschwarm-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KL 12"
-  },
-  {
-   "source": "attr:KL:12",
-   "target": "sf:methumis-stil",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KL 12"
-  },
-  {
-   "source": "attr:KO:13",
-   "target": "sf:belastungsgewoehnung:1",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KO 13"
-  },
-  {
-   "source": "attr:KO:14",
-   "target": "sf:eiserner-widerstand",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KO 14"
-  },
-  {
-   "source": "attr:KO:15",
-   "target": "sf:belastungsgewoehnung:2",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KO 15"
-  },
-  {
-   "source": "attr:MU:13",
+   "source": "attr:GE",
    "target": "sf:adoru-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:aranischer-sippenkrieger-stil",
+   "source": "attr:GE",
+   "target": "sf:al-drakorhim-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:baliho-stil",
+   "source": "attr:GE",
+   "target": "sf:alter-adersin-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:berserkerangriff",
+   "source": "attr:GE",
+   "target": "sf:amazonen-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:birkholt-stil",
+   "source": "attr:GE",
+   "target": "sf:angetaeuschter-angriff",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
+   "source": "attr:GE",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:ardariten-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:auf-distanz-halten:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:auf-distanz-halten:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:aufspiessen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:balboram-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:beidhaendiger-kampf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:beidhaendiger-kampf:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:beschuetzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:blitzreflexe",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:blutgraetsche",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:bornlaendisches-raufen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
    "target": "sf:bruthueter-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:chaz-zchakrr-stil",
+   "source": "attr:GE",
+   "target": "sf:cerrano-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
+   "source": "attr:GE",
+   "target": "sf:comante-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
    "target": "sf:dajin-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:echsenreiter-stil",
+   "source": "attr:GE",
+   "target": "sf:distelritter",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:ederion-stil",
+   "source": "attr:GE",
+   "target": "sf:dschungelschleicher-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:eidechsenkrieger-stil",
+   "source": "attr:GE",
+   "target": "sf:durchgezogener-tritt:1",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:elenvina-stil",
+   "source": "attr:GE",
+   "target": "sf:durchgezogener-tritt:2",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:endijian-stil",
+   "source": "attr:GE",
+   "target": "sf:durchgezogener-tritt:3",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥17"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:eslamsgrund-stil",
+   "source": "attr:GE",
+   "target": "sf:efferdanez-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
+   "source": "attr:GE",
+   "target": "sf:einhaendiger-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:eisenfaust",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:entwaffnen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:eroscham-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
    "target": "sf:fasarer-blutgruben-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:ferdoker-lanzerinnen-stil",
+   "source": "attr:GE",
+   "target": "sf:fedorino-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:festum-stil",
+   "source": "attr:GE",
+   "target": "sf:festnageln",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:gardisten-stil",
+   "source": "attr:GE",
+   "target": "sf:finte:1",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:geisterkrieger-stil",
+   "source": "attr:GE",
+   "target": "sf:finte:2",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:gesichtslose-stil",
+   "source": "attr:GE",
+   "target": "sf:finte:3",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥17"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:golgariten-stil",
+   "source": "attr:GE",
+   "target": "sf:gareth-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:havena-stil",
+   "source": "attr:GE",
+   "target": "sf:gezielter-angriff",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:hornissenschwarm-stil",
+   "source": "attr:GE",
+   "target": "sf:gladiatoren-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:jaeger-der-verfluchten-stil",
+   "source": "attr:GE",
+   "target": "sf:graetsche",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:klinge-drehen",
+   "source": "attr:GE",
+   "target": "sf:hand-borons-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:lanzenangriff",
+   "source": "attr:GE",
+   "target": "sf:hruruzat-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:mantikor-stil",
+   "source": "attr:GE",
+   "target": "sf:hylailos-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:mengbilla-stil",
+   "source": "attr:GE",
+   "target": "sf:ishannah-al-kira-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:methumis-stil",
+   "source": "attr:GE",
+   "target": "sf:kampf-im-wasser",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:miese-tricks",
+   "source": "attr:GE",
+   "target": "sf:kettenkugelkampf",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:neetha-stil",
+   "source": "attr:GE",
+   "target": "sf:klingenfaenger",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:nervoes-machen",
+   "source": "attr:GE",
+   "target": "sf:klingensturm",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:olochtai-stil",
+   "source": "attr:GE",
+   "target": "sf:klingentaenzer",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:plaenkler-stil",
+   "source": "attr:GE",
+   "target": "sf:klippag-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:reizen",
+   "source": "attr:GE",
+   "target": "sf:kreuzblock",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:ritter-des-alten-wegs-stil",
+   "source": "attr:GE",
+   "target": "sf:leddici-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:ritter-des-neuen-pfades-stil",
+   "source": "attr:GE",
+   "target": "sf:machtvolle-meisterparade",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥17"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:rommilys-stil",
+   "source": "attr:GE",
+   "target": "sf:marwan-sahib-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:rosenritter-stil",
+   "source": "attr:GE",
+   "target": "sf:meister-der-improvisierten-waffen",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:sarvinio-della-monte-stil",
+   "source": "attr:GE",
+   "target": "sf:meisterlicher-klingentaenzer",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥17"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:schmerzwut",
+   "source": "attr:GE",
+   "target": "sf:meisterparade",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:seenritter",
+   "source": "attr:GE",
+   "target": "sf:metessa-galora-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
+   "source": "attr:GE",
+   "target": "sf:myrmidonen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥14"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:neersand-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:oloranthe-della-cerrano-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:ottajasko-rekker-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:phexcaer-gossen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:pikenwall",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:praeziser-stich:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:praeziser-stich:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:praeziser-stich:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥17"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:prem-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:punin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rahjakavalier-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rhodenstein-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:riposte",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rondras-schutz-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rondras-trutz-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rundumschlag:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:rundumschlag:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥17"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:scanlail-ni-uinin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:seekrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:seesoldaten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
    "target": "sf:sefirasab-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:sippenkrieger-stil",
+   "source": "attr:GE",
+   "target": "sf:sippenkrieger-stil-des-windhags",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:soeldner-stil",
+   "source": "attr:GE",
+   "target": "sf:spiessgespann",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:soldaten-stil",
+   "source": "attr:GE",
+   "target": "sf:sprungangriff",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥15"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:stammeskrieger-stil",
+   "source": "attr:GE",
+   "target": "sf:tannhaus-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:sturmangriff",
+   "source": "attr:GE",
+   "target": "sf:tarisharim-stil-passiv",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:waldritter-stil",
+   "source": "attr:GE",
+   "target": "sf:tierkrieger-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:13",
-   "target": "sf:zholochai-stil",
+   "source": "attr:GE",
+   "target": "sf:tulamidischer-balayan-stil",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 13"
+   "label": "GE ≥13"
   },
   {
-   "source": "attr:MU:15",
+   "source": "attr:GE",
+   "target": "sf:unterlaufen:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:unterlaufen:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:vinsalt-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:vollkommener-beschuetzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:vorbeiziehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:vorstoss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:windmuehle",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:winhall-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:wirbelangriff:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:wirbelangriff:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥17"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:wurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:zweifacher-reiterangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:zweihandwaffen-doppelschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥15"
+  },
+  {
+   "source": "attr:GE",
+   "target": "sf:zweihandwaffen-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:angriff-nach-hinten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:animisten-stil-der-tapo-tikaute",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:aufmerksamkeit",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:baburin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:ballistischer-schuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:blindkampf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:blindkampf:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥17"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:defensives-verhalten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:doppelangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:ederion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:eslamsgrund-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:extremschuss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:feindgespuer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:kampfreflexe:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:kampfreflexe:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:kampfreflexe:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥17"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:klingentaenzer",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥17"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:meisterliches-ausweichen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:nachladespezialist-kampftechnik",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:praeziser-schuss-wurf:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:praeziser-schuss-wurf:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:praeziser-schuss-wurf:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥17"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:sappeur-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:scharfschuetze:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:scharfschuetze:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥17"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:unauer-schule",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:valaria-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥15"
+  },
+  {
+   "source": "attr:IN",
+   "target": "sf:verteidigungshaltung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:auflaufen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:aufliegende-klinge",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:aufspiessen",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:bannstrahler-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:beni-uchak-ni-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:betaeubungsschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:betaeubungswurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:binden",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:bornlaendisches-raufen",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:boxer-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:cendrasch-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:doppelangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:drehschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:drehwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:eisenfaust",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:ellbogenangriff:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:ellbogenangriff:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:ellbogenangriff:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥17"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:fasarer-blutgruben-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:festnageln",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:fussfeger",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:gladiatoren-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:hammerfaust-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:hardas-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:harpunieren",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:herunterstossen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:kettenkugelkampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:kraftvoller-speerwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:lanzenfuehrung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:machtvolle-meisterparade",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥17"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:maechtiger-rundumschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:meister-der-improvisierten-waffen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:meisterparade",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:mercenario-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:neersand-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:ottajasko-rekker-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:pelleas-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:phexcaer-gossen-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:querschuss:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:querschuss:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:querschuss:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥17"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:rabengarde-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:reissangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:rondras-schutz-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:rondras-trutz-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:schildschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:schildspalter",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:schildstoss",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:schwinger",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:schwitzkasten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:sonnenlegion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:spiessgespann",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:sprungwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:thorwal-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:tierkrieger-stil",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:umwickeln",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:waffenwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:weitwurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:windmuehle",
+   "kind": "attribute",
+   "mode": "or",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:wuchtiger-wurf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:wuchtschlag:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:wuchtschlag:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:wuchtschlag:3",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥17"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:xorlosch-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:yppolitaner-stil-passiv",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:zertruemmern",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:zu-fall-bringen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:zweihandwaffen-doppelschlag",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:zweihandwaffen-kampf",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥15"
+  },
+  {
+   "source": "attr:KK",
+   "target": "sf:zyklopaeisches-ringen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK ≥13"
+  },
+  {
+   "source": "attr:KL",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL ≥12"
+  },
+  {
+   "source": "attr:KL",
+   "target": "sf:methumis-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL ≥12"
+  },
+  {
+   "source": "attr:KO",
+   "target": "sf:belastungsgewoehnung:1",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO ≥13"
+  },
+  {
+   "source": "attr:KO",
+   "target": "sf:belastungsgewoehnung:2",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO ≥15"
+  },
+  {
+   "source": "attr:KO",
+   "target": "sf:eiserner-widerstand",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO ≥14"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:adoru-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:aranischer-sippenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:baliho-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:berserkerangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:birkholt-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:bruthueter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:chaz-zchakrr-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:dajin-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:echsenreiter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:ederion-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:eidechsenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:elenvina-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:endijian-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:eslamsgrund-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:fasarer-blutgruben-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:ferdoker-lanzerinnen-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:festum-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:gardisten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
    "target": "sf:gegenhalten",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 15"
+   "label": "MU ≥15"
   },
   {
-   "source": "attr:MU:15",
+   "source": "attr:MU",
+   "target": "sf:geisterkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:gesichtslose-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:golgariten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
    "target": "sf:hammerschlag",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 15"
+   "label": "MU ≥15"
   },
   {
-   "source": "attr:MU:15",
+   "source": "attr:MU",
+   "target": "sf:havena-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:hornissenschwarm-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:jaeger-der-verfluchten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:klinge-drehen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:lanzenangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:mantikor-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:mengbilla-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:methumis-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:miese-tricks",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:neetha-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:nervoes-machen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
    "target": "sf:offensives-verhalten",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 15"
+   "label": "MU ≥15"
   },
   {
-   "source": "attr:MU:15",
+   "source": "attr:MU",
+   "target": "sf:olochtai-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:plaenkler-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:reizen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:ritter-des-alten-wegs-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:ritter-des-neuen-pfades-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:rommilys-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:rosenritter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:sarvinio-della-monte-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:schmerzwut",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:seenritter",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:sefirasab-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:sippenkrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:soeldner-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:soldaten-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:stammeskrieger-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:sturmangriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
    "target": "sf:todesstoss",
    "kind": "attribute",
    "mode": "and",
-   "label": "MU 15"
+   "label": "MU ≥15"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:waldritter-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "sf:zholochai-stil",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU ≥13"
   },
   {
    "source": "sf:achazschleicher-stil",
@@ -8842,214 +8737,214 @@
    "label": "Wesenszug Zholochai"
   },
   {
-   "source": "skill:fahrzeuge:10",
+   "source": "skill:fahrzeuge",
    "target": "sf:fahrender-schuetze",
    "kind": "skill",
    "mode": "and",
-   "label": "Fahrzeuge 10"
+   "label": "Fahrzeuge ≥10"
   },
   {
-   "source": "skill:fliegen:10",
+   "source": "skill:fliegen",
    "target": "sf:berittener-flugkampf",
    "kind": "skill",
    "mode": "and",
-   "label": "Fliegen 10"
+   "label": "Fliegen ≥10"
   },
   {
-   "source": "skill:koerperbeherrschung:12",
-   "target": "sf:verbessertes-ausweichen:3",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Körperbeherrschung 12"
-  },
-  {
-   "source": "skill:koerperbeherrschung:4",
-   "target": "sf:graetsche",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Körperbeherrschung 4"
-  },
-  {
-   "source": "skill:koerperbeherrschung:4",
-   "target": "sf:prem-stil",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Körperbeherrschung 4"
-  },
-  {
-   "source": "skill:koerperbeherrschung:4",
-   "target": "sf:verbessertes-ausweichen:1",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Körperbeherrschung 4"
-  },
-  {
-   "source": "skill:koerperbeherrschung:8",
+   "source": "skill:koerperbeherrschung",
    "target": "sf:blutgraetsche",
    "kind": "skill",
    "mode": "and",
-   "label": "Körperbeherrschung 8"
+   "label": "Körperbeherrschung ≥8"
   },
   {
-   "source": "skill:koerperbeherrschung:8",
-   "target": "sf:verbessertes-ausweichen:2",
+   "source": "skill:koerperbeherrschung",
+   "target": "sf:graetsche",
    "kind": "skill",
    "mode": "and",
-   "label": "Körperbeherrschung 8"
+   "label": "Körperbeherrschung ≥4"
   },
   {
-   "source": "skill:kriegskunst:10",
-   "target": "sf:erweiterte-drachenkampf-taktik",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 10"
-  },
-  {
-   "source": "skill:kriegskunst:10",
-   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 10"
-  },
-  {
-   "source": "skill:kriegskunst:10",
-   "target": "sf:kha-formation",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 10"
-  },
-  {
-   "source": "skill:kriegskunst:4",
-   "target": "sf:schildwall",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 4"
-  },
-  {
-   "source": "skill:kriegskunst:6",
-   "target": "sf:formation",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 6"
-  },
-  {
-   "source": "skill:kriegskunst:6",
-   "target": "sf:taktik-durchbrechen",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 6"
-  },
-  {
-   "source": "skill:kriegskunst:8",
-   "target": "sf:drachenkampf-taktik",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 8"
-  },
-  {
-   "source": "skill:kriegskunst:8",
-   "target": "sf:taktische-befehle",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 8"
-  },
-  {
-   "source": "skill:kriegskunst:8",
-   "target": "sf:ungeheuer-taktik-einzelne-spezies",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Kriegskunst 8"
-  },
-  {
-   "source": "skill:mechanik:4",
-   "target": "sf:geschuetze-bedienen",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Mechanik 4"
-  },
-  {
-   "source": "skill:reiten:10",
-   "target": "sf:berittener-flugkampf",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Reiten 10"
-  },
-  {
-   "source": "skill:reiten:10",
-   "target": "sf:berittener-kampf",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Reiten 10"
-  },
-  {
-   "source": "skill:reiten:14",
-   "target": "sf:turnierreiterei",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Reiten 14"
-  },
-  {
-   "source": "skill:schwimmen:4",
+   "source": "skill:koerperbeherrschung",
    "target": "sf:prem-stil",
    "kind": "skill",
    "mode": "and",
-   "label": "Schwimmen 4"
+   "label": "Körperbeherrschung ≥4"
   },
   {
-   "source": "skill:selbstbeherrschung:4",
-   "target": "sf:endijian-stil",
+   "source": "skill:koerperbeherrschung",
+   "target": "sf:verbessertes-ausweichen:1",
    "kind": "skill",
    "mode": "and",
-   "label": "Selbstbeherrschung 4"
+   "label": "Körperbeherrschung ≥4"
   },
   {
-   "source": "skill:sinnesschaerfe:12",
-   "target": "sf:blindkampf:2",
+   "source": "skill:koerperbeherrschung",
+   "target": "sf:verbessertes-ausweichen:2",
    "kind": "skill",
    "mode": "and",
-   "label": "Sinnesschärfe 12"
+   "label": "Körperbeherrschung ≥8"
   },
   {
-   "source": "skill:sinnesschaerfe:8",
-   "target": "sf:blindkampf:1",
+   "source": "skill:koerperbeherrschung",
+   "target": "sf:verbessertes-ausweichen:3",
    "kind": "skill",
    "mode": "and",
-   "label": "Sinnesschärfe 8"
+   "label": "Körperbeherrschung ≥12"
   },
   {
-   "source": "skill:tierkunde:10",
-   "target": "sf:erweiterte-drachenkampf-taktik",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Tierkunde 10"
-  },
-  {
-   "source": "skill:tierkunde:6",
-   "target": "sf:blattschuss",
-   "kind": "skill",
-   "mode": "and",
-   "label": "Tierkunde 6"
-  },
-  {
-   "source": "skill:tierkunde:8",
+   "source": "skill:kriegskunst",
    "target": "sf:drachenkampf-taktik",
    "kind": "skill",
    "mode": "and",
-   "label": "Tierkunde 8"
+   "label": "Kriegskunst ≥8"
   },
   {
-   "source": "skill:tierkunde:8",
+   "source": "skill:kriegskunst",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥10"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:erweiterte-ungeheuer-taktik-einzelne-spezies",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥10"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:formation",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥6"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:kha-formation",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥10"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:schildwall",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥4"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:taktik-durchbrechen",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥6"
+  },
+  {
+   "source": "skill:kriegskunst",
+   "target": "sf:taktische-befehle",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Kriegskunst ≥8"
+  },
+  {
+   "source": "skill:kriegskunst",
    "target": "sf:ungeheuer-taktik-einzelne-spezies",
    "kind": "skill",
    "mode": "and",
-   "label": "Tierkunde 8"
+   "label": "Kriegskunst ≥8"
   },
   {
-   "source": "skill:verbergen:6",
+   "source": "skill:mechanik",
+   "target": "sf:geschuetze-bedienen",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Mechanik ≥4"
+  },
+  {
+   "source": "skill:reiten",
+   "target": "sf:berittener-flugkampf",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten ≥10"
+  },
+  {
+   "source": "skill:reiten",
+   "target": "sf:berittener-kampf",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten ≥10"
+  },
+  {
+   "source": "skill:reiten",
+   "target": "sf:turnierreiterei",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Reiten ≥14"
+  },
+  {
+   "source": "skill:schwimmen",
+   "target": "sf:prem-stil",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Schwimmen ≥4"
+  },
+  {
+   "source": "skill:selbstbeherrschung",
+   "target": "sf:endijian-stil",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Selbstbeherrschung ≥4"
+  },
+  {
+   "source": "skill:sinnesschaerfe",
+   "target": "sf:blindkampf:1",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Sinnesschärfe ≥8"
+  },
+  {
+   "source": "skill:sinnesschaerfe",
+   "target": "sf:blindkampf:2",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Sinnesschärfe ≥12"
+  },
+  {
+   "source": "skill:tierkunde",
+   "target": "sf:blattschuss",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde ≥6"
+  },
+  {
+   "source": "skill:tierkunde",
+   "target": "sf:drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde ≥8"
+  },
+  {
+   "source": "skill:tierkunde",
+   "target": "sf:erweiterte-drachenkampf-taktik",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde ≥10"
+  },
+  {
+   "source": "skill:tierkunde",
+   "target": "sf:ungeheuer-taktik-einzelne-spezies",
+   "kind": "skill",
+   "mode": "and",
+   "label": "Tierkunde ≥8"
+  },
+  {
+   "source": "skill:verbergen",
    "target": "sf:versteckte-klinge",
    "kind": "skill",
    "mode": "and",
-   "label": "Verbergen 6"
+   "label": "Verbergen ≥6"
   }
  ]
 }

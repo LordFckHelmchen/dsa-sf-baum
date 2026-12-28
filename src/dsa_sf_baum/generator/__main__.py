@@ -277,7 +277,9 @@ document.getElementById("layout-toggle").addEventListener("click", () => {
 
 function prerequisitesOf(id) {
   return links.filter(l => l.target.id === id).map(l => ({
-    from: l.source.label, kind: l.kind, mode: l.mode, implicit: !!l.implicit
+    from: l.source.label,
+    label: l.kind === "attribute" || l.kind === "skill" ? l.label : null,
+    kind: l.kind, mode: l.mode, implicit: !!l.implicit
   }));
 }
 function isMatchingStylePrerequisite(p) {
@@ -299,7 +301,7 @@ function showDetails(d) {
   if (otherPrereqs.length || matchingStyles.length || hasGenericMatchingStyle) {
     html += "<p><strong>Voraussetzungen:</strong></p><ul>";
     html += otherPrereqs.map(p =>
-      "<li>" + p.from + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("");
+      "<li>" + (p.label || p.from) + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("");
     if (matchingStyles.length || hasGenericMatchingStyle) {
       html += "<li>Passende Kampfstil-Sonderfertigkeit";
       if (matchingStyles.length) {
@@ -448,6 +450,12 @@ document.getElementById("stats").textContent =
 """
 
 
+def prerequisite_label(edge: dict, nodes: dict[str, dict]) -> str:
+    if edge["kind"] in {"attribute", "skill"}:
+        return edge.get("label") or nodes[edge["source"]]["label"]
+    return nodes[edge["source"]]["label"]
+
+
 def fallback_list(graph: dict) -> str:
     nodes = {n["id"]: n for n in graph["nodes"]}
     by_target: dict[str, list[dict]] = {}
@@ -457,7 +465,7 @@ def fallback_list(graph: dict) -> str:
     for target_id in sorted(by_target, key=lambda t: nodes[t]["label"]):
         target = nodes[target_id]
         prereqs = ", ".join(
-            f"{nodes[e['source']]['label']}{' (ODER)' if e['mode'] == 'or' else ''}{' (implizit)' if e.get('implicit') else ''}"
+            f"{prerequisite_label(e, nodes)}{' (ODER)' if e['mode'] == 'or' else ''}{' (implizit)' if e.get('implicit') else ''}"
             for e in by_target[target_id]
         )
         items.append(f"<li><strong>{target['label']}</strong>: {prereqs}</li>")

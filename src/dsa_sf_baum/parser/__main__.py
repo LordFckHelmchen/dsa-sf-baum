@@ -261,15 +261,15 @@ def main() -> None:
         attr = ATTR_RE.match(text)
         if attr:
             key, value = attr.group(1), attr.group(2)
-            node_id = f"attr:{key}:{value}"
-            add_node(node_id, f"{key} ≥{value}", "attribute")
-            return [{"node": node_id, "kind": "attribute", "label": f"{key} {value}"}]
+            node_id = f"attr:{key}"
+            add_node(node_id, key, "attribute")
+            return [{"node": node_id, "kind": "attribute", "label": f"{key} ≥{value}"}]
         skill = SKILL_RE.match(text)
         if skill and not re.fullmatch(r"(I|II|III)", skill.group(2)):
             name, value = skill.group(1).strip(), skill.group(2)
-            node_id = f"skill:{slugify(name)}:{value}"
-            add_node(node_id, f"{name} ≥{value}", "skill")
-            return [{"node": node_id, "kind": "skill", "label": f"{name} {value}"}]
+            node_id = f"skill:{slugify(name)}"
+            add_node(node_id, name, "skill")
+            return [{"node": node_id, "kind": "skill", "label": f"{name} ≥{value}"}]
         if re.search(r"[A-Za-zÄÖÜäöü]", text):
             conditions = []
             resolved = resolve_sf_reference(text, links, current_slug)

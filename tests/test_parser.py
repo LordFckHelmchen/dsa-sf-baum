@@ -92,10 +92,10 @@ def test_praeziser_schuss_source_variant_uses_stage_chain(tmp_path, monkeypatch)
 
     assert not any(node["id"] == "sfext:praeziser-schuss" for node in graph["nodes"])
     assert {(edge["source"], edge["target"], edge["kind"]) for edge in graph["edges"]} == {
-        ("attr:IN:13", "sf:praeziser-schuss-wurf:1", "attribute"),
-        ("attr:IN:15", "sf:praeziser-schuss-wurf:2", "attribute"),
+        ("attr:IN", "sf:praeziser-schuss-wurf:1", "attribute"),
+        ("attr:IN", "sf:praeziser-schuss-wurf:2", "attribute"),
         ("sf:praeziser-schuss-wurf:1", "sf:praeziser-schuss-wurf:2", "stage_chain"),
-        ("attr:IN:17", "sf:praeziser-schuss-wurf:3", "attribute"),
+        ("attr:IN", "sf:praeziser-schuss-wurf:3", "attribute"),
         ("sf:praeziser-schuss-wurf:2", "sf:praeziser-schuss-wurf:3", "stage_chain"),
     }
     assert {
@@ -119,8 +119,8 @@ def test_belastungsgewoehnung_comma_stage_marker_uses_stage_chain(tmp_path, monk
 
     assert not any(node["id"] == "sfext:ko-13-stufe" for node in graph["nodes"])
     assert {(edge["source"], edge["target"], edge["kind"]) for edge in graph["edges"]} == {
-        ("attr:KO:13", "sf:belastungsgewoehnung:1", "attribute"),
-        ("attr:KO:15", "sf:belastungsgewoehnung:2", "attribute"),
+        ("attr:KO", "sf:belastungsgewoehnung:1", "attribute"),
+        ("attr:KO", "sf:belastungsgewoehnung:2", "attribute"),
         ("sf:belastungsgewoehnung:1", "sf:belastungsgewoehnung:2", "stage_chain"),
     }
     assert {
@@ -514,14 +514,46 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
 
     edges = [edge for edge in graph["edges"] if edge["target"] == "sf:windmuehle"]
     assert {(edge["source"], edge["mode"]) for edge in edges} == {
-        ("attr:GE:15", "and"),
-        ("attr:KK:15", "or"),
+        ("attr:GE", "and"),
+        ("attr:KK", "or"),
     }
     assert {edge["source"]: edge["label"] for edge in edges} == {
-        "attr:GE:15": "GE 15",
-        "attr:KK:15": "KK 15",
+        "attr:GE": "GE ≥15",
+        "attr:KK": "KK ≥15",
     }
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
+
+
+def test_attribute_and_skill_levels_share_base_nodes(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "First", "title": "First", "prereq": "GE 13"},
+            {"name": "Second", "title": "Second", "prereq": "GE 15"},
+            {"name": "SkillFirst", "title": "Skill First", "prereq": "Körperbeherrschung 4"},
+            {"name": "SkillSecond", "title": "Skill Second", "prereq": "Körperbeherrschung 8"},
+        ],
+    )
+
+    assert {
+        (node["id"], node["label"])
+        for node in graph["nodes"]
+        if node["type"] in {"attribute", "skill"}
+    } == {
+        ("attr:GE", "GE"),
+        ("skill:koerperbeherrschung", "Körperbeherrschung"),
+    }
+    assert {
+        (edge["source"], edge["target"], edge["label"])
+        for edge in graph["edges"]
+        if edge["kind"] in {"attribute", "skill"}
+    } == {
+        ("attr:GE", "sf:first", "GE ≥13"),
+        ("attr:GE", "sf:second", "GE ≥15"),
+        ("skill:koerperbeherrschung", "sf:skill-first", "Körperbeherrschung ≥4"),
+        ("skill:koerperbeherrschung", "sf:skill-second", "Körperbeherrschung ≥8"),
+    }
 
 
 def test_conjunctive_attributes_create_separate_edges(tmp_path, monkeypatch):
@@ -533,8 +565,8 @@ def test_conjunctive_attributes_create_separate_edges(tmp_path, monkeypatch):
 
     edges = [edge for edge in graph["edges"] if edge["target"] == "sf:meister"]
     assert {(edge["source"], edge["mode"]) for edge in edges} == {
-        ("attr:GE:13", "and"),
-        ("attr:KK:13", "and"),
+        ("attr:GE", "and"),
+        ("attr:KK", "and"),
     }
     assert not any(node["id"] == "sfext:ge-13-und-kk-13" for node in graph["nodes"])
 

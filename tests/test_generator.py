@@ -27,15 +27,15 @@ def sample_graph():
         "meta": {"source": "test", "detail_pages": 1, "nodes": 2, "edges": 1},
         "nodes": [
             {"id": "sf:alpha", "label": "Alpha", "type": "sf"},
-            {"id": "attr:GE:13", "label": "GE ≥13", "type": "attribute"},
+            {"id": "attr:GE", "label": "GE", "type": "attribute"},
         ],
         "edges": [
             {
-                "source": "attr:GE:13",
+                "source": "attr:GE",
                 "target": "sf:alpha",
                 "kind": "attribute",
                 "mode": "and",
-                "label": "GE 13",
+                "label": "GE ≥13",
             }
         ],
     }
@@ -66,6 +66,21 @@ def test_generated_html_embeds_graph_and_fallback_list(tmp_path, monkeypatch):
     assert "Abhängigkeiten (Liste)" in html
     assert "Alpha" in html
     assert "GE ≥13" in html
+
+
+def test_details_use_edge_label_for_attribute_thresholds(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    match = re.search(r"function prerequisitesOf\(id\) \{(.*?)\n\}", html, re.DOTALL)
+    assert match is not None
+    assert "l.label" in match.group(1)
+    assert "p.label || p.from" in html
+
+
+def test_fallback_list_uses_attribute_edge_threshold():
+    fallback = generator.fallback_list(sample_graph())
+
+    assert "GE ≥13" in fallback
 
 
 def test_deselecting_node_and_background_hide_details(tmp_path, monkeypatch):

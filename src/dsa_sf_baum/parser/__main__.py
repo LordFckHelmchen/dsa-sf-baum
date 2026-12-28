@@ -342,6 +342,8 @@ def main() -> None:
         ap_text = html_to_text(ap_html)[0] if ap_html else None
         tech_html = extract_field(page_html, "Kampftechniken")
         tech_text = html_to_text(tech_html)[0] if tech_html else None
+        if tech_text:
+            tech_text, _ = apply_rules(tech_text, scope="technique_text")
 
         def target_node(stage_roman: str | None) -> tuple[str, str]:
             if stage_roman:

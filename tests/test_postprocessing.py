@@ -15,6 +15,22 @@ def test_compact_attribute_rule_contract():
     assert apply_rules("KK 15") == ("KK 15", [])
 
 
+def test_nahkampfkampftechniken_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-nahkampfkampftechniken")
+    text = "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen"
+
+    assert rule.scope == "technique_text"
+    assert apply_rules(text, scope="technique_text") == (
+        "alle Nahkampftechniken, die über einen PA-Wert verfügen",
+        [rule.id],
+    )
+    assert apply_rules("alle Nahkampftechniken", scope="technique_text") == (
+        "alle Nahkampftechniken",
+        [],
+    )
+    assert apply_rules(text) == (text, [])
+
+
 def test_praeziser_schuss_short_name_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-praeziser-schuss-reference")
     text = "IN 15, Präziser Schuss I; Stufe III: IN 17, Präziser Schuss II"

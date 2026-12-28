@@ -60,7 +60,7 @@ def test_generated_html_embeds_graph_and_fallback_list(tmp_path, monkeypatch):
     graph = sample_graph()
     html = run_generator(tmp_path, monkeypatch, graph)
 
-    match = re.search(r"const GRAPH = (\{.*?\});\nconst COLORS", html, re.DOTALL)
+    match = re.search(r"const GRAPH = (\{.*?\});\nconst TECHNIQUE_FILTER", html, re.DOTALL)
     assert match is not None
     assert json.loads(match.group(1)) == graph
     assert "Abhängigkeiten (Liste)" in html
@@ -143,3 +143,102 @@ def test_details_group_matching_styles_without_suffix(tmp_path, monkeypatch):
     assert "Passende Kampfstil-Sonderfertigkeit" in html
     assert "matchingStyles" in html
     assert "(durch Kampfstil freigeschaltet)</li>" not in html
+
+
+def test_normalize_techniques_uses_base_names_and_aliases():
+    assert generator.normalize_techniques("Schwerter (nur Kusliker Säbel)") == {"Schwerter"}
+    assert generator.normalize_techniques("Zweihänder") == {
+        "Zweihandhiebwaffen",
+        "Zweihandschwerter",
+    }
+    assert generator.normalize_techniques("Schleudern oder Wurfwaffen") == {
+        "Schleudern",
+        "Wurfwaffen",
+    }
+    assert generator.normalize_techniques("–") == set()
+    assert generator.normalize_techniques("alle") == set(generator.BASE_TECHNIQUES)
+    melee = generator.normalize_techniques("alle Nahkampftechniken")
+    assert "Raufen" in melee
+    assert "Schwerter" in melee
+    assert "Bögen" not in melee
+    ranged = generator.normalize_techniques("alle Fernkampftechniken")
+    assert "Bögen" in ranged
+    assert "Raufen" not in ranged
+    assert generator.normalize_techniques("alle Zweihandwaffen") == {
+        "Zweihandhiebwaffen",
+        "Zweihandschwerter",
+    }
+    except_lances = generator.normalize_techniques("alle Kampftechniken (außer Lanzen)")
+    assert "Lanzen" not in except_lances
+    assert "Raufen" in except_lances
+    assert generator.normalize_techniques("je nach Kampfstil") == set()
+
+
+def test_technique_filter_includes_recursive_prerequisites_and_other():
+    graph = {
+        "nodes": [
+            {"id": "sf:advanced", "label": "Advanced", "type": "sf", "techniques": "Schwerter"},
+            {"id": "sf:intermediate", "label": "Intermediate", "type": "sf", "techniques": "Raufen"},
+            {"id": "attr:GE", "label": "GE", "type": "attribute"},
+            {"id": "attr:KL", "label": "KL", "type": "attribute"},
+            {"id": "sf:descendant", "label": "Descendant", "type": "sf", "techniques": "Dolche"},
+            {"id": "sf:two-handed", "label": "Two handed", "type": "sf", "techniques": "Zweihänder"},
+            {"id": "sf:none", "label": "None", "type": "sf"},
+            {"id": "sf:placeholder", "label": "Placeholder", "type": "sf", "techniques": "–"},
+        ],
+        "edges": [
+            {"source": "attr:GE", "target": "sf:intermediate", "kind": "attribute", "mode": "and"},
+            {"source": "sf:intermediate", "target": "sf:advanced", "kind": "sf", "mode": "and"},
+            {"source": "sf:advanced", "target": "sf:descendant", "kind": "enables", "mode": "and"},
+            {"source": "attr:GE", "target": "sf:none", "kind": "attribute", "mode": "and"},
+            {"source": "sf:none", "target": "sf:placeholder", "kind": "sf", "mode": "and"},
+        ],
+    }
+
+    result = generator.technique_filter(graph)
+
+    assert result["Schwerter"] == ["attr:GE", "sf:advanced", "sf:intermediate"]
+    assert "sf:descendant" not in result["Schwerter"]
+    assert result["Zweihandhiebwaffen"] == ["sf:two-handed"]
+    assert result["Zweihandschwerter"] == ["sf:two-handed"]
+    assert result["Zweihänder"] == ["sf:two-handed"]
+    assert result["Andere"] == ["attr:GE", "sf:none", "sf:placeholder"]
+    assert "attr:KL" not in result["Andere"]
+
+
+def test_collective_technique_options_come_from_raw_data():
+    graph = {
+        "nodes": [
+            {"id": "sf:melee", "label": "Melee", "type": "sf", "techniques": "alle Nahkampftechniken"},
+            {"id": "sf:qualified", "label": "Qualified", "type": "sf", "techniques": "alle (nur improvisierte Waffen)"},
+            {"id": "sf:two", "label": "Two", "type": "sf", "techniques": "Zweihänder"},
+            {"id": "sf:none", "label": "None", "type": "sf"},
+        ],
+        "edges": [],
+    }
+
+    result = generator.technique_filter(graph)
+
+    assert result["alle Nahkampftechniken"] == ["sf:melee"]
+    assert result["alle (nur improvisierte Waffen)"] == ["sf:qualified"]
+    assert result["Zweihänder"] == ["sf:two"]
+    assert result["Andere"] == ["sf:none"]
+
+
+def test_advanced_search_offers_technique_multi_select(tmp_path, monkeypatch):
+    graph = sample_graph()
+    graph["nodes"][0]["techniques"] = "Schwerter"
+
+    html = run_generator(tmp_path, monkeypatch, graph)
+
+    assert '<details id="advanced-search">' in html
+    assert "Erweiterte Suche" in html
+    assert 'input.type = "checkbox"' in html
+    assert "const TECHNIQUE_FILTER" in html
+    assert "__TECHNIQUE_FILTER__" not in html
+    assert "applyTechniqueFilter" in html
+    assert "filteredNodeIds" in html
+    assert "nodes.filter(n => isNodeVisible(n.id) && n.label.toLowerCase().includes(query))" in html
+    match = re.search(r"const TECHNIQUE_FILTER = (\{.*?\});\nconst COLORS", html, re.DOTALL)
+    assert match is not None
+    assert json.loads(match.group(1))["Schwerter"] == ["attr:GE", "sf:alpha"]

@@ -22,6 +22,10 @@ def _normalize_attribute_threshold(text: str) -> str:
     return f"{match.group(1)} {match.group(2)}"
 
 
+def _normalize_nahkampfkampftechniken(text: str) -> str:
+    return re.sub(r"\balle Nahkampfkampftechniken\b", "alle Nahkampftechniken", text)
+
+
 def _strip_trailing_parenthetical(text: str) -> str:
     return re.sub(r"\s*\([^)]*\)\s*$", "", text).strip()
 
@@ -92,6 +96,12 @@ RULES = [
         id="normalize-attribute-threshold-spacing",
         description="Normalize compact attribute thresholds such as `KK15` to `KK 15`.",
         transform=_normalize_attribute_threshold,
+    ),
+    Rule(
+        id="normalize-nahkampfkampftechniken",
+        description="Correct the duplicated word in `alle Nahkampfkampftechniken` to `alle Nahkampftechniken`.",
+        transform=_normalize_nahkampfkampftechniken,
+        scope="technique_text",
     ),
     Rule(
         id="normalize-praeziser-schuss-reference",

@@ -83,6 +83,38 @@ def test_fallback_list_uses_attribute_edge_threshold():
     assert "GE ≥13" in fallback
 
 
+def implicit_stage_graph():
+    graph = sample_graph()
+    graph["nodes"] = [
+        {"id": "sf:ausfall:1", "label": "Ausfall I", "type": "sf"},
+        {"id": "sf:ausfall:2", "label": "Ausfall II", "type": "sf"},
+    ]
+    graph["edges"] = [
+        {
+            "source": "sf:ausfall:1",
+            "target": "sf:ausfall:2",
+            "kind": "stage_chain",
+            "mode": "and",
+            "implicit": True,
+        }
+    ]
+    return graph
+
+
+def test_implicit_stage_chain_is_rendered_as_real_prerequisite(tmp_path, monkeypatch):
+    graph = implicit_stage_graph()
+
+    html = run_generator(tmp_path, monkeypatch, graph)
+    fallback = generator.fallback_list(graph)
+
+    assert '"implicit": true' in html
+    assert "stroke-dasharray: 4 3" not in html
+    assert "d.implicit" not in html
+    assert "Gestrichelte Kanten = implizite Stufenkette" not in html
+    assert "(implizite Stufenkette)" not in html
+    assert "implizit" not in fallback
+
+
 def test_deselecting_node_and_background_hide_details(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 

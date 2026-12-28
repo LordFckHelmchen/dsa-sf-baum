@@ -155,7 +155,6 @@ TEMPLATE = r"""<!DOCTYPE html>
   .node { cursor: pointer; stroke: #14181d; stroke-width: 1.5px; }
   .node.dim { opacity: 0.15; }
   .link { stroke: #3a4653; stroke-opacity: 0.7; }
-  .link.implicit { stroke-dasharray: 4 3; }
   .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
   .link.enables { stroke: #a371f7; }
   .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
@@ -199,7 +198,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <button id="clear-technique-filter" type="button">Filter zurücksetzen</button>
     </div>
   </details>
-  <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
+  <span class="stats">Klicke auf einen Knoten für Details. Orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
 </div>
 <svg id="graph">
   <defs>
@@ -258,7 +257,7 @@ function baseArrow(d) {
 }
 
 const link = container.append("g").selectAll("line").data(links).join("line")
-  .attr("class", d => "link" + (d.implicit ? " implicit" : "") + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""))
+  .attr("class", d => "link" + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""))
   .attr("marker-end", baseArrow);
 const node = container.append("g").selectAll("circle").data(nodes).join("circle")
   .attr("class", "node").attr("r", d => d.type === "sf" ? 9 : 6)
@@ -436,7 +435,7 @@ function prerequisitesOf(id) {
   return links.filter(l => l.target.id === id).map(l => ({
     from: l.source.label,
     label: l.kind === "attribute" || l.kind === "skill" ? l.label : null,
-    kind: l.kind, mode: l.mode, implicit: !!l.implicit
+    kind: l.kind, mode: l.mode
   }));
 }
 function isMatchingStylePrerequisite(p) {
@@ -458,7 +457,7 @@ function showDetails(d) {
   if (otherPrereqs.length || matchingStyles.length || hasGenericMatchingStyle) {
     html += "<p><strong>Voraussetzungen:</strong></p><ul>";
     html += otherPrereqs.map(p =>
-      "<li>" + (p.label || p.from) + (p.implicit ? " (implizite Stufenkette)" : "") + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("");
+      "<li>" + (p.label || p.from) + (p.mode === "or" ? " (ODER)" : "") + "</li>").join("");
     if (matchingStyles.length || hasGenericMatchingStyle) {
       html += "<li>Passende Kampfstil-Sonderfertigkeit";
       if (matchingStyles.length) {
@@ -648,7 +647,7 @@ def fallback_list(graph: dict) -> str:
     for target_id in sorted(by_target, key=lambda t: nodes[t]["label"]):
         target = nodes[target_id]
         prereqs = ", ".join(
-            f"{prerequisite_label(e, nodes)}{' (ODER)' if e['mode'] == 'or' else ''}{' (implizit)' if e.get('implicit') else ''}"
+            f"{prerequisite_label(e, nodes)}{' (ODER)' if e['mode'] == 'or' else ''}"
             for e in by_target[target_id]
         )
         items.append(f"<li><strong>{target['label']}</strong>: {prereqs}</li>")

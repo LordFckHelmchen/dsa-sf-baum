@@ -19,7 +19,9 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
    - Fighting style abilities (`SF_Kampfstilsonderfertigkeiten.html`, armed/unarmed)
    - Extended fighting style abilities (`SF_Erweitertekampfstilsonderfertigkeiten.html`, including all weapon-technique filters)
 
-   and collects all linked detail pages (286 detail pages). The crawl is resumable and saves after every page.
+   and collects all linked detail pages. Unknown URLs are fetched and classified with the target page's
+   breadcrumb as a fallback for extended fighting-style detail pages, so plain filenames do not need a
+   hardcoded allowlist. The crawl is resumable and saves after every page.
 2. **Parser** (`src/dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
    - SF ↔ SF references (e.g. "Finte II" requires "Finte I")
    - Stage chains (I → II → III, including implicit ones if the previous stage is not named explicitly)
@@ -61,7 +63,7 @@ uv run pytest
 - `data/sf_graph.json` — nodes and edges as structured data (452 nodes, 570 edges)
 - `data/pages.json` — manifest of all crawled pages
 - `data/review_list.md` — ambiguous or unparseable prerequisites
-- `data/unclassified.json` — links that are not special ability detail pages (among them two links broken in the wiki itself: `angetaeuschter-angriff.html`, `drehschalg.html`)
+- `data/unclassified.json` — links that remain unclassified after URL and breadcrumb classification
 - `dist/sf-baum.html` — interactive visualization (single file, open offline)
 
 The generated page shows a continuous build version in the header stats: `<project version>+<commits since latest tag>.<short commit hash>`, for example `0.2.0+0.e519a48`. Without tags, the total first-parent commit count is used. If Git history is unavailable, it uses `<project version>+local`.

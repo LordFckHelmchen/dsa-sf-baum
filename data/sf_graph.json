@@ -1,9 +1,9 @@
 {
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
-  "detail_pages": 286,
+  "detail_pages": 288,
   "nodes": 378,
-  "edges": 879
+  "edges": 883
  },
  "nodes": [
   {
@@ -148,6 +148,14 @@
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/amazonen-stil.html",
    "ap": "15 Abenteuerpunkte",
    "techniques": "Schwerter (nur Amazonensäbel)"
+  },
+  {
+   "id": "sf:angetaeuschter-angriff",
+   "label": "Angetäuschter Angriff",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html",
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Dolche, Fechtwaffen, Raufen, Schilde, Schwerter"
   },
   {
    "id": "sf:angriff-nach-hinten",
@@ -593,6 +601,14 @@
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Drachentod.html",
    "ap": "12 Abenteuerpunkte",
    "techniques": "Spießwaffen (nur Drachentöter)"
+  },
+  {
+   "id": "sf:drehschlag",
+   "label": "Drehschlag",
+   "type": "sf",
+   "url": "https://dsa.ulisses-regelwiki.de/drehschlag.html",
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Zweihandschwerter"
   },
   {
    "id": "sf:drehwurf",
@@ -2656,24 +2672,10 @@
    "external": true
   },
   {
-   "id": "sfext:angetaeuschter-angriff",
-   "label": "Angetäuschter Angriff",
-   "type": "external",
-   "external": true,
-   "url": "https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html"
-  },
-  {
    "id": "sfext:bindung-der-waffe",
    "label": "Bindung der Waffe",
    "type": "external",
    "external": true
-  },
-  {
-   "id": "sfext:drehschlag",
-   "label": "Drehschlag",
-   "type": "external",
-   "external": true,
-   "url": "https://dsa.ulisses-regelwiki.de/drehschlag.html"
   },
   {
    "id": "sfext:drohgebaerden",
@@ -3535,6 +3537,13 @@
   },
   {
    "source": "attr:GE:15",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE 15"
+  },
+  {
+   "source": "attr:GE:15",
    "target": "sf:auf-distanz-halten:2",
    "kind": "attribute",
    "mode": "and",
@@ -4245,6 +4254,13 @@
    "target": "sf:aufspiessen",
    "kind": "attribute",
    "mode": "or",
+   "label": "KK 15"
+  },
+  {
+   "source": "attr:KK:15",
+   "target": "sf:drehschlag",
+   "kind": "attribute",
+   "mode": "and",
    "label": "KK 15"
   },
   {
@@ -5019,6 +5035,13 @@
   },
   {
    "source": "sf:animisten-stil-der-tapo-tikaute",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:animisten-stil-der-tapo-tikaute",
    "target": "sf:schildstoss",
    "kind": "enables",
    "mode": "and",
@@ -5030,13 +5053,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Animisten-Stil der Tapo-Tikaute"
-  },
-  {
-   "source": "sf:animisten-stil-der-tapo-tikaute",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:aranischer-sippenkrieger-stil",
@@ -5152,6 +5168,13 @@
   },
   {
    "source": "sf:azilajid-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:azilajid-stil",
    "target": "sf:hohe-klinge",
    "kind": "enables",
    "mode": "and",
@@ -5163,13 +5186,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Azilajid-Stil"
-  },
-  {
-   "source": "sf:azilajid-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:baburin-stil",
@@ -5537,6 +5553,13 @@
   },
   {
    "source": "sf:cerrano-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:cerrano-stil",
    "target": "sf:offensives-verhalten",
    "kind": "enables",
    "mode": "and",
@@ -5548,13 +5571,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Cerrano-Stil"
-  },
-  {
-   "source": "sf:cerrano-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:chaz-zchakrr-stil",
@@ -5740,6 +5756,13 @@
   },
   {
    "source": "sf:efferdanez-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:efferdanez-stil",
    "target": "sf:nervoes-machen",
    "kind": "enables",
    "mode": "and",
@@ -5751,13 +5774,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Efferdanez-Stil"
-  },
-  {
-   "source": "sf:efferdanez-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:eidechsenkrieger-stil",
@@ -5838,6 +5854,13 @@
   },
   {
    "source": "sf:endijian-stil",
+   "target": "sf:drehschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Drehschlag"
+  },
+  {
+   "source": "sf:endijian-stil",
    "target": "sf:hohe-klinge",
    "kind": "enables",
    "mode": "and",
@@ -5849,13 +5872,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Endijian-Stil"
-  },
-  {
-   "source": "sf:endijian-stil",
-   "target": "sfext:drehschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Drehschlag"
   },
   {
    "source": "sf:eroscham-stil",
@@ -6003,6 +6019,13 @@
    "kind": "enables",
    "mode": "and",
    "label": "Frontalangriff"
+  },
+  {
+   "source": "sf:finte:1",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Finte I"
   },
   {
    "source": "sf:finte:1",
@@ -6363,17 +6386,17 @@
   },
   {
    "source": "sf:havena-stil",
+   "target": "sf:drehschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Drehschlag"
+  },
+  {
+   "source": "sf:havena-stil",
    "target": "sf:waffenwurf",
    "kind": "enables",
    "mode": "and",
    "label": "Havena-Stil"
-  },
-  {
-   "source": "sf:havena-stil",
-   "target": "sfext:drehschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Drehschlag"
   },
   {
    "source": "sf:hornissenschwarm-stil",
@@ -6580,6 +6603,13 @@
   },
   {
    "source": "sf:klippag-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:klippag-stil",
    "target": "sf:binden",
    "kind": "enables",
    "mode": "and",
@@ -6591,13 +6621,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Klippag-Stil"
-  },
-  {
-   "source": "sf:klippag-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:lanzenangriff",
@@ -6650,6 +6673,13 @@
   },
   {
    "source": "sf:leddici-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:leddici-stil",
    "target": "sf:defensives-verhalten",
    "kind": "enables",
    "mode": "and",
@@ -6661,13 +6691,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Leddici-Stil"
-  },
-  {
-   "source": "sf:leddici-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:mantikor-stil",
@@ -6958,6 +6981,13 @@
   },
   {
    "source": "sf:oloranthe-della-cerrano-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:oloranthe-della-cerrano-stil",
    "target": "sf:nervoes-machen",
    "kind": "enables",
    "mode": "and",
@@ -6969,13 +6999,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Oloranthe della Cerrano-Stil"
-  },
-  {
-   "source": "sf:oloranthe-della-cerrano-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:ottajasko-rekker-stil",
@@ -7462,6 +7485,13 @@
   },
   {
    "source": "sf:scanlail-ni-uinin-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:scanlail-ni-uinin-stil",
    "target": "sf:binden",
    "kind": "enables",
    "mode": "and",
@@ -7473,13 +7503,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Scanlail ni Uinin-Stil"
-  },
-  {
-   "source": "sf:scanlail-ni-uinin-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:scharfschuetze:1",
@@ -8064,6 +8087,13 @@
   },
   {
    "source": "sf:thorwal-stil",
+   "target": "sf:drehschlag",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Drehschlag"
+  },
+  {
+   "source": "sf:thorwal-stil",
    "target": "sf:schilddeckung",
    "kind": "enables",
    "mode": "and",
@@ -8075,13 +8105,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Taktische Befehle"
-  },
-  {
-   "source": "sf:thorwal-stil",
-   "target": "sfext:drehschlag",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Drehschlag"
   },
   {
    "source": "sf:tierkrieger-stil",
@@ -8190,6 +8213,13 @@
   },
   {
    "source": "sf:tulamidischer-balayan-stil",
+   "target": "sf:angetaeuschter-angriff",
+   "kind": "enables",
+   "mode": "and",
+   "label": "Angetäuschter Angriff"
+  },
+  {
+   "source": "sf:tulamidischer-balayan-stil",
    "target": "sf:binden",
    "kind": "enables",
    "mode": "and",
@@ -8201,13 +8231,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Tulamidischer Balayan-Stil"
-  },
-  {
-   "source": "sf:tulamidischer-balayan-stil",
-   "target": "sfext:angetaeuschter-angriff",
-   "kind": "enables",
-   "mode": "and",
-   "label": "Angetäuschter Angriff"
   },
   {
    "source": "sf:turnierreiterei",
@@ -8422,6 +8445,13 @@
   {
    "source": "sf:wuchtschlag:1",
    "target": "sf:aufliegende-klinge",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Wuchtschlag I"
+  },
+  {
+   "source": "sf:wuchtschlag:1",
+   "target": "sf:drehschlag",
    "kind": "sf",
    "mode": "and",
    "label": "Wuchtschlag I"

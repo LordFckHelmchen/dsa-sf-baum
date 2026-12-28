@@ -1479,10 +1479,20 @@
   "type": "detail",
   "title": "Zyklopäisches Ringen"
  },
+ "https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html": {
+  "file": "data/raw/angetaeuschter-angriff.html",
+  "type": "detail",
+  "title": "Angetäuschter Angriff"
+ },
  "https://dsa.ulisses-regelwiki.de/betaeubendes-geschoss.html": {
   "file": "data/raw/betaeubendes-geschoss.html",
   "type": "detail",
   "title": "Betäubendes Geschoss"
+ },
+ "https://dsa.ulisses-regelwiki.de/drehschlag.html": {
+  "file": "data/raw/drehschlag.html",
+  "type": "detail",
+  "title": "Drehschlag"
  },
  "https://dsa.ulisses-regelwiki.de/durchbohrung.html": {
   "file": "data/raw/durchbohrung.html",

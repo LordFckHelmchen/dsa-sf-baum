@@ -14,6 +14,7 @@ import urllib.parse
 import urllib.request
 from collections import deque
 from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+from html.parser import HTMLParser
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
@@ -63,18 +64,6 @@ NAV_PAGES = {
     "impressum.html", "datenschutzerklaerung.html", "index.html", "kampftechnik.html", "",
 }
 
-# Detail pages with plain names (no known prefix) linked from the extended ability lists.
-# Links like anETAeuschter-angriff.html or drehschalg.html are broken in the wiki itself
-# and therefore intentionally not listed here.
-EXTRA_DETAIL_PAGES = {
-    "/betaeubendes-geschoss.html",
-    "/durchbohrung.html",
-    "/formationsattacke.html",
-    "/formationsparade.html",
-    "/sprung-vom-reittier.html",
-    "/taktische-befehle.html",
-}
-
 LINK_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>', re.IGNORECASE)
 BASE_HREF_RE = re.compile(r'<base\s+href="([^"]+)"', re.IGNORECASE)
 H1_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
@@ -103,8 +92,6 @@ def classify(path: str) -> str:
     name = path.rsplit("/", 1)[-1]
     if name in NAV_PAGES:
         return "navigation"
-    if path in EXTRA_DETAIL_PAGES:
-        return "detail"
     if any(pattern.match(path) for pattern in LIST_PATTERNS):
         return "list"
     if any(pattern.match(path) for pattern in DETAIL_PATTERNS):
@@ -113,6 +100,69 @@ def classify(path: str) -> str:
     if path.startswith("/SF_Kampfstilsonderfertigkeiten/") and path.count("/") == 2:
         return "detail"
     if path.startswith("/SF_Erweitertekampfstilsonderfertigkeiten/") and path.count("/") == 2:
+        return "detail"
+    return "unknown"
+
+
+EXTENDED_ABILITY_BREADCRUMB_PATH = (
+    "Erweiterte Kampfstilsonderfertigkeiten",
+    "Alle erw. Kampfsonderfertigkeiten",
+)
+
+
+class _BreadcrumbParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.items: list[str] = []
+        self._depth = 0
+        self._current: list[str] | None = None
+        self._current_is_separator = False
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        attributes = dict(attrs)
+        classes = attributes.get("class", "").split()
+        if tag == "div" and "mod_breadcrumb" in classes and self._depth == 0:
+            self._depth = 1
+            return
+        if self._depth == 0:
+            return
+        if tag == "div":
+            self._depth += 1
+        elif tag == "li":
+            self._current = []
+            self._current_is_separator = "sep" in classes
+
+    def handle_endtag(self, tag: str) -> None:
+        if self._depth == 0:
+            return
+        if tag == "li" and self._current is not None:
+            if not self._current_is_separator:
+                text = " ".join("".join(self._current).split())
+                if text:
+                    self.items.append(text)
+            self._current = None
+            self._current_is_separator = False
+        elif tag == "div":
+            self._depth -= 1
+
+    def handle_data(self, data: str) -> None:
+        if self._depth and self._current is not None:
+            self._current.append(data)
+
+
+def breadcrumb_items(html: str) -> list[str]:
+    parser = _BreadcrumbParser()
+    parser.feed(html)
+    parser.close()
+    return parser.items
+
+
+def classify_html(path: str, html: str) -> str:
+    page_type = classify(path)
+    if page_type != "unknown":
+        return page_type
+    items = breadcrumb_items(html)
+    if len(items) >= 3 and tuple(items[-3:-1]) == EXTENDED_ABILITY_BREADCRUMB_PATH:
         return "detail"
     return "unknown"
 
@@ -164,16 +214,22 @@ def main() -> None:
         entry = manifest.get(url)
         return bool(entry and (ROOT / entry["file"]).exists())
 
-    def store_page(url: str, html: str) -> None:
-        path = urllib.parse.urlparse(url).path
+    def url_type(url: str) -> str:
+        page_type = classify(urllib.parse.urlparse(url).path)
+        if page_type == "unknown" and url in manifest:
+            return manifest[url].get("type") or "unknown"
+        return page_type
+
+    def store_page(url: str, html: str, page_type: str) -> None:
         name = file_name(url)
         (RAW_DIR / name).write_text(html, encoding="utf-8")
         title_match = H1_RE.search(html)
         manifest[url] = {
             "file": f"data/raw/{name}",
-            "type": classify(path),
+            "type": page_type,
             "title": TAG_RE.sub("", title_match.group(1)).strip() if title_match else None,
         }
+        unknown.pop(url, None)
         save()
 
     def collect_links(url: str, html: str, queue: deque, queued: set[str], done_lists: set[str]) -> None:
@@ -184,7 +240,7 @@ def main() -> None:
             target = normalize_link(url, link_match.group(1), base_href)
             if target is None:
                 continue
-            target_type = classify(urllib.parse.urlparse(target).path)
+            target_type = url_type(target)
             if target_type == "list":
                 if target not in done_lists and target not in queued:
                     queue.append(target)
@@ -197,6 +253,9 @@ def main() -> None:
                 sources = unknown.setdefault(target, [])
                 if f"linked from {url}" not in sources:
                     sources.append(f"linked from {url}")
+                if target not in manifest and target not in queued:
+                    queue.append(target)
+                    queued.add(target)
         save()
 
     queue: deque[str] = deque(BASE + path for path in START_PAGES)
@@ -209,7 +268,9 @@ def main() -> None:
             # fill the pool; list pages with raw data are processed from disk immediately
             while queue and len(futures) < WORKERS:
                 url = queue.popleft()
-                page_type = classify(urllib.parse.urlparse(url).path)
+                page_type = url_type(url)
+                if page_type == "unknown" and url in manifest:
+                    continue
                 if page_type != "list" and has_raw(url):
                     continue
                 if has_raw(url):
@@ -230,9 +291,17 @@ def main() -> None:
                     unknown.setdefault(url, []).append(f"fetch error: {error}")
                     save()
                     continue
-                page_type = classify(urllib.parse.urlparse(url).path)
+                page_type = classify_html(urllib.parse.urlparse(url).path, html)
+                if page_type == "unknown" and url in manifest:
+                    page_type = manifest[url].get("type") or "unknown"
                 print(f"  [{page_type:7s}] {url}", flush=True)
-                store_page(url, html)
+                if page_type == "unknown":
+                    unknown.setdefault(url, [])
+                    save()
+                    continue
+                if page_type not in {"detail", "list"}:
+                    continue
+                store_page(url, html, page_type)
                 if page_type == "list":
                     collect_links(url, html, queue, queued, done_lists)
 

@@ -6,6 +6,7 @@ Output: dist/sf-baum.html (single file, works offline)
 """
 
 import json
+import re
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
@@ -15,6 +16,135 @@ ROOT = find_root()
 GRAPH_IN = ROOT / "data" / "sf_graph.json"
 D3_PATH = ROOT / "vendor" / "d3.min.js"
 OUT = ROOT / "dist" / "sf-baum.html"
+
+BASE_TECHNIQUES = (
+    "Armbrüste",
+    "Blasrohre",
+    "Bögen",
+    "Diskusse",
+    "Dolche",
+    "Fechtwaffen",
+    "Fächer",
+    "Hiebwaffen",
+    "Kettenwaffen",
+    "Lanzen",
+    "Peitschen",
+    "Raufen",
+    "Schilde",
+    "Schleudern",
+    "Schwerter",
+    "Spießwaffen",
+    "Stangenwaffen",
+    "Wurfwaffen",
+    "Zweihandhiebwaffen",
+    "Zweihandschwerter",
+)
+RANGED_TECHNIQUES = frozenset({
+    "Armbrüste",
+    "Blasrohre",
+    "Bögen",
+    "Diskusse",
+    "Schleudern",
+    "Wurfwaffen",
+})
+MELEE_TECHNIQUES = frozenset(BASE_TECHNIQUES) - RANGED_TECHNIQUES
+TWO_HANDED_TECHNIQUES = frozenset({"Zweihandhiebwaffen", "Zweihandschwerter"})
+TECHNIQUE_ALIASES = {
+    "Schwert": ("Schwerter",),
+    "Zweihänder": ("Zweihandhiebwaffen", "Zweihandschwerter"),
+    "Schleudern oder Wurfwaffen": ("Schleudern", "Wurfwaffen"),
+}
+
+
+def generic_techniques(base: str, raw: str) -> set[str]:
+    if base == "alle":
+        return set(BASE_TECHNIQUES)
+    if base == "alle Kampftechniken":
+        techniques = set(BASE_TECHNIQUES)
+        if "außer Lanzen" in raw:
+            techniques.remove("Lanzen")
+        return techniques
+    if base in {
+        "alle Nahkampftechniken",
+        "alle Nahkampfkampftechniken",
+        "alle Nahkampftechniken mit Parade",
+        "alle Nahkampfwaffen",
+        "alle Parierwaffen",
+    }:
+        return set(MELEE_TECHNIQUES)
+    if base == "alle Fernkampftechniken":
+        return set(RANGED_TECHNIQUES)
+    if base == "alle Zweihandwaffen":
+        return set(TWO_HANDED_TECHNIQUES)
+    return set()
+
+
+def normalize_techniques(value: str | None) -> set[str]:
+    if not value or not value.strip() or value.strip() == "–":
+        return set()
+    techniques = set()
+    for item in re.split(r"\s*,\s*", value):
+        base = re.sub(r"\s*\(.*$", "", item.strip()).strip()
+        if base in TECHNIQUE_ALIASES:
+            techniques.update(TECHNIQUE_ALIASES[base])
+        elif base in BASE_TECHNIQUES:
+            techniques.add(base)
+        else:
+            techniques.update(generic_techniques(base, item.strip()))
+    return techniques
+
+
+def collective_techniques(value: str | None) -> set[str]:
+    if not value:
+        return set()
+    labels = set()
+    for item in re.split(r"\s*,\s*", value):
+        raw = item.strip()
+        base = re.sub(r"\s*\(.*$", "", raw).strip()
+        if base.startswith("alle") or base in {"Zweihänder", "Schleudern oder Wurfwaffen"}:
+            labels.add(raw)
+    return labels
+
+
+def prerequisite_closure(graph: dict, starts: set[str]) -> set[str]:
+    incoming = {}
+    for edge in graph["edges"]:
+        incoming.setdefault(edge["target"], []).append(edge["source"])
+    visible = set(starts)
+    pending = list(starts)
+    while pending:
+        target = pending.pop()
+        for source in incoming.get(target, []):
+            if source not in visible:
+                visible.add(source)
+                pending.append(source)
+    return visible
+
+
+def technique_filter(graph: dict) -> dict[str, list[str]]:
+    collective_options = sorted({
+        label
+        for node in graph["nodes"]
+        if node["type"] in {"sf", "external"}
+        for label in collective_techniques(node.get("techniques"))
+    })
+    options = sorted(set(BASE_TECHNIQUES) | set(collective_options))
+    starts = {option: set() for option in (*options, "Andere")}
+    for node in graph["nodes"]:
+        if node["type"] not in {"sf", "external"}:
+            continue
+        labels = normalize_techniques(node.get("techniques")) | collective_techniques(node.get("techniques"))
+        if not labels:
+            if node["type"] == "sf":
+                starts["Andere"].add(node["id"])
+            continue
+        for label in labels:
+            starts[label].add(node["id"])
+    return {
+        option: sorted(prerequisite_closure(graph, node_ids))
+        for option, node_ids in starts.items()
+    }
+
 
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="de">
@@ -34,6 +164,16 @@ TEMPLATE = r"""<!DOCTYPE html>
   #toolbar { padding: 8px 16px; background: #1d232a; display: flex; gap: 12px; align-items: center; }
   #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 280px; }
   #search-wrap { position: relative; }
+  #advanced-search { position: relative; }
+  #advanced-search summary { cursor: pointer; font-size: 13px; }
+  #advanced-search .advanced-menu { position: absolute; top: calc(100% + 6px); left: 0; z-index: 1000; width: 320px;
+                                   background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; padding: 8px; }
+  #advanced-search fieldset { border: 0; margin: 0; padding: 0; }
+  #technique-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px;
+                       max-height: 240px; overflow-y: auto; }
+  #technique-options label { font-size: 13px; }
+  #clear-technique-filter { margin-top: 8px; background: #14181d; color: #e8eaed; border: 1px solid #2c353f;
+                            border-radius: 4px; padding: 5px 8px; cursor: pointer; }
   #suggestions { position: absolute; top: calc(100% + 4px); left: 0; width: 280px; max-height: 320px; overflow-y: auto;
                  background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; display: none; z-index: 1000; }
   #suggestions .suggestion { padding: 6px 10px; cursor: pointer; font-size: 13px; }
@@ -84,6 +224,16 @@ TEMPLATE = r"""<!DOCTYPE html>
     <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
     <div id="suggestions" role="listbox"></div>
   </div>
+  <details id="advanced-search">
+    <summary>Erweiterte Suche</summary>
+    <div class="advanced-menu">
+      <fieldset>
+        <legend>Kampftechniken</legend>
+        <div id="technique-options"></div>
+      </fieldset>
+      <button id="clear-technique-filter" type="button">Filter zurücksetzen</button>
+    </div>
+  </details>
   <span class="stats">Klicke auf einen Knoten für Details. Gestrichelte Kanten = implizite Stufenkette, orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
 </div>
 <svg id="graph">
@@ -111,6 +261,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <script>
 const BUILD_VERSION = __BUILD_VERSION__;
 const GRAPH = __DATA__;
+const TECHNIQUE_FILTER = __TECHNIQUE_FILTER__;
 const COLORS = { sf: "#4f9cf9", attribute: "#3fb950", skill: "#d29922", external: "#8b949e" };
 const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
@@ -125,6 +276,8 @@ svg.call(zoom);
 
 const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
 const links = GRAPH.edges.map(d => Object.assign({}, d));
+const selectedTechniques = new Set();
+let filteredNodeIds = null;
 
 const simulation = d3.forceSimulation(nodes)
   .force("link", d3.forceLink(links).id(d => d.id).distance(d => d.kind === "stage_chain" ? 70 : 110))
@@ -234,7 +387,7 @@ const ROW_SIZE = 14, ROW_H = 64, LAYER_PAD = 36, TOP = 50;
 
 function applyHierarchical() {
   const byLayer = new Map();
-  nodes.forEach(n => {
+  nodes.filter(n => isNodeVisible(n.id)).forEach(n => {
     const layer = layerOf(n);
     if (!byLayer.has(layer)) byLayer.set(layer, []);
     byLayer.get(layer).push(n);
@@ -255,6 +408,45 @@ function applyHierarchical() {
   updatePositions();
   const scale = Math.min(1, height / y);
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
+}
+
+function isNodeVisible(id) {
+  return !filteredNodeIds || filteredNodeIds.has(id);
+}
+
+function isLinkVisible(edge) {
+  const sourceId = typeof edge.source === "string" ? edge.source : edge.source.id;
+  const targetId = typeof edge.target === "string" ? edge.target : edge.target.id;
+  return isNodeVisible(sourceId) && isNodeVisible(targetId);
+}
+
+function applyVisibility() {
+  node.style("display", d => isNodeVisible(d.id) ? null : "none");
+  label.style("display", d => isNodeVisible(d.id) ? null : "none");
+  link.style("display", edge => isLinkVisible(edge) ? null : "none");
+  const visibleNodes = nodes.filter(n => isNodeVisible(n.id));
+  const visibleLinks = links.filter(isLinkVisible);
+  simulation.nodes(visibleNodes);
+  simulation.force("link").links(visibleLinks);
+  if (layoutMode === "hierarchical") {
+    applyHierarchical();
+  } else {
+    simulation.alpha(0.6).restart();
+  }
+  applyStyles();
+}
+
+function applyTechniqueFilter() {
+  if (selectedTechniques.size) {
+    filteredNodeIds = new Set();
+    selectedTechniques.forEach(technique => {
+      (TECHNIQUE_FILTER[technique] || []).forEach(id => filteredNodeIds.add(id));
+    });
+  } else {
+    filteredNodeIds = null;
+  }
+  clearSelection();
+  applyVisibility();
 }
 
 function setLayout(mode) {
@@ -334,7 +526,7 @@ function jumpTo(n) {
 }
 
 function rankMatches(query) {
-  return nodes.filter(n => n.label.toLowerCase().includes(query))
+  return nodes.filter(n => isNodeVisible(n.id) && n.label.toLowerCase().includes(query))
     .sort((a, b) => a.label.localeCompare(b.label));
 }
 
@@ -440,6 +632,32 @@ searchInput.addEventListener("keydown", (event) => {
 
 searchInput.addEventListener("blur", hideSuggestions);
 
+const techniqueOptions = document.getElementById("technique-options");
+Object.keys(TECHNIQUE_FILTER).forEach(technique => {
+  const option = document.createElement("label");
+  const input = document.createElement("input");
+  input.type = "checkbox";
+  input.value = technique;
+  input.addEventListener("change", () => {
+    if (input.checked) {
+      selectedTechniques.add(technique);
+    } else {
+      selectedTechniques.delete(technique);
+    }
+    applyTechniqueFilter();
+  });
+  option.appendChild(input);
+  option.appendChild(document.createTextNode(" " + technique));
+  techniqueOptions.appendChild(option);
+});
+document.getElementById("clear-technique-filter").addEventListener("click", () => {
+  selectedTechniques.clear();
+  techniqueOptions.querySelectorAll("input").forEach(input => {
+    input.checked = false;
+  });
+  applyTechniqueFilter();
+});
+
 setLayout(layoutMode);
 
 document.getElementById("stats").textContent =
@@ -479,6 +697,7 @@ def main() -> None:
     html = (TEMPLATE
             .replace("__D3__", d3_code)
             .replace("__DATA__", json.dumps(graph, ensure_ascii=False))
+            .replace("__TECHNIQUE_FILTER__", json.dumps(technique_filter(graph), ensure_ascii=False))
             .replace("__FALLBACK__", fallback_list(graph))
             .replace("__BUILD_VERSION__", json.dumps(build)))
     OUT.parent.mkdir(parents=True, exist_ok=True)

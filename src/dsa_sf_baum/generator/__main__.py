@@ -89,29 +89,40 @@ def prerequisite_closure(graph: dict, starts: set[str]) -> set[str]:
 
 def radial_depths(graph: dict) -> dict[str, int]:
     node_ids = [node["id"] for node in graph["nodes"]]
+    node_types = {node["id"]: node["type"] for node in graph["nodes"]}
+    root_types = {"attribute", "skill", "external"}
     outgoing = {node_id: [] for node_id in node_ids}
     indegree = {node_id: 0 for node_id in node_ids}
     for edge in graph["edges"]:
         outgoing[edge["source"]].append(edge["target"])
         indegree[edge["target"]] += 1
 
-    depths = {node_id: 0 for node_id in node_ids}
+    depths = {
+        node_id: 0 if node_types[node_id] in root_types else 1
+        for node_id in node_ids
+    }
     queue = deque(node_id for node_id in node_ids if indegree[node_id] == 0)
     processed = set()
     while queue:
         source = queue.popleft()
         processed.add(source)
         for target in outgoing[source]:
-            depths[target] = max(depths[target], depths[source] + 1)
+            if node_types[target] not in root_types:
+                candidate = 1 if node_types[source] in root_types else depths[source] + 1
+                depths[target] = max(depths[target], candidate)
             indegree[target] -= 1
             if indegree[target] == 0:
                 queue.append(target)
 
     if len(processed) != len(node_ids):
-        fallback_depth = max((depths[node_id] for node_id in processed), default=-1) + 1
+        fallback_depth = max((depths[node_id] for node_id in processed), default=0) + 1
         for node_id in node_ids:
-            if node_id not in processed:
-                depths[node_id] = fallback_depth
+            if node_id in processed:
+                continue
+            if node_types[node_id] in root_types:
+                depths[node_id] = 0
+            else:
+                depths[node_id] = max(1, fallback_depth)
     return depths
 
 

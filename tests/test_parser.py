@@ -196,6 +196,29 @@ def test_slash_or_separator(tmp_path, monkeypatch, prereq):
     assert {edge["mode"] for edge in edges} == {"and", "or"}
 
 
+def test_natural_language_or_prerequisite_stays_one_node(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KFS_Unterwasserkampf",
+                "title": "Unterwasserkampf",
+                "prereq": (
+                    'Das Wesen verfügt über den Vorteil <a href="vorteil.html?vorteil=Wasserlebewesen%20%28%2A%29">Wasserlebewesen</a> '
+                    'oder ist ein <a href="grundregeln/daemonen.html">Dämon</a>.'
+                ),
+            }
+        ],
+    )
+
+    edges = [edge for edge in graph["edges"] if edge["target"] == "sf:unterwasserkampf"]
+    assert len(edges) == 1
+    assert edges[0]["label"] == "Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon"
+    assert edges[0]["source"] == "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon"
+    assert not any(node["id"] == "sfext:ist-ein-daemon" for node in graph["nodes"])
+
+
 def test_kurze_prerequisites_create_no_edges(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

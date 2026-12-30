@@ -249,6 +249,29 @@ def main() -> None:
             ]
         return [(f"sf:{slug}", base_label, edge_kind)]
 
+    def is_standalone_condition(raw: str, links: dict[str, str]) -> bool:
+        text = raw.strip().rstrip(".;").strip()
+        if not text:
+            return False
+        if re.search(r"\s+und\s+", text, flags=re.IGNORECASE):
+            return all(
+                is_standalone_condition(part, links)
+                for part in re.split(r"\s+und\s+", text, flags=re.IGNORECASE)
+            )
+        normalized, _ = apply_rules(text, scope="condition_text")
+        if ATTR_RE.match(normalized) or SKILL_RE.match(normalized):
+            return True
+        without_prefix = re.sub(
+            r"^(?:Sonderfertigkeit|SF)\s+", "", text, flags=re.IGNORECASE
+        ).strip()
+        anchor, _ = apply_rules(text, scope="link_resolution")
+        candidates = {text, without_prefix, anchor}
+        if any(candidate in links for candidate in candidates):
+            return True
+        if any(slugify(candidate) in sf_index for candidate in candidates if candidate):
+            return True
+        return not re.search(r"\s", text)
+
     def classify_condition(raw: str, links: dict[str, str], current_slug: str) -> list[dict] | None:
         text = raw.strip().rstrip(".;").strip()
         text, _ = apply_rules(text, scope="condition_text")
@@ -369,7 +392,14 @@ def main() -> None:
                 part = part.strip()
                 if not part:
                     continue
+                part_links = {
+                    anchor: url for anchor, url in links.items() if anchor in part
+                }
                 alternatives = re.split(r"\s+oder\s+|\s+/\s+|/(?=\s*SF\s+)", part, flags=re.IGNORECASE)
+                if len(alternatives) > 1 and part_links and not all(
+                    is_standalone_condition(alternative, part_links) for alternative in alternatives
+                ):
+                    alternatives = [part]
                 for alt_index, alternative in enumerate(alternatives):
                     mode = "or" if alt_index > 0 else "and"
                     conditions = conjunctive_conditions(alternative, links, slug)

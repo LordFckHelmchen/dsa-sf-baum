@@ -1988,7 +1988,7 @@
    "label": "Schwitzkasten",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schwitzkasten.html",
-   "ap": "10 Abenteuerpunkte",
+   "ap": "10 AP",
    "techniques": "Raufen"
   },
   {
@@ -2514,7 +2514,7 @@
    "label": "Würgegriff",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html",
-   "ap": "5 Abenteuerpunkte",
+   "ap": "5 AP",
    "techniques": "Raufen"
   },
   {
@@ -2626,6 +2626,12 @@
    "external": true
   },
   {
+   "id": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon",
+   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon",
+   "type": "external",
+   "external": true
+  },
+  {
    "id": "sfext:drohgebaerden",
    "label": "Drohgebärden",
    "type": "external",
@@ -2695,12 +2701,6 @@
   {
    "id": "sfext:tradition-animisten-in-der-auspraegung-tierkrieger",
    "label": "Tradition (Animisten in der Ausprägung Tierkrieger)",
-   "type": "external",
-   "external": true
-  },
-  {
-   "id": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
-   "label": "Wesen verfügt über den Vorteil Wasserlebewesen",
    "type": "external",
    "external": true
   },
@@ -8563,6 +8563,13 @@
    "label": "Bindung der Waffe"
   },
   {
+   "source": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon",
+   "target": "sf:unterwasserkampf",
+   "kind": "sf",
+   "mode": "and",
+   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon"
+  },
+  {
    "source": "sfext:drohgebaerden",
    "target": "sf:chaz-zchakrr-stil",
    "kind": "sf",
@@ -8722,13 +8729,6 @@
    "kind": "sf",
    "mode": "and",
    "label": "Tradition (Animisten in der Ausprägung Tierkrieger)"
-  },
-  {
-   "source": "sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
-   "target": "sf:unterwasserkampf",
-   "kind": "sf",
-   "mode": "and",
-   "label": "Wesen verfügt über den Vorteil Wasserlebewesen"
   },
   {
    "source": "sfext:wesenszug-olochtai",

@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.4.0](https://github.com/LordFckHelmchen/dsa-sf-baum/compare/v0.3.0...v0.4.0) (2026-12-30)
+
+
+### Features
+
+* derive skill dependencies from talent pages ([#95](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/95)) ([9cc530d](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/9cc530db736e06f077b67326dd8bea2b7a25d7a3))
+
+
+### Bug Fixes
+
+* correct composite weapon filters ([#89](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/89)) ([cc79376](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/cc79376331150702ce83b37a1a852d66ac8f6416))
+* correct Vinsalt-Stil technique source label ([#87](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/87)) ([bf6a042](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/bf6a042eba7ece379cef33af2fae52f8a3dbf8fc))
+* normalize Meisterliches Ausweichen technique label ([#93](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/93)) ([099edef](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/099edef53ee0a9cd3b10e15ebac8b457ffcf27b7))
+* parse singular technique fields ([#90](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/90)) ([e9a402b](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/e9a402bc9f3c95914f327775c5b95b8ac4ca424c))
+
 ## [0.3.0](https://github.com/LordFckHelmchen/dsa-sf-baum/compare/v0.2.0...v0.3.0) (2026-12-30)
 
 

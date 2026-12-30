@@ -37,3 +37,19 @@ def test_schema_requires_node_and_edge_identifiers():
     del value["edges"][0]["source"]
 
     assert not schema_validator().is_valid(value)
+
+
+def test_unterwasserkampf_includes_demon_alternative():
+    edges = [
+        edge for edge in graph()["edges"]
+        if edge["target"] == "sf:unterwasserkampf"
+    ]
+
+    assert any(
+        "Wasserlebewesen" in edge["label"] and edge["mode"] == "and"
+        for edge in edges
+    )
+    assert any(
+        "Dämon" in edge["label"] and edge["mode"] == "or"
+        for edge in edges
+    )

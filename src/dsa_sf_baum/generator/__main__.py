@@ -421,9 +421,37 @@ function applyForce() {
   simulation.alpha(1).restart();
 }
 
+function normalizeAngle(angle) {
+  const tau = 2 * Math.PI;
+  return ((angle % tau) + tau) % tau;
+}
+
+function angleDistance(a, b) {
+  const tau = 2 * Math.PI;
+  const difference = Math.abs(normalizeAngle(a) - normalizeAngle(b));
+  return Math.min(difference, tau - difference);
+}
+
+function circularMean(values) {
+  let x = 0;
+  let y = 0;
+  values.forEach(value => {
+    x += Math.cos(value.angle) * value.weight;
+    y += Math.sin(value.angle) * value.weight;
+  });
+  return Math.abs(x) + Math.abs(y) < 1e-9 ? 0 : Math.atan2(y, x);
+}
+
 function applyRadial() {
   const byDepth = new Map();
-  nodes.filter(n => isNodeVisible(n.id)).forEach(n => {
+  const nodeById = new Map(nodes.map(n => [n.id, n]));
+  const incoming = new Map();
+  GRAPH.edges.forEach(edge => {
+    if (!incoming.has(edge.target)) incoming.set(edge.target, []);
+    incoming.get(edge.target).push(edge);
+  });
+  nodes.forEach(n => {
+    n.radialAngle = undefined;
     const depth = RADIAL_DEPTHS[n.id] || 0;
     if (!byDepth.has(depth)) byDepth.set(depth, []);
     byDepth.get(depth).push(n);
@@ -434,16 +462,50 @@ function applyRadial() {
   const maxNodesPerRing = 36;
   const ringGap = 80;
   const arcGap = 34;
+  const tau = 2 * Math.PI;
   let radius = 70;
   let ringIndex = 0;
   [...byDepth.keys()].sort((a, b) => a - b).forEach(depth => {
     const list = byDepth.get(depth).sort((a, b) => a.label.localeCompare(b.label));
+    list.forEach((n, index) => {
+      const edges = (incoming.get(n.id) || []).filter(edge => {
+        const source = nodeById.get(edge.source);
+        return source && source.radialAngle !== undefined;
+      });
+      const stageEdges = edges.filter(edge => edge.kind === "stage_chain");
+      n.radialWeight = stageEdges.length ? 8 : 1;
+      n.radialPreferredAngle = edges.length
+        ? circularMean(edges.map(edge => ({
+            angle: nodeById.get(edge.source).radialAngle,
+            weight: edge.kind === "stage_chain" ? 8 : edge.kind === "enables" ? 2 : 1
+          })))
+        : index / list.length * tau;
+    });
+
     const subringCount = Math.ceil(list.length / maxNodesPerRing);
     for (let subring = 0; subring < subringCount; subring++) {
       const group = list.slice(subring * maxNodesPerRing, (subring + 1) * maxNodesPerRing);
-      radius = Math.max(radius + (ringIndex ? ringGap : 0), group.length * arcGap / (2 * Math.PI));
-      group.forEach((n, index) => {
-        const angle = -Math.PI / 2 + index / group.length * 2 * Math.PI;
+      radius = Math.max(radius + (ringIndex ? ringGap : 0), group.length * arcGap / tau);
+      const ordered = [...group].sort((a, b) =>
+        normalizeAngle(a.radialPreferredAngle) - normalizeAngle(b.radialPreferredAngle)
+        || a.label.localeCompare(b.label));
+      const baseAngle = index => -Math.PI / 2 + index / ordered.length * tau;
+      const candidates = [0, ...ordered.map((n, index) => normalizeAngle(n.radialPreferredAngle - baseAngle(index)))];
+      let bestOffset = 0;
+      let bestCost = Infinity;
+      candidates.forEach(offset => {
+        let cost = 0;
+        ordered.forEach((n, index) => {
+          cost += angleDistance(baseAngle(index) + offset, n.radialPreferredAngle) * n.radialWeight;
+        });
+        if (cost < bestCost - 1e-9) {
+          bestCost = cost;
+          bestOffset = offset;
+        }
+      });
+      ordered.forEach((n, index) => {
+        const angle = normalizeAngle(baseAngle(index) + bestOffset);
+        n.radialAngle = angle;
         n.x = centerX + radius * Math.cos(angle);
         n.y = centerY + radius * Math.sin(angle);
       });

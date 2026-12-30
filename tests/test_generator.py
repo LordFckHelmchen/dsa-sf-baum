@@ -386,3 +386,14 @@ def test_deterministic_radial_layout_remains_available(tmp_path, monkeypatch):
     assert "n.x = centerX + radius * Math.cos(angle)" in html
     assert "n.y = centerY + radius * Math.sin(angle)" in html
     assert 'layoutMode === "radial"' in html
+
+
+def test_deterministic_radial_layout_uses_relationship_angles(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function normalizeAngle" in html
+    assert "function angleDistance" in html
+    assert "function circularMean" in html
+    assert "radialPreferredAngle" in html
+    assert 'edge.kind === "stage_chain"' in html
+    assert "bestOffset" in html

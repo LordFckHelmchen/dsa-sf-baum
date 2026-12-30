@@ -40,6 +40,16 @@
     "status": "open"
   },
   {
+    "id": "ederion-stil-technique-label",
+    "rule_id": "normalize-weapon-restriction-techniques",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html",
+    "field": "Kampftechniken",
+    "raw_text": "alle Elfenwaffen",
+    "description": "The wiki uses the unparenthesized form 'alle Elfenwaffen'; normalize it to the canonical 'alle (nur Elfenwaffen)' label.",
+    "status": "open"
+  },
+  {
     "id": "eidechsenkrieger-missing-heading",
     "rule_id": "extract-html-title-for-missing-heading",
     "category": "variant",
@@ -60,6 +70,16 @@
     "status": "open"
   },
   {
+    "id": "gegenhalten-nahkampftechniken-mit-parade",
+    "rule_id": "normalize-nahkampftechniken-mit-parade",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html",
+    "field": "Kampftechniken",
+    "raw_text": "die über einen PA-Wert verfügen",
+    "description": "The wiki uses the relative clause 'die über einen PA-Wert verfügen' instead of the canonical 'alle Nahkampftechniken mit Parade' label; the duplicated 'Nahkampf' is handled separately.",
+    "status": "open"
+  },
+  {
     "id": "geisterkrieger-missing-heading",
     "rule_id": "extract-html-title-for-missing-heading",
     "category": "variant",
@@ -67,6 +87,26 @@
     "field": "HTML title",
     "raw_text": "<title>Geisterkrieger-Stil - DSA Regel-Wiki</title>",
     "description": "The page has no usable h1/h2 heading or manifest title, but provides the ability name in its HTML title element.",
+    "status": "open"
+  },
+  {
+    "id": "meister-elfischer-waffen-technique-label",
+    "rule_id": "normalize-weapon-restriction-techniques",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html",
+    "field": "Kampftechniken",
+    "raw_text": "alle - aber nur für Elfenwaffen",
+    "description": "The wiki uses 'alle - aber nur für Elfenwaffen' instead of the canonical 'alle (nur Elfenwaffen)' label.",
+    "status": "open"
+  },
+  {
+    "id": "meister-zwergischer-waffen-technique-label",
+    "rule_id": "normalize-weapon-restriction-techniques",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html",
+    "field": "Kampftechniken",
+    "raw_text": "alle - aber nur für Zwergenwaffen",
+    "description": "The wiki uses 'alle - aber nur für Zwergenwaffen' instead of the canonical 'alle (nur Zwergenwaffen)' label.",
     "status": "open"
   },
   {
@@ -97,6 +137,16 @@
     "field": "Voraussetzungen",
     "raw_text": "Stufe II;",
     "description": "The second stage marker uses a semicolon instead of the colon used by the other stage markers.",
+    "status": "open"
+  },
+  {
+    "id": "schnellladen-composite-weapon-label",
+    "rule_id": "normalize-composite-weapon-techniques",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html",
+    "field": "Kampftechniken",
+    "raw_text": "Schleudern oder Wurfwaffen",
+    "description": "The wiki combines 'Schleudern' and 'Wurfwaffen' with 'oder'; normalize the composite label to the canonical comma-separated technique labels.",
     "status": "open"
   },
   {

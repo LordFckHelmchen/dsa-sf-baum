@@ -1,5 +1,34 @@
 # Changelog
 
+## [0.3.0](https://github.com/LordFckHelmchen/dsa-sf-baum/compare/v0.2.0...v0.3.0) (2026-12-30)
+
+
+### Features
+
+* add combat technique graph filter ([#71](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/71)) ([75be84e](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/75be84e05df6b5a3e1ee8f455a56f267761c4bba))
+* add radial dependency layout ([#74](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/74)) ([a413074](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/a4130748dce4ec1e8704884ca32325ed7536814b))
+* align radial layout with prerequisites ([#77](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/77)) ([8da4d68](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/8da4d68285ed11d09d3de67838dea1680f935754))
+* assign fixed radial rings by node type ([#84](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/84)) ([87d9597](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/87d95976a3636d124f1f2ccf42acaac58754e884))
+* clarify graph legend and fighting style colors ([#86](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/86)) ([da55fbb](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/da55fbbc18e05a1ae8c3883ec83efb16b77ebc30))
+* group attribute and skill levels ([#70](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/70)) ([e187d98](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/e187d983b8fa60ae3286a6e2aca29074cc85ac88)), closes [#50](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/50)
+* make D3 force layout the default ([#76](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/76)) ([f4bc034](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/f4bc0343f9766d3f823fc1313c9792ec79b9c73b))
+* make deterministic radial layout the default ([02970b4](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/02970b4455aa784283351fd783a031468672205b))
+* make enables visibility selection-aware ([#78](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/78)) ([8a7ce34](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/8a7ce34c9057949bc1945223e135819086b5896d))
+* order radial root nodes by type ([#82](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/82)) ([fb664f4](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/fb664f4420027373959523d354d9973f75bb3c2b))
+* start SF layouts at ring one ([#81](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/81)) ([b671bb8](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/b671bb86a809085f341c5c4f43ea559762622e15))
+* use D3 forces for radial layout ([#75](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/75)) ([d02144a](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/d02144a7f56df62e16ff7472c8549684b24859a2))
+
+
+### Bug Fixes
+
+* classify detail pages using breadcrumbs ([#69](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/69)) ([c64699b](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/c64699b9d9ed151f695dfff84ab94f2b042ff749))
+* include enables in radial depth calculation ([#80](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/80)) ([14d241b](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/14d241b5da0e8c424d5bc888c46c10874941bd14))
+* keep collective techniques out of base filters ([#72](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/72)) ([e9a428c](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/e9a428cf6782ca7256fef1bb026bc65cf6fffcda))
+* move graph controls and details above graph ([#85](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/85)) ([ee4e22c](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/ee4e22cf881f74e10da70ffc9a474f04dcc60ebe))
+* render implicit stage chains as prerequisites ([#73](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/73)) ([6edecd6](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/6edecd69e076c9424b15ad3711ebaf9dceaa1433))
+* reset build count at release tags ([#67](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/67)) ([8e373b6](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/8e373b603c3f2cf420e417a2934dd4abaae1f5a9))
+* resolve enables edge endpoints for rendering ([#79](https://github.com/LordFckHelmchen/dsa-sf-baum/issues/79)) ([3a053f4](https://github.com/LordFckHelmchen/dsa-sf-baum/commit/3a053f4280465cb27672fb81036a2ff052f490f2))
+
 ## [0.2.0](https://github.com/LordFckHelmchen/dsa-sf-baum/compare/v0.1.0...v0.2.0) (2026-12-27)
 
 

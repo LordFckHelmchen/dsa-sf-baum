@@ -2,84 +2,97 @@
 
 ## Summary
 
-- Detail pages: 286 → 286 (+0, -0, 145 changed)
-- Graph nodes: 387 → 387 (+0, -0)
-- Graph edges: 873 → 873 (+0, -0)
+- Detail pages: 288 → 288 (+0, -0, 0 changed)
+- Graph nodes: 357 → 358 (+2, -1)
+- Graph edges: 883 → 884 (+2, -1)
 
-## Changed detail pages
+## Added nodes
 
-- https://dsa.ulisses-regelwiki.de/EKS_Aufspie%C3%9Fen.html
-- https://dsa.ulisses-regelwiki.de/EKS_Binden.html
-- https://dsa.ulisses-regelwiki.de/EKS_Breschenangriff.html
-- https://dsa.ulisses-regelwiki.de/EKS_FahrenderSch%C3%BCtze.html
-- https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html
-- https://dsa.ulisses-regelwiki.de/ESF_Angriff_nach_Hinten.html
-- https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Aufliegende_Klinge.html
-- https://dsa.ulisses-regelwiki.de/ESF_Blattschuss.html
-- https://dsa.ulisses-regelwiki.de/ESF_Blitzreflexe.html
-- https://dsa.ulisses-regelwiki.de/ESF_Defensives_Verhalten.html
-- https://dsa.ulisses-regelwiki.de/ESF_Drachentod.html
-- https://dsa.ulisses-regelwiki.de/ESF_Drehwurf.html
-- https://dsa.ulisses-regelwiki.de/ESF_Eisenfaust.html
-- https://dsa.ulisses-regelwiki.de/ESF_Erweiterte_Drachenkampf_Taktik.html
-- https://dsa.ulisses-regelwiki.de/ESF_Extremschuss.html
-- https://dsa.ulisses-regelwiki.de/ESF_Geschickter_Wurf.html
-- https://dsa.ulisses-regelwiki.de/ESF_Haltegriffbrechen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Handkantenschlag.html
-- https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Kernschuss.html
-- https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Sturmangriff.html
-- https://dsa.ulisses-regelwiki.de/ESF_Machtvoller_Wirbelangriff.html
-- https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html
-- https://dsa.ulisses-regelwiki.de/ESF_MeisterlicherWurf.html
-- https://dsa.ulisses-regelwiki.de/ESF_Meisterlicher_Turnierreiter.html
-- https://dsa.ulisses-regelwiki.de/ESF_Meisterliches_Umrennen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Miese_Tricks.html
-- https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html
-- https://dsa.ulisses-regelwiki.de/ESF_Nervoes_machen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Offensives_Verhalten.html
-- https://dsa.ulisses-regelwiki.de/ESF_Reizen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Riskanter_Schuss.html
-- https://dsa.ulisses-regelwiki.de/ESF_Rueckendeckung.html
-- https://dsa.ulisses-regelwiki.de/ESF_Schmerzwut.html
-- https://dsa.ulisses-regelwiki.de/ESF_Sprungwurf.html
-- https://dsa.ulisses-regelwiki.de/ESF_Taktik_durchbrechen.html
-- https://dsa.ulisses-regelwiki.de/ESF_Tiefe_Wunde.html
-- https://dsa.ulisses-regelwiki.de/ESF_Verbesserte_Aufmerksamkeit.html
-- https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Betaeubungsschlag.html
-- https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Doppelangriff.html
-- https://dsa.ulisses-regelwiki.de/ESF_Verbesserter_Schwitzkasten.html
-- https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html
-- https://dsa.ulisses-regelwiki.de/ESF_Zweifacher_Angriff.html
-- https://dsa.ulisses-regelwiki.de/ESK_Fu%C3%9Ffeger.html
-- https://dsa.ulisses-regelwiki.de/ESK_HoheKlinge.html
-- https://dsa.ulisses-regelwiki.de/ESK_Kopfsto%C3%9F.html
-- https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtgerRundumschlag.html
-- https://dsa.ulisses-regelwiki.de/ESK_M%C3%A4chtigerLanzenangriff.html
-- https://dsa.ulisses-regelwiki.de/ESK_Schilddeckung.html
-- … and 95 more
+- Das Wesen verfügt über den Vorteil Wasserlebewesen (`sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen`)
+- ist ein Dämon (`sfext:ist-ein-daemon`)
+
+## Removed nodes
+
+- Wesen verfügt über den Vorteil Wasserlebewesen (`sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen`)
+
+## Added edges
+
+- Das Wesen verfügt über den Vorteil Wasserlebewesen → Unterwasserkampf (sf, and)
+- ist ein Dämon → Unterwasserkampf (sf, or)
+
+## Removed edges
+
+- Wesen verfügt über den Vorteil Wasserlebewesen → Unterwasserkampf (sf, and)
 
 ## Source consistency checks
 
-- Parser review items: 10
-- External nodes without crawled page: 3
+- Parser review items: 4
+- External nodes without crawled page: 1
 
 ### Missing source pages
 
-- Extended ability target not in crawled pages: 'Angetäuschter Angriff' (https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html)
-- Extended ability target not in crawled pages: 'Drehschlag' (https://dsa.ulisses-regelwiki.de/drehschlag.html)
 - Matching style not in crawled pages: 'Weg des Offiziers' (https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html)
-- Angetäuschter Angriff (`sfext:angetaeuschter-angriff`) references uncrawled page https://dsa.ulisses-regelwiki.de/angetaeuschter-angriff.html
-- Drehschlag (`sfext:drehschlag`) references uncrawled page https://dsa.ulisses-regelwiki.de/drehschlag.html
 - Weg des Offiziers (`sfext:https-dsa-ulisses-regelwiki-de-tsf-weg-des-offiziers-html`) references uncrawled page https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html
 
 ### Parser conflicts
 
-- Ambiguous stage reference without stage number: 'Ausfall' (on ausfall)
-- Ambiguous stage reference without stage number: 'Finte I/II/III (je nach Antäuschen-Stufe)' (on finte)
-- Ambiguous stage reference without stage number: 'Kernschuss' (on kernschuss)
-- Ambiguous stage reference without stage number: 'Wirbelangriff' (on wirbelangriff)
-- Complex reference interpreted as finte: 'Finte I/II/III (je nach Antäuschen-Stufe)'
 - Complex reference interpreted as ungeheuer-taktik-einzelne-spezies: 'SF Ungeheuer-Taktik'
-- Generic style prerequisite without concrete style link: 'ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein' -> Kampfstil-Kombination
+- Generic style prerequisite without concrete style link: 'passende Kampfstilsonderfertigkeit' -> Kampfstil-Kombination
+- Non-specific style prerequisite normalized: 'ein Kampfstil; Voraussetzungen für den zweiten Kampfstil müssen erfüllt sein'
+
+## Post-processing rules
+
+- Active rules: 15
+- Fixed rules: 0
+
+### Active rules
+
+- `extract-html-title-for-missing-heading` — Use the HTML title element when a detail page has no usable h1/h2 heading or manifest title.
+  - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/eidechsenkrieger-stil.html — `<title>Eidechsenkrieger-Stil - DSA Regel-Wiki</title>` (`eidechsenkrieger-missing-heading`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/geisterkrieger-stil.html — `<title>Geisterkrieger-Stil - DSA Regel-Wiki</title>` (`geisterkrieger-missing-heading`, variant, open)
+- `normalize-adersin-matching-style-link` — Correct the Alter Adersin-Stil link target when the wiki pairs its label with the Al’Drakorhim-Stil URL.
+  - https://dsa.ulisses-regelwiki.de/ESK_Vorbeiziehen.html — `Alter Adersin-Stil` (`adersin-link-target-vorbeiziehen`, error, open)
+  - https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html — `Alter Adersin-Stil` (`adersin-link-target-windmuehle`, error, open)
+- `normalize-attribute-threshold-spacing` — Normalize compact attribute thresholds such as `KK15` to `KK 15`.
+  - https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html — `KK15` (`waffenwurf-kk15-spacing`, error, open)
+  - https://dsa.ulisses-regelwiki.de/ESK_Windm%C3%BChle.html — `GE 15 oder KK15` (`windmuehle-kk15-spacing`, error, open)
+  - https://dsa.ulisses-regelwiki.de/ESK_WuchtigerWurf.html — `KK15` (`wuchtiger-wurf-kk15-spacing`, error, open)
+  - https://dsa.ulisses-regelwiki.de/ESK_Zertr%C3%BCmmern.html — `KK15` (`zertruemmern-kk15-spacing`, error, open)
+- `normalize-composite-weapon-techniques` — Normalize OR forms of Schleudern/Wurfwaffen to the comma-separated canonical label.
+  - https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html — `Schleudern oder Wurfwaffen` (`schnellladen-composite-weapon-label`, variant, open)
+- `normalize-matching-style-field` — Normalize the paragraph form of the matching fighting style field.
+  - https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html — `Passende Kampfstile: Unauer Schule · Zyklopäisches Ringen` (`wuergegriff-matching-style-paragraph`, variant, open)
+- `normalize-nahkampfkampftechniken` — Correct the duplicated word in `alle Nahkampfkampftechniken` to `alle Nahkampftechniken`.
+  - https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html — `alle Nahkampfkampftechniken, die über einen PA-Wert verfügen` (`gegenhalten-nahkampfkampftechniken`, error, open)
+- `normalize-nahkampftechniken-mit-parade` — Use the canonical `alle Nahkampftechniken mit Parade` label for the PA-value variant.
+  - https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html — `die über einen PA-Wert verfügen` (`gegenhalten-nahkampftechniken-mit-parade`, variant, open)
+- `normalize-praeziser-schuss-reference` — Expand the abbreviated `Präziser Schuss` stage references to the canonical `Präziser Schuss/Wurf` name.
+  - https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html — `Präziser Schuss I` (`praeziser-schuss-wurf-short-name`, error, open)
+- `normalize-sefirasab-matching-style-label` — Correct the truncated Sefirasab-Stil link text in the matching fighting style table.
+  - https://dsa.ulisses-regelwiki.de/ESF_Versteckte_Klinge.html — `Sefirasab-Sti` (`sefirasab-stil-truncated-label`, error, open)
+- `normalize-singular-technique-field` — Normalize the singular `Kampftechnik` field label to `Kampftechniken`.
+  - https://dsa.ulisses-regelwiki.de/KSF_Aufmerksamkeit.html — `Kampftechnik: alle` (`aufmerksamkeit-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/KSF_BerittenerFlugkampf.html — `Kampftechnik: alle` (`berittener-flugkampf-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html — `Kampftechnik: alle` (`feindgespuer-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html — `Kampftechnik: Lanzen` (`frontalangriff-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html — `Kampftechnik: Stangenwaffen` (`herunterstossen-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html — `Kampftechnik: alle Nahkampftechniken` (`kampf-im-wasser-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html — `Kampftechnik: Stangenwaffen` (`pikenwall-singular-technique-field`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html — `Kampftechnik: alle Nahkampftechniken` (`sprung-vom-reittier-singular-technique-field`, variant, open)
+- `normalize-stage-marker-comma` — Normalize a stage marker followed by a comma to the colon form expected by the parser.
+  - https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html — `Stufe II,` (`belastungsgewoehnung-stage-separator`, error, open)
+- `normalize-stage-marker-semicolon` — Normalize a stage marker followed by a semicolon to the colon form expected by the parser.
+  - https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html — `Stufe II;` (`praeziser-schuss-wurf-stage-separator`, error, open)
+- `normalize-vinsalt-stil-technique-label` — Correct the Vinsalt-Stil technique label to `Zweihandschwerter` as confirmed by Kodex des Schwertes, page 331.
+  - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html — `Armbrüste, Fechtwaffen, Zweihänder` (`vinsalt-stil-technique-label`, error, open)
+- `normalize-weapon-restriction-techniques` — Normalize restricted collective weapon labels to the `alle (nur ...)` form.
+  - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html — `alle Elfenwaffen` (`ederion-stil-technique-label`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html — `alle - aber nur für Elfenwaffen` (`meister-elfischer-waffen-technique-label`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html — `alle - aber nur für Zwergenwaffen` (`meister-zwergischer-waffen-technique-label`, variant, open)
+- `strip-trailing-parenthetical-for-link-resolution` — Normalize linked references with a trailing parenthetical suffix for exact anchor lookup.
+  - https://dsa.ulisses-regelwiki.de/ESF_Antaeuschen.html — `Finte I/II/III (je nach Antäuschen-Stufe)` (`antaeuschen-finte-suffix`, variant, open)
+  - https://dsa.ulisses-regelwiki.de/ESF_Nachladespezialist.html — `Schnellladen (der jeweiligen Kampftechnik)` (`nachladespezialist-schnellladen-suffix`, variant, open)
+
+### Fixed rules
+
+- None

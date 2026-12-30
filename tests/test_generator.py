@@ -288,6 +288,22 @@ def test_advanced_search_offers_technique_multi_select(tmp_path, monkeypatch):
     assert json.loads(match.group(1))["Schwerter"] == ["attr:GE", "sf:alpha"]
 
 
+def test_controls_and_details_share_flow_block_above_graph(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert '<div id="control-panel">' in html
+    panel = html.index('<div id="control-panel">')
+    toolbar = html.index('<div id="toolbar">')
+    details = html.index('<div id="details">')
+    graph = html.index('<svg id="graph">')
+    assert panel < toolbar < details < graph
+    assert "flex-wrap: wrap" in html
+    assert "#advanced-search .advanced-menu { position: static;" in html
+    assert "#suggestions { position: static;" in html
+    assert "#details { position: static;" in html
+    assert "position: fixed; right: 12px" not in html
+
+
 def radial_depth_graph():
     return {
         "meta": {"source": "test", "detail_pages": 1, "nodes": 9, "edges": 8},

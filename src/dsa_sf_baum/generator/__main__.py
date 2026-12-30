@@ -169,12 +169,13 @@ TEMPLATE = r"""<!DOCTYPE html>
   .stats, .legend { font-size: 12px; color: #9aa4b0; }
   .legend span { display: inline-block; margin-right: 14px; }
   .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
-  #toolbar { padding: 8px 16px; background: #1d232a; display: flex; gap: 12px; align-items: center; }
-  #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 280px; }
-  #search-wrap { position: relative; }
-  #advanced-search { position: relative; }
+  #control-panel { background: #1d232a; border-bottom: 1px solid #2c353f; }
+  #toolbar { padding: 8px 16px; background: #1d232a; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+  #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 100%; }
+  #search-wrap { position: relative; flex: 1 1 280px; min-width: 0; }
+  #advanced-search { position: relative; flex: 1 1 320px; min-width: 0; }
   #advanced-search summary { cursor: pointer; font-size: 13px; }
-  #advanced-search .advanced-menu { position: absolute; top: calc(100% + 6px); left: 0; z-index: 1000; width: 320px;
+  #advanced-search .advanced-menu { position: static; width: 100%;
                                    background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; padding: 8px; }
   #advanced-search fieldset { border: 0; margin: 0; padding: 0; }
   #technique-options { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px;
@@ -182,15 +183,15 @@ TEMPLATE = r"""<!DOCTYPE html>
   #technique-options label { font-size: 13px; }
   #clear-technique-filter { margin-top: 8px; background: #14181d; color: #e8eaed; border: 1px solid #2c353f;
                             border-radius: 4px; padding: 5px 8px; cursor: pointer; }
-  #suggestions { position: absolute; top: calc(100% + 4px); left: 0; width: 280px; max-height: 320px; overflow-y: auto;
-                 background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; display: none; z-index: 1000; }
+  #suggestions { position: static; width: 100%; max-height: 320px; overflow-y: auto;
+                 background: #1d232a; border: 1px solid #2c353f; border-radius: 4px; display: none; }
   #suggestions .suggestion { padding: 6px 10px; cursor: pointer; font-size: 13px; }
   #suggestions .suggestion:hover, #suggestions .suggestion.active { background: #2c353f; }
   #suggestions .suggestion .type { color: #9aa4b0; font-size: 11px; margin-left: 6px; }
   #layout-toggle { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
   #enables-toggle { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #9aa4b0; }
   #graph { width: 100%; height: calc(100vh - 190px); background: #14181d; }
-  #details { position: fixed; right: 12px; top: 130px; width: 320px; max-height: 70vh; overflow: auto;
+  #details { position: static; width: auto; max-height: 40vh; overflow: auto; margin: 0 16px 12px;
              background: #1d232a; border: 1px solid #2c353f; border-radius: 8px; padding: 12px; font-size: 13px; display: none; }
   #details h2 { font-size: 15px; margin: 0 0 8px; }
   #details .close { float: right; cursor: pointer; color: #9aa4b0; }
@@ -226,6 +227,7 @@ TEMPLATE = r"""<!DOCTYPE html>
     <span><span class="dot" style="background:#a371f7"></span>enables (durch Kampfstil freigeschaltet)</span>
   </div>
 </header>
+<div id="control-panel">
 <div id="toolbar">
   <button id="layout-toggle">Layout: Radial</button>
   <label id="enables-toggle"><input id="enables-always" type="checkbox"> Enables-Kanten immer anzeigen</label>
@@ -244,6 +246,8 @@ TEMPLATE = r"""<!DOCTYPE html>
     </div>
   </details>
   <span class="stats">Klicke auf einen Knoten für Details. Orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
+</div>
+<div id="details"><span class="close" onclick="clearSelection()">✕</span><div id="details-body"></div></div>
 </div>
 <svg id="graph">
   <defs>
@@ -264,7 +268,6 @@ TEMPLATE = r"""<!DOCTYPE html>
     </marker>
   </defs>
 </svg>
-<div id="details"><span class="close" onclick="clearSelection()">✕</span><div id="details-body"></div></div>
 <noscript><div id="fallback">__FALLBACK__</div></noscript>
 <script>__D3__</script>
 <script>

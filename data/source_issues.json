@@ -110,6 +110,16 @@
     "status": "open"
   },
   {
+    "id": "vinsalt-stil-technique-label",
+    "rule_id": "normalize-vinsalt-stil-technique-label",
+    "category": "error",
+    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html",
+    "field": "Kampftechniken",
+    "raw_text": "Armbrüste, Fechtwaffen, Zweihänder",
+    "description": "The wiki lists `Zweihänder` instead of `Zweihandschwerter`; Kodex des Schwertes, page 331, confirms `Zweihandschwerter` for the Vinsalt-Stil.",
+    "status": "open"
+  },
+  {
     "id": "waffenwurf-kk15-spacing",
     "rule_id": "normalize-attribute-threshold-spacing",
     "url": "https://dsa.ulisses-regelwiki.de/ESK_Waffenwurf.html",

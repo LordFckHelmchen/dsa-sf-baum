@@ -31,6 +31,36 @@ def test_nahkampfkampftechniken_rule_contract():
     assert apply_rules(text) == (text, [])
 
 
+def test_vinsalt_stil_technique_label_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-vinsalt-stil-technique-label")
+    text = "Armbrüste, Fechtwaffen, Zweihänder"
+
+    assert rule.scope == "technique_text"
+    assert apply_rules(text, scope="technique_text") == (
+        "Armbrüste, Fechtwaffen, Zweihandschwerter",
+        [rule.id],
+    )
+    assert apply_rules("Armbrüste, Fechtwaffen, Zweihandschwerter", scope="technique_text") == (
+        "Armbrüste, Fechtwaffen, Zweihandschwerter",
+        [],
+    )
+    assert apply_rules(text) == (text, [])
+    assert apply_rules("Zweihänder", scope="technique_text") == ("Zweihänder", [])
+
+
+def test_vinsalt_stil_source_issue_is_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    issue = next(issue for issue in issues if issue["rule_id"] == "normalize-vinsalt-stil-technique-label")
+
+    assert issue["category"] == "error"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html"
+    assert issue["field"] == "Kampftechniken"
+    assert issue["raw_text"] == "Armbrüste, Fechtwaffen, Zweihänder"
+    assert issue["status"] == "open"
+    assert "Kodex des Schwertes" in issue["description"]
+    assert "331" in issue["description"]
+
+
 def test_praeziser_schuss_short_name_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-praeziser-schuss-reference")
     text = "IN 15, Präziser Schuss I; Stufe III: IN 17, Präziser Schuss II"

@@ -26,6 +26,13 @@ def _normalize_nahkampfkampftechniken(text: str) -> str:
     return re.sub(r"\balle Nahkampfkampftechniken\b", "alle Nahkampftechniken", text)
 
 
+def _normalize_vinsalt_stil_technique_label(text: str) -> str:
+    return text.replace(
+        "Armbrüste, Fechtwaffen, Zweihänder",
+        "Armbrüste, Fechtwaffen, Zweihandschwerter",
+    )
+
+
 def _strip_trailing_parenthetical(text: str) -> str:
     return re.sub(r"\s*\([^)]*\)\s*$", "", text).strip()
 
@@ -101,6 +108,12 @@ RULES = [
         id="normalize-nahkampfkampftechniken",
         description="Correct the duplicated word in `alle Nahkampfkampftechniken` to `alle Nahkampftechniken`.",
         transform=_normalize_nahkampfkampftechniken,
+        scope="technique_text",
+    ),
+    Rule(
+        id="normalize-vinsalt-stil-technique-label",
+        description="Correct the Vinsalt-Stil technique label to `Zweihandschwerter` as confirmed by Kodex des Schwertes, page 331.",
+        transform=_normalize_vinsalt_stil_technique_label,
         scope="technique_text",
     ),
     Rule(

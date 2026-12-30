@@ -545,6 +545,27 @@ def test_technique_source_error_is_normalized(tmp_path, monkeypatch):
     assert node["techniques"] == "alle Nahkampftechniken, die über einen PA-Wert verfügen"
 
 
+def test_vinsalt_stil_uses_canonical_two_handed_swords_technique(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil",
+                "title": "Vinsalt-Stil",
+                "prereq": "GE 13",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "Armbrüste, Fechtwaffen, Zweihänder</p>"
+                ),
+            }
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sf:vinsalt-stil")
+    assert node["techniques"] == "Armbrüste, Fechtwaffen, Zweihandschwerter"
+
+
 def test_attribute_and_skill_levels_share_base_nodes(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

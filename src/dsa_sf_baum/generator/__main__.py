@@ -167,8 +167,15 @@ TEMPLATE = r"""<!DOCTYPE html>
   header { padding: 12px 16px; background: #1d232a; border-bottom: 1px solid #2c353f; }
   h1 { font-size: 18px; margin: 0 0 4px; }
   .stats, .legend { font-size: 12px; color: #9aa4b0; }
-  .legend span { display: inline-block; margin-right: 14px; }
-  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; }
+  .legend-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 4px; }
+  .legend-item { display: inline-flex; align-items: center; gap: 5px; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; }
+  .edge-symbol { position: relative; display: inline-block; width: 28px; height: 10px; flex: 0 0 28px; }
+  .edge-symbol::before { content: ""; position: absolute; left: 0; right: 7px; top: 4px; border-top: 2px solid #3a4653; }
+  .edge-symbol::after { content: ""; position: absolute; right: 0; top: 1px; border-left: 7px solid #3a4653; border-top: 4px solid transparent; border-bottom: 4px solid transparent; }
+  .edge-symbol.or::before { border-top-style: dashed; }
+  .edge-symbol.enables::before { border-top-color: #a371f7; }
+  .edge-symbol.enables::after { border-left-color: #a371f7; }
   #control-panel { background: #1d232a; border-bottom: 1px solid #2c353f; }
   #toolbar { padding: 8px 16px; background: #1d232a; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
   #search { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; width: 100%; }
@@ -200,7 +207,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   .node { cursor: pointer; stroke: #14181d; stroke-width: 1.5px; }
   .node.dim { opacity: 0.15; }
   .link { stroke: #3a4653; stroke-opacity: 0.7; }
-  .link.or { stroke: #b58900; stroke-dasharray: 2 2; }
+  .link.or { stroke: #3a4653; stroke-dasharray: 2 2; }
   .link.enables { stroke: #a371f7; }
   .node.selected { stroke: #ffffff; stroke-width: 2.5px; }
   .link.dim { stroke-opacity: 0.08; }
@@ -220,11 +227,20 @@ TEMPLATE = r"""<!DOCTYPE html>
   <h1>DSA SF-Baum – Abhängigkeiten der Kampf-Sonderfertigkeiten</h1>
   <div class="stats" id="stats"></div>
   <div class="legend">
-    <span><span class="dot" style="background:#4f9cf9"></span>Sonderfertigkeit</span>
-    <span><span class="dot" style="background:#3fb950"></span>Attribut</span>
-    <span><span class="dot" style="background:#d29922"></span>Fertigkeit</span>
-    <span><span class="dot" style="background:#8b949e"></span>Extern / nicht gecrawlt</span>
-    <span><span class="dot" style="background:#a371f7"></span>enables (durch Kampfstil freigeschaltet)</span>
+    <div class="legend-row">
+      <strong>Knoten:</strong>
+      <span class="legend-item"><span class="dot" style="background:#4f9cf9"></span>Sonderfertigkeit</span>
+      <span class="legend-item"><span class="dot" style="background:#a371f7"></span>Kampfstil</span>
+      <span class="legend-item"><span class="dot" style="background:#3fb950"></span>Attribut</span>
+      <span class="legend-item"><span class="dot" style="background:#d29922"></span>Fertigkeit</span>
+      <span class="legend-item"><span class="dot" style="background:#8b949e"></span>Extern / nicht gecrawlt</span>
+    </div>
+    <div class="legend-row">
+      <strong>Kanten:</strong>
+      <span class="legend-item"><span class="edge-symbol" aria-hidden="true"></span>Voraussetzung</span>
+      <span class="legend-item"><span class="edge-symbol or" aria-hidden="true"></span>ODER-Alternative (gestrichelt)</span>
+      <span class="legend-item"><span class="edge-symbol enables" aria-hidden="true"></span>Enables-Kante (durch Kampfstil freigeschaltet)</span>
+    </div>
   </div>
 </header>
 <div id="control-panel">
@@ -245,7 +261,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <button id="clear-technique-filter" type="button">Filter zurücksetzen</button>
     </div>
   </details>
-  <span class="stats">Klicke auf einen Knoten für Details. Orange = ODER-Alternative. Pfeile zeigen die Abhängigkeitsrichtung.</span>
+  <span class="stats">Klicke auf einen Knoten für Details.</span>
 </div>
 <div id="details"><span class="close" onclick="clearSelection()">✕</span><div id="details-body"></div></div>
 </div>
@@ -255,7 +271,7 @@ TEMPLATE = r"""<!DOCTYPE html>
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#3a4653"></path>
     </marker>
     <marker id="arrow-or" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-      <path d="M 0 0 L 10 5 L 0 10 z" fill="#b58900"></path>
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#3a4653"></path>
     </marker>
     <marker id="arrow-enables" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
       <path d="M 0 0 L 10 5 L 0 10 z" fill="#a371f7"></path>
@@ -275,6 +291,8 @@ const BUILD_VERSION = __BUILD_VERSION__;
 const GRAPH = __DATA__;
 const TECHNIQUE_FILTER = __TECHNIQUE_FILTER__;
 const COLORS = { sf: "#4f9cf9", attribute: "#3fb950", skill: "#d29922", external: "#8b949e" };
+const FIGHTING_STYLE_URL_SEGMENT = "SF_Kampfstilsonderfertigkeiten/";
+const FIGHTING_STYLE_COLOR = "#a371f7";
 const RADIAL_DEPTHS = __RADIAL_DEPTHS__;
 const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
@@ -328,9 +346,17 @@ function baseArrow(d) {
 const link = container.append("g").selectAll("line").data(links).join("line")
   .attr("class", d => "link" + (d.mode === "or" ? " or" : "") + (d.kind === "enables" ? " enables" : ""))
   .attr("marker-end", baseArrow);
+function isFightingStyle(d) {
+  return d.type === "sf" && typeof d.url === "string" &&
+    d.url.includes(FIGHTING_STYLE_URL_SEGMENT);
+}
+function nodeColor(d) {
+  return isFightingStyle(d) ? FIGHTING_STYLE_COLOR : COLORS[d.type] || "#8b949e";
+}
+
 const node = container.append("g").selectAll("circle").data(nodes).join("circle")
   .attr("class", "node").attr("r", d => d.type === "sf" ? 9 : 6)
-  .attr("fill", d => COLORS[d.type] || "#8b949e");
+  .attr("fill", nodeColor);
 node.append("title").text(d => d.label);
 const label = container.append("g").selectAll("text").data(nodes).join("text")
   .attr("class", "label").text(d => d.label);

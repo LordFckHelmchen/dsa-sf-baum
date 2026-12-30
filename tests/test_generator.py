@@ -68,6 +68,60 @@ def test_generated_html_embeds_graph_and_fallback_list(tmp_path, monkeypatch):
     assert "GE ≥13" in html
 
 
+def test_legend_separates_node_and_edge_symbols(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    legend = html.split('<div class="legend">', 1)[1].split("</header>", 1)[0]
+    assert "<strong>Knoten:</strong>" in legend
+    assert "<strong>Kanten:</strong>" in legend
+    assert legend.count('class="edge-symbol') == 3
+    assert 'class="edge-symbol or"' in legend
+    assert 'class="edge-symbol enables"' in legend
+    assert "Voraussetzung" in legend
+    assert "ODER-Alternative (gestrichelt)" in legend
+    assert "Enables-Kante (durch Kampfstil freigeschaltet)" in legend
+    assert '<span class="legend-item"><span class="dot" style="background:#a371f7"></span>Kampfstil</span>' in legend
+    assert "Orange = ODER-Alternative" not in html
+
+
+def test_or_edges_are_neutral_and_dashed(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert ".link.or { stroke: #3a4653; stroke-dasharray: 2 2; }" in html
+    marker = re.search(r'<marker id="arrow-or".*?</marker>', html, re.DOTALL)
+    assert marker is not None
+    assert 'fill="#3a4653"' in marker.group(0)
+    assert 'fill="#b58900"' not in marker.group(0)
+
+
+def test_fighting_style_nodes_have_a_distinct_color(tmp_path, monkeypatch):
+    graph = sample_graph()
+    graph["nodes"] = [
+        {
+            "id": "sf:style",
+            "label": "Style",
+            "type": "sf",
+            "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/style.html",
+        },
+        {
+            "id": "sf:extended",
+            "label": "Extended",
+            "type": "sf",
+            "url": "https://dsa.ulisses-regelwiki.de/SF_Erweitertekampfstilsonderfertigkeiten/extended.html",
+        },
+    ]
+    graph["edges"] = []
+
+    html = run_generator(tmp_path, monkeypatch, graph)
+
+    assert 'const FIGHTING_STYLE_URL_SEGMENT = "SF_Kampfstilsonderfertigkeiten/";' in html
+    assert 'const FIGHTING_STYLE_COLOR = "#a371f7";' in html
+    assert "function isFightingStyle(d)" in html
+    assert "function nodeColor(d)" in html
+    assert 'return isFightingStyle(d) ? FIGHTING_STYLE_COLOR : COLORS[d.type] || "#8b949e";' in html
+    assert '.attr("fill", nodeColor)' in html
+
+
 def test_details_use_edge_label_for_attribute_thresholds(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 

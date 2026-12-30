@@ -87,7 +87,7 @@ def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
 # </p><p>, so a field must end at the next known field label as well as at </p>.
 FIELD_NAMES = [
     "Regel", "Erschwernis", "Voraussetzungen", "Voraussetzung",
-    "Erweiterte Kampfsonderfertigkeiten", "Kampftechniken", "Kampftechnik", "AP-Wert",
+    "Erweiterte Kampfsonderfertigkeiten", "Kampftechniken", "AP-Wert",
     "Anmerkung", "Errata", "Publikation(en)", "Publikationen",
 ]
 FIELD_BOUNDARY = (
@@ -318,6 +318,7 @@ def main() -> None:
     # second pass: parse every detail page
     for url, entry in sorted(detail_pages.items()):
         page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
+        page_html, _ = apply_rules(page_html, scope="page_html")
         title = page_title(page_html, entry, url)
         base, stages = parse_title(title)
         slug = slugify(base)
@@ -343,7 +344,7 @@ def main() -> None:
 
         ap_html = extract_field(page_html, "AP-Wert")
         ap_text = html_to_text(ap_html)[0] if ap_html else None
-        tech_html = extract_field(page_html, "Kampftechniken") or extract_field(page_html, "Kampftechnik")
+        tech_html = extract_field(page_html, "Kampftechniken")
         tech_text = html_to_text(tech_html)[0] if tech_html else None
         if tech_text:
             tech_text, _ = apply_rules(tech_text, scope="technique_text")

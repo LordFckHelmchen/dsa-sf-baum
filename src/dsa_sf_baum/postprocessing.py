@@ -82,6 +82,10 @@ def _normalize_stage_marker_comma(text: str) -> str:
 
 _HTML_TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.DOTALL | re.IGNORECASE)
 _HTML_TAG_RE = re.compile(r"<[^>]+>")
+_SINGULAR_TECHNIQUE_FIELD_RE = re.compile(
+    r"(<strong>\s*)Kampftechnik(\s*:\s*</strong>)",
+    re.IGNORECASE,
+)
 
 
 def _extract_html_title_for_missing_heading(page_html: str) -> str:
@@ -101,6 +105,10 @@ _SEFIRASAB_TRUNCATED_LABEL_RE = re.compile(
     r'(<a\s+[^>]*href="[^"]*sefirasab-stil\.html"[^>]*>)Sefirasab-Sti(?=</a>)',
     re.IGNORECASE,
 )
+
+
+def _normalize_singular_technique_field(page_html: str) -> str:
+    return _SINGULAR_TECHNIQUE_FIELD_RE.sub(r"\g<1>Kampftechniken\2", page_html)
 
 
 def _normalize_sefirasab_matching_style_label(page_html: str) -> str:
@@ -189,6 +197,12 @@ RULES = [
         description="Use the HTML title element when a detail page has no usable h1/h2 heading or manifest title.",
         transform=_extract_html_title_for_missing_heading,
         scope="page_title",
+    ),
+    Rule(
+        id="normalize-singular-technique-field",
+        description="Normalize the singular `Kampftechnik` field label to `Kampftechniken`.",
+        transform=_normalize_singular_technique_field,
+        scope="page_html",
     ),
     Rule(
         id="normalize-adersin-matching-style-link",

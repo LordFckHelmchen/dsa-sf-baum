@@ -3,13 +3,12 @@
 ## Summary
 
 - Detail pages: 288 → 288 (+0, -0, 0 changed)
-- Graph nodes: 357 → 358 (+2, -1)
-- Graph edges: 883 → 884 (+2, -1)
+- Graph nodes: 357 → 357 (+1, -1)
+- Graph edges: 883 → 883 (+1, -1)
 
 ## Added nodes
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen (`sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen`)
-- ist ein Dämon (`sfext:ist-ein-daemon`)
+- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon (`sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon`)
 
 ## Removed nodes
 
@@ -17,8 +16,7 @@
 
 ## Added edges
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen → Unterwasserkampf (sf, and)
-- ist ein Dämon → Unterwasserkampf (sf, or)
+- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon → Unterwasserkampf (sf, and)
 
 ## Removed edges
 
@@ -42,7 +40,7 @@
 
 ## Post-processing rules
 
-- Active rules: 15
+- Active rules: 16
 - Fixed rules: 0
 
 ### Active rules
@@ -62,6 +60,8 @@
   - https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html — `Schleudern oder Wurfwaffen` (`schnellladen-composite-weapon-label`, variant, open)
 - `normalize-matching-style-field` — Normalize the paragraph form of the matching fighting style field.
   - https://dsa.ulisses-regelwiki.de/ESK_W%C3%BCrgegriff.html — `Passende Kampfstile: Unauer Schule · Zyklopäisches Ringen` (`wuergegriff-matching-style-paragraph`, variant, open)
+- `normalize-meisterliches-ausweichen-technique-label` — Normalize the en-dash technique label for Meisterliches Ausweichen to `alle`.
+  - https://dsa.ulisses-regelwiki.de/KSF_MeisterlichesAusweichen.html — `–` (`meisterliches-ausweichen-technique-label`, variant, open)
 - `normalize-nahkampfkampftechniken` — Correct the duplicated word in `alle Nahkampfkampftechniken` to `alle Nahkampftechniken`.
   - https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html — `alle Nahkampfkampftechniken, die über einen PA-Wert verfügen` (`gegenhalten-nahkampfkampftechniken`, error, open)
 - `normalize-nahkampftechniken-mit-parade` — Use the canonical `alle Nahkampftechniken mit Parade` label for the PA-value variant.

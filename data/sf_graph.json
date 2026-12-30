@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 288,
-  "nodes": 358,
-  "edges": 884
+  "nodes": 357,
+  "edges": 883
  },
  "nodes": [
   {
@@ -2626,8 +2626,8 @@
    "external": true
   },
   {
-   "id": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
-   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen",
+   "id": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon",
+   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon",
    "type": "external",
    "external": true
   },
@@ -2649,12 +2649,6 @@
    "type": "external",
    "external": true,
    "url": "https://dsa.ulisses-regelwiki.de/TSF_Weg_des_Offiziers.html"
-  },
-  {
-   "id": "sfext:ist-ein-daemon",
-   "label": "ist ein Dämon",
-   "type": "external",
-   "external": true
   },
   {
    "id": "sfext:passende-kampfstilsonderfertigkeit",
@@ -8569,11 +8563,11 @@
    "label": "Bindung der Waffe"
   },
   {
-   "source": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen",
+   "source": "sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon",
    "target": "sf:unterwasserkampf",
    "kind": "sf",
    "mode": "and",
-   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen"
+   "label": "Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon"
   },
   {
    "source": "sfext:drohgebaerden",
@@ -8609,13 +8603,6 @@
    "kind": "enables",
    "mode": "and",
    "label": "Weg des Offiziers"
-  },
-  {
-   "source": "sfext:ist-ein-daemon",
-   "target": "sf:unterwasserkampf",
-   "kind": "sf",
-   "mode": "or",
-   "label": "ist ein Dämon"
   },
   {
    "source": "sfext:passende-kampfstilsonderfertigkeit",

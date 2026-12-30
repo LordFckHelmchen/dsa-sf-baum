@@ -146,17 +146,17 @@ def test_search_suggestions_are_sorted_alphabetically(tmp_path, monkeypatch):
     assert "startsWith" not in rank_matches
 
 
-def test_label_aware_layout_and_decluttering(tmp_path, monkeypatch):
+def test_layout_and_decluttering(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 
-    assert "d3.forceCollide(d => Math.max(28, d.label.length * 4)).iterations(2)" in html
+    assert "d3.forceCollide(d => (d.type === \"sf\" ? 9 : 6) + 8).iterations(2)" in html
     assert "labels-collapsed" in html
     assert "event.transform.k < 1" in html
     assert 'node.on("mouseover"' in html
     assert 'node.on("mouseout"' in html
-    assert 'let layoutMode = "hierarchical";' in html
+    assert 'let layoutMode = "force";' in html
     assert "setLayout(layoutMode);" in html
-    assert '<button id="layout-toggle">Layout: Hierarchisch</button>' in html
+    assert '<button id="layout-toggle">Layout: Force</button>' in html
 
 
 def test_hierarchical_layout_keeps_relevant_neighbor_labels(tmp_path, monkeypatch):
@@ -360,12 +360,29 @@ def test_radial_depths_fallback_handles_graph_without_roots():
     assert generator.radial_depths(graph) == {"sf:a": 0, "sf:b": 0}
 
 
-def test_radial_layout_uses_d3_force_simulation(tmp_path, monkeypatch):
+def test_force_is_default_and_uses_d3_radial_forces(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 
-    assert "const radialSimulation = d3.forceSimulation()" in html
+    assert 'let layoutMode = "force";' in html
+    assert '<button id="layout-toggle">Layout: Force</button>' in html
+    assert 'const layoutModes = ["force", "radial", "hierarchical"];' in html
+    assert "const simulation = d3.forceSimulation()" in html
+    assert "function applyForce()" in html
+    assert "applyForce();" in html
+    assert "simulation.alpha(0.6)" not in html
     assert "d3.forceRadial" in html
     assert ".x(width / 2).y(height / 2)" in html
-    assert 'radialSimulation.on("tick", updatePositions);' in html
-    assert "n.x = centerX + radius * Math.cos(angle)" not in html
-    assert "n.y = centerY + radius * Math.sin(angle)" not in html
+    assert 'simulation.on("tick", updatePositions);' in html
+    assert "d3.forceManyBody" not in html
+    assert "d3.forceCenter" not in html
+    assert "radialSimulation" not in html
+
+
+def test_deterministic_radial_layout_remains_available(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function applyRadial()" in html
+    assert "const maxNodesPerRing = 36;" in html
+    assert "n.x = centerX + radius * Math.cos(angle)" in html
+    assert "n.y = centerY + radius * Math.sin(angle)" in html
+    assert 'layoutMode === "radial"' in html

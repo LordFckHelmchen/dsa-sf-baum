@@ -212,7 +212,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   </div>
 </header>
 <div id="toolbar">
-  <button id="layout-toggle">Layout: Hierarchisch</button>
+  <button id="layout-toggle">Layout: Force</button>
   <div id="search-wrap">
     <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
     <div id="suggestions" role="listbox"></div>
@@ -261,9 +261,9 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
-const layoutModes = ["hierarchical", "force", "radial"];
-const layoutLabels = { hierarchical: "Hierarchisch", force: "Force", radial: "Radial" };
-let layoutMode = "hierarchical";
+const layoutModes = ["force", "radial", "hierarchical"];
+const layoutLabels = { force: "Force", radial: "Radial", hierarchical: "Hierarchisch" };
+let layoutMode = "force";
 const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => {
   container.attr("transform", event.transform);
   container.classed("labels-collapsed", layoutMode === "hierarchical" || layoutMode === "radial" || event.transform.k < 1);
@@ -275,25 +275,18 @@ const links = GRAPH.edges.map(d => Object.assign({}, d));
 const selectedTechniques = new Set();
 let filteredNodeIds = null;
 
-const simulation = d3.forceSimulation(nodes)
-  .force("link", d3.forceLink(links).id(d => d.id).distance(d => d.kind === "stage_chain" ? 70 : 110))
-  .force("charge", d3.forceManyBody().strength(-320))
-  .force("center", d3.forceCenter(width / 2, height / 2))
-  .force("collide", d3.forceCollide(d => Math.max(28, d.label.length * 4)).iterations(2))
-  .stop();
-
 function radialRadius(d) {
   return 90 + (RADIAL_DEPTHS[d.id] || 0) * 120;
 }
 
-const radialSimulation = d3.forceSimulation()
+const simulation = d3.forceSimulation()
   .force("link", d3.forceLink().id(d => d.id))
   .force("radial", d3.forceRadial(radialRadius).x(width / 2).y(height / 2).strength(3))
   .force("collide", d3.forceCollide(d => (d.type === "sf" ? 9 : 6) + 8).iterations(2))
   .stop();
-radialSimulation.on("tick", updatePositions);
-radialSimulation.on("end", () => {
-  if (layoutMode === "radial") fitRadial();
+simulation.on("tick", updatePositions);
+simulation.on("end", () => {
+  if (layoutMode === "force") fitForce();
 });
 
 function baseArrow(d) {
@@ -381,7 +374,6 @@ function updatePositions() {
   node.attr("cx", d => d.x).attr("cy", d => d.y);
   label.attr("x", d => d.x).attr("y", d => d.y - 12);
 }
-simulation.on("tick", updatePositions);
 
 // Hierarchical layout: layers by node type, attributes always at the top
 function layerOf(d) {
@@ -420,16 +412,52 @@ function applyHierarchical() {
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
 }
 
-function applyRadial() {
-  radialSimulation.nodes(nodes.filter(n => isNodeVisible(n.id)));
-  radialSimulation.force("link")
+function applyForce() {
+  simulation.nodes(nodes.filter(n => isNodeVisible(n.id)));
+  simulation.force("link")
     .links(links.filter(isLinkVisible))
     .distance(l => l.kind === "stage_chain" ? 45 : 100)
     .strength(l => l.kind === "stage_chain" ? 0.9 : 0.1);
-  radialSimulation.alpha(1).restart();
+  simulation.alpha(1).restart();
 }
 
-function fitRadial() {
+function applyRadial() {
+  const byDepth = new Map();
+  nodes.filter(n => isNodeVisible(n.id)).forEach(n => {
+    const depth = RADIAL_DEPTHS[n.id] || 0;
+    if (!byDepth.has(depth)) byDepth.set(depth, []);
+    byDepth.get(depth).push(n);
+  });
+
+  const centerX = width / 2;
+  const centerY = height / 2;
+  const maxNodesPerRing = 36;
+  const ringGap = 80;
+  const arcGap = 34;
+  let radius = 70;
+  let ringIndex = 0;
+  [...byDepth.keys()].sort((a, b) => a - b).forEach(depth => {
+    const list = byDepth.get(depth).sort((a, b) => a.label.localeCompare(b.label));
+    const subringCount = Math.ceil(list.length / maxNodesPerRing);
+    for (let subring = 0; subring < subringCount; subring++) {
+      const group = list.slice(subring * maxNodesPerRing, (subring + 1) * maxNodesPerRing);
+      radius = Math.max(radius + (ringIndex ? ringGap : 0), group.length * arcGap / (2 * Math.PI));
+      group.forEach((n, index) => {
+        const angle = -Math.PI / 2 + index / group.length * 2 * Math.PI;
+        n.x = centerX + radius * Math.cos(angle);
+        n.y = centerY + radius * Math.sin(angle);
+      });
+      ringIndex += 1;
+    }
+  });
+  updatePositions();
+  const availableRadius = Math.max(20, Math.min(width, height) / 2 - 30);
+  const scale = Math.min(1, availableRadius / radius);
+  svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity
+    .translate(centerX, centerY).scale(scale).translate(-centerX, -centerY));
+}
+
+function fitForce() {
   const visibleNodes = nodes.filter(n => isNodeVisible(n.id));
   if (!visibleNodes.length) return;
   const xExtent = d3.extent(visibleNodes, n => n.x);
@@ -457,18 +485,12 @@ function applyVisibility() {
   node.style("display", d => isNodeVisible(d.id) ? null : "none");
   label.style("display", d => isNodeVisible(d.id) ? null : "none");
   link.style("display", edge => isLinkVisible(edge) ? null : "none");
-  const visibleNodes = nodes.filter(n => isNodeVisible(n.id));
-  const visibleLinks = links.filter(isLinkVisible);
-  if (layoutMode !== "radial") radialSimulation.stop();
-  simulation.nodes(visibleNodes);
-  simulation.force("link").links(visibleLinks);
-  if (layoutMode === "hierarchical") {
-    applyHierarchical();
-  } else if (layoutMode === "radial") {
-    simulation.stop();
-    applyRadial();
+  if (layoutMode === "force") {
+    applyForce();
   } else {
-    simulation.alpha(0.6).restart();
+    simulation.stop();
+    if (layoutMode === "radial") applyRadial();
+    else applyHierarchical();
   }
   applyStyles();
 }
@@ -488,15 +510,14 @@ function applyTechniqueFilter() {
 
 function setLayout(mode) {
   layoutMode = mode;
-  if (mode !== "radial") radialSimulation.stop();
   container.classed("labels-collapsed", mode === "hierarchical" || mode === "radial" || d3.zoomTransform(svg.node()).k < 1);
   document.getElementById("layout-toggle").textContent = "Layout: " + layoutLabels[mode];
   if (mode === "force") {
-    simulation.alpha(0.6).restart();
+    applyForce();
   } else {
     simulation.stop();
-    if (mode === "hierarchical") applyHierarchical();
-    else applyRadial();
+    if (mode === "radial") applyRadial();
+    else applyHierarchical();
   }
   applyStyles();
 }

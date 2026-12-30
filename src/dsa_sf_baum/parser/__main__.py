@@ -87,7 +87,7 @@ def html_to_text(fragment: str) -> tuple[str, dict[str, str]]:
 # </p><p>, so a field must end at the next known field label as well as at </p>.
 FIELD_NAMES = [
     "Regel", "Erschwernis", "Voraussetzungen", "Voraussetzung",
-    "Erweiterte Kampfsonderfertigkeiten", "Kampftechniken", "AP-Wert",
+    "Erweiterte Kampfsonderfertigkeiten", "Kampftechniken", "Kampftechnik", "AP-Wert",
     "Anmerkung", "Errata", "Publikation(en)", "Publikationen",
 ]
 FIELD_BOUNDARY = (
@@ -105,14 +105,17 @@ def extract_field(page_html: str, field: str) -> str | None:
         return match.group(1)
     # fallback: plain text search between this field and the next known field
     text, _ = html_to_text(page_html)
+    field_match = re.search(r"\b" + re.escape(field) + r"\s*:", text, re.IGNORECASE)
+    if field_match is None:
+        return None
     next_field = re.search(
         r"(?:" + "|".join(re.escape(name) for name in FIELD_NAMES) + r")\s*:",
-        text[text.find(field) + len(field):] if field in text else "",
+        text[field_match.end():],
     )
-    if field in text and next_field:
-        start = text.find(field) + len(field)
-        return text[start:start + next_field.start()].lstrip(" :")
-    return None
+    if next_field is None:
+        return None
+    start = field_match.end()
+    return text[start:start + next_field.start()].lstrip(" :")
 
 
 def extract_matching_styles(page_html: str) -> str | None:
@@ -340,7 +343,7 @@ def main() -> None:
 
         ap_html = extract_field(page_html, "AP-Wert")
         ap_text = html_to_text(ap_html)[0] if ap_html else None
-        tech_html = extract_field(page_html, "Kampftechniken")
+        tech_html = extract_field(page_html, "Kampftechniken") or extract_field(page_html, "Kampftechnik")
         tech_text = html_to_text(tech_html)[0] if tech_html else None
         if tech_text:
             tech_text, _ = apply_rules(tech_text, scope="technique_text")

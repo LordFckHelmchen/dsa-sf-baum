@@ -50,6 +50,15 @@ def test_extract_field_stops_at_next_field_with_br():
     assert "Kampftechniken" not in field
 
 
+def test_extract_field_ignores_technique_word_in_rule_text():
+    page_html = (
+        "<p><strong>Regel:</strong> Die Kampftechnik Armbrüste kann ignoriert werden.</p>"
+        "<p><strong>AP-Wert:</strong> 12 Abenteuerpunkte</p>"
+    )
+
+    assert parser.extract_field(page_html, "Kampftechnik") is None
+
+
 def test_parse_title_keeps_slash_in_ability_name():
     assert parser.parse_title("Präziser Schuss/Wurf I-III") == (
         "Präziser Schuss/Wurf",
@@ -543,6 +552,24 @@ def test_technique_source_error_is_normalized(tmp_path, monkeypatch):
 
     node = next(node for node in graph["nodes"] if node["id"] == "sf:gegenhalten")
     assert node["techniques"] == "alle Nahkampftechniken, die über einen PA-Wert verfügen"
+
+
+def test_singular_technique_field_is_parsed(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "EKS_Frontalangriff",
+                "title": "Frontalangriff",
+                "prereq": "keine",
+                "fields": "<p><strong>Kampftechnik: </strong>Lanzen</p>",
+            }
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sf:frontalangriff")
+    assert node["techniques"] == "Lanzen"
 
 
 def test_vinsalt_stil_uses_canonical_two_handed_swords_technique(tmp_path, monkeypatch):

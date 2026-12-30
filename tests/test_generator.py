@@ -352,6 +352,30 @@ def test_radial_depths_use_deepest_enables_source():
     assert generator.radial_depths(graph)["sf:target"] == 3
 
 
+def test_radial_depths_start_non_root_nodes_at_ring_one():
+    graph = {
+        "nodes": [
+            {"id": "attr:root", "label": "Attribute", "type": "attribute"},
+            {"id": "skill:root", "label": "Skill", "type": "skill"},
+            {"id": "sfext:root", "label": "External", "type": "external"},
+            {"id": "sf:root", "label": "SF root", "type": "sf"},
+            {"id": "sf:child", "label": "SF child", "type": "sf"},
+        ],
+        "edges": [
+            {"source": "sf:root", "target": "sf:child", "kind": "sf", "mode": "and"},
+            {"source": "attr:root", "target": "sf:child", "kind": "attribute", "mode": "and"},
+        ],
+    }
+
+    assert generator.radial_depths(graph) == {
+        "attr:root": 0,
+        "skill:root": 0,
+        "sfext:root": 0,
+        "sf:root": 1,
+        "sf:child": 2,
+    }
+
+
 def test_radial_layout_is_embedded_and_toggleable(tmp_path, monkeypatch):
     graph = radial_depth_graph()
 
@@ -378,7 +402,7 @@ def test_radial_depths_fallback_handles_graph_without_roots():
         ],
     }
 
-    assert generator.radial_depths(graph) == {"sf:a": 0, "sf:b": 0}
+    assert generator.radial_depths(graph) == {"sf:a": 1, "sf:b": 1}
 
 
 def test_force_is_default_and_uses_d3_radial_forces(tmp_path, monkeypatch):

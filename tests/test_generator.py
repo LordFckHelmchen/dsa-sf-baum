@@ -358,3 +358,14 @@ def test_radial_depths_fallback_handles_graph_without_roots():
     }
 
     assert generator.radial_depths(graph) == {"sf:a": 0, "sf:b": 0}
+
+
+def test_radial_layout_uses_d3_force_simulation(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "const radialSimulation = d3.forceSimulation()" in html
+    assert "d3.forceRadial" in html
+    assert ".x(width / 2).y(height / 2)" in html
+    assert 'radialSimulation.on("tick", updatePositions);' in html
+    assert "n.x = centerX + radius * Math.cos(angle)" not in html
+    assert "n.y = centerY + radius * Math.sin(angle)" not in html

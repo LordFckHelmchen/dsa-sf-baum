@@ -476,3 +476,11 @@ def test_all_link_endpoints_are_resolved_for_rendering(tmp_path, monkeypatch):
 
     assert "function resolveLinkEndpoints()" in html
     assert "resolveLinkEndpoints();" in html
+
+
+def test_deterministic_radial_root_ring_uses_type_order(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "radialTypeOrder" in html
+    assert "typeDifference" in html
+    assert "depth === 0 ? []" in html

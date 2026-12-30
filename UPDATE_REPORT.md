@@ -3,8 +3,8 @@
 ## Summary
 
 - Detail pages: 288 → 300 (+12, -0, 0 changed)
-- Graph nodes: 357 → 363 (+6, -0)
-- Graph edges: 883 → 913 (+30, -0)
+- Graph nodes: 357 → 358 (+1, -0)
+- Graph edges: 883 → 900 (+17, -0)
 
 ## Added detail pages
 
@@ -24,44 +24,26 @@
 ## Added nodes
 
 - CH (`attr:CH`)
-- Einschüchtern (`skill:einschuechtern`)
-- Heilkunde Wunden (`skill:heilkunde-wunden`)
-- Kraftakt (`skill:kraftakt`)
-- Überreden (`skill:ueberreden`)
-- Willenskraft (`skill:willenskraft`)
 
 ## Added edges
 
-- CH → Einschüchtern (attribute, and)
 - CH → Reiten (attribute, and)
 - CH → Tierkunde (attribute, and)
-- CH → Überreden (attribute, and)
-- CH → Willenskraft (attribute, and)
-- FF → Heilkunde Wunden (attribute, and)
 - GE → Körperbeherrschung (attribute, and)
 - GE → Reiten (attribute, and)
 - GE → Verbergen (attribute, and)
-- IN → Einschüchtern (attribute, and)
 - IN → Kriegskunst (attribute, and)
 - IN → Sinnesschärfe (attribute, and)
-- IN → Überreden (attribute, and)
 - IN → Verbergen (attribute, and)
-- IN → Willenskraft (attribute, and)
-- KK → Kraftakt (attribute, and)
 - KK → Reiten (attribute, and)
-- KL → Heilkunde Wunden (attribute, and)
 - KL → Kriegskunst (attribute, and)
 - KL → Sinnesschärfe (attribute, and)
 - KO → Körperbeherrschung (attribute, and)
-- KO → Kraftakt (attribute, and)
 - KO → Selbstbeherrschung (attribute, and)
-- MU → Einschüchtern (attribute, and)
 - MU → Kriegskunst (attribute, and)
 - MU → Selbstbeherrschung (attribute, and)
 - MU → Tierkunde (attribute, and)
-- MU → Überreden (attribute, and)
 - MU → Verbergen (attribute, and)
-- MU → Willenskraft (attribute, and)
 
 ## Source consistency checks
 

@@ -2,8 +2,8 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 288,
-  "nodes": 363,
-  "edges": 913
+  "nodes": 358,
+  "edges": 900
  },
  "nodes": [
   {
@@ -2722,12 +2722,6 @@
    "external": true
   },
   {
-   "id": "skill:einschuechtern",
-   "label": "Einschüchtern",
-   "type": "skill",
-   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Einsch%C3%BCchtern"
-  },
-  {
    "id": "skill:fahrzeuge",
    "label": "Fahrzeuge",
    "type": "skill"
@@ -2738,22 +2732,10 @@
    "type": "skill"
   },
   {
-   "id": "skill:heilkunde-wunden",
-   "label": "Heilkunde Wunden",
-   "type": "skill",
-   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Wunden"
-  },
-  {
    "id": "skill:koerperbeherrschung",
    "label": "Körperbeherrschung",
    "type": "skill",
    "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung"
-  },
-  {
-   "id": "skill:kraftakt",
-   "label": "Kraftakt",
-   "type": "skill",
-   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Kraftakt"
   },
   {
    "id": "skill:kriegskunst",
@@ -2796,32 +2778,13 @@
    "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Tierkunde"
   },
   {
-   "id": "skill:ueberreden",
-   "label": "Überreden",
-   "type": "skill",
-   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden"
-  },
-  {
    "id": "skill:verbergen",
    "label": "Verbergen",
    "type": "skill",
    "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Verbergen"
-  },
-  {
-   "id": "skill:willenskraft",
-   "label": "Willenskraft",
-   "type": "skill",
-   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Willenskraft"
   }
  ],
  "edges": [
-  {
-   "source": "attr:CH",
-   "target": "skill:einschuechtern",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "CH"
-  },
   {
    "source": "attr:CH",
    "target": "skill:reiten",
@@ -2832,20 +2795,6 @@
   {
    "source": "attr:CH",
    "target": "skill:tierkunde",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "CH"
-  },
-  {
-   "source": "attr:CH",
-   "target": "skill:ueberreden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "CH"
-  },
-  {
-   "source": "attr:CH",
-   "target": "skill:willenskraft",
    "kind": "attribute",
    "mode": "and",
    "label": "CH"
@@ -2996,13 +2945,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "FF ≥13"
-  },
-  {
-   "source": "attr:FF",
-   "target": "skill:heilkunde-wunden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "FF"
   },
   {
    "source": "attr:GE",
@@ -3951,13 +3893,6 @@
   },
   {
    "source": "attr:IN",
-   "target": "skill:einschuechtern",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN"
-  },
-  {
-   "source": "attr:IN",
    "target": "skill:kriegskunst",
    "kind": "attribute",
    "mode": "and",
@@ -3972,21 +3907,7 @@
   },
   {
    "source": "attr:IN",
-   "target": "skill:ueberreden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN"
-  },
-  {
-   "source": "attr:IN",
    "target": "skill:verbergen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "IN"
-  },
-  {
-   "source": "attr:IN",
-   "target": "skill:willenskraft",
    "kind": "attribute",
    "mode": "and",
    "label": "IN"
@@ -4483,13 +4404,6 @@
   },
   {
    "source": "attr:KK",
-   "target": "skill:kraftakt",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KK"
-  },
-  {
-   "source": "attr:KK",
    "target": "skill:reiten",
    "kind": "attribute",
    "mode": "and",
@@ -4508,13 +4422,6 @@
    "kind": "attribute",
    "mode": "and",
    "label": "KL ≥12"
-  },
-  {
-   "source": "attr:KL",
-   "target": "skill:heilkunde-wunden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KL"
   },
   {
    "source": "attr:KL",
@@ -4554,13 +4461,6 @@
   {
    "source": "attr:KO",
    "target": "skill:koerperbeherrschung",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "KO"
-  },
-  {
-   "source": "attr:KO",
-   "target": "skill:kraftakt",
    "kind": "attribute",
    "mode": "and",
    "label": "KO"
@@ -4952,13 +4852,6 @@
   },
   {
    "source": "attr:MU",
-   "target": "skill:einschuechtern",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "MU"
-  },
-  {
-   "source": "attr:MU",
    "target": "skill:kriegskunst",
    "kind": "attribute",
    "mode": "and",
@@ -4980,21 +4873,7 @@
   },
   {
    "source": "attr:MU",
-   "target": "skill:ueberreden",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "MU"
-  },
-  {
-   "source": "attr:MU",
    "target": "skill:verbergen",
-   "kind": "attribute",
-   "mode": "and",
-   "label": "MU"
-  },
-  {
-   "source": "attr:MU",
-   "target": "skill:willenskraft",
    "kind": "attribute",
    "mode": "and",
    "label": "MU"

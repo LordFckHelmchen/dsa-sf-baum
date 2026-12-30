@@ -535,6 +535,8 @@ def main() -> None:
         talent_requirements.setdefault(node_id, set()).update(attributes)
 
     for node_id, name in sorted(talent_names.items()):
+        if node_id not in nodes:
+            continue
         add_node(node_id, name, "skill", url=talent_url(name))
         for attribute in sorted(talent_requirements[node_id]):
             source_id = f"attr:{attribute}"

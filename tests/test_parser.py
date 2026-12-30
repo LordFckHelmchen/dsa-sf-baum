@@ -924,3 +924,27 @@ def test_talent_pages_add_wiki_urls_and_unique_attribute_dependencies(tmp_path, 
         ("attr:GE", "attribute", "and", "GE"),
         ("attr:KO", "attribute", "and", "KO"),
     }
+
+
+def test_talent_page_without_prerequisite_reference_creates_no_skill_node(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Source", "title": "Source", "prereq": "GE 12"},
+            {
+                "name": "talent",
+                "title": "Überreden",
+                "type": "talent",
+                "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden",
+                "file": "data/raw/talent-ueberreden.html",
+                "html": (
+                    '<div class="header">Überreden</div>'
+                    '<div class="spalte1">Probe: </div><div>MU/IN/CH</div>'
+                ),
+            },
+        ],
+    )
+
+    assert not any(node["id"] == "skill:ueberreden" for node in graph["nodes"])
+    assert not any(edge["target"] == "skill:ueberreden" for edge in graph["edges"])

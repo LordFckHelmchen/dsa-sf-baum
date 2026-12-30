@@ -163,8 +163,8 @@ def test_hierarchical_layout_keeps_relevant_neighbor_labels(tmp_path, monkeypatc
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 
     assert ".labels-collapsed .label { visibility: hidden; }" in html
-    assert 'container.classed("labels-collapsed", layoutMode === "hierarchical" || event.transform.k < 1);' in html
-    assert 'container.classed("labels-collapsed", mode === "hierarchical" || d3.zoomTransform(svg.node()).k < 1);' in html
+    assert 'container.classed("labels-collapsed", layoutMode === "hierarchical" || layoutMode === "radial" || event.transform.k < 1);' in html
+    assert 'container.classed("labels-collapsed", mode === "hierarchical" || mode === "radial" || d3.zoomTransform(svg.node()).k < 1);' in html
     assert ".labels-collapsed .label.highlighted" in html
     assert '.classed("highlighted", n => rel && rel.has(n.id))' in html
 
@@ -286,3 +286,75 @@ def test_advanced_search_offers_technique_multi_select(tmp_path, monkeypatch):
     match = re.search(r"const TECHNIQUE_FILTER = (\{.*?\});\nconst COLORS", html, re.DOTALL)
     assert match is not None
     assert json.loads(match.group(1))["Schwerter"] == ["attr:GE", "sf:alpha"]
+
+
+def radial_depth_graph():
+    return {
+        "meta": {"source": "test", "detail_pages": 1, "nodes": 9, "edges": 8},
+        "nodes": [
+            {"id": "attr:GE", "label": "GE", "type": "attribute"},
+            {"id": "attr:KL", "label": "KL", "type": "attribute"},
+            {"id": "sf:first", "label": "First", "type": "sf"},
+            {"id": "sf:second", "label": "Second", "type": "sf"},
+            {"id": "sf:style", "label": "Style", "type": "sf"},
+            {"id": "sf:extended", "label": "Extended", "type": "sf"},
+            {"id": "sf:stage:1", "label": "Stage I", "type": "sf"},
+            {"id": "sf:stage:2", "label": "Stage II", "type": "sf"},
+            {"id": "sfext:external", "label": "External", "type": "external"},
+        ],
+        "edges": [
+            {"source": "attr:GE", "target": "sf:first", "kind": "attribute", "mode": "and"},
+            {"source": "attr:KL", "target": "sf:first", "kind": "attribute", "mode": "and"},
+            {"source": "sf:first", "target": "sf:second", "kind": "sf", "mode": "and"},
+            {"source": "attr:KL", "target": "sf:second", "kind": "attribute", "mode": "and"},
+            {"source": "sf:first", "target": "sf:style", "kind": "enables", "mode": "and"},
+            {"source": "sf:style", "target": "sf:extended", "kind": "enables", "mode": "and"},
+            {"source": "attr:GE", "target": "sf:stage:1", "kind": "attribute", "mode": "and"},
+            {"source": "sf:stage:1", "target": "sf:stage:2", "kind": "stage_chain", "mode": "and"},
+        ],
+    }
+
+
+def test_radial_depths_use_longest_predecessor_path_and_all_edge_kinds():
+    depths = generator.radial_depths(radial_depth_graph())
+
+    assert depths == {
+        "attr:GE": 0,
+        "attr:KL": 0,
+        "sf:first": 1,
+        "sf:second": 2,
+        "sf:style": 2,
+        "sf:extended": 3,
+        "sf:stage:1": 1,
+        "sf:stage:2": 2,
+        "sfext:external": 0,
+    }
+
+
+def test_radial_layout_is_embedded_and_toggleable(tmp_path, monkeypatch):
+    graph = radial_depth_graph()
+
+    html = run_generator(tmp_path, monkeypatch, graph)
+
+    match = re.search(r"const RADIAL_DEPTHS = (\{.*?\});", html, re.DOTALL)
+    assert match is not None
+    assert json.loads(match.group(1)) == generator.radial_depths(graph)
+    assert "function applyRadial()" in html
+    assert 'radial: "Radial"' in html
+    assert "layoutModes" in html
+    assert "__RADIAL_DEPTHS__" not in html
+
+
+def test_radial_depths_fallback_handles_graph_without_roots():
+    graph = {
+        "nodes": [
+            {"id": "sf:a", "label": "A", "type": "sf"},
+            {"id": "sf:b", "label": "B", "type": "sf"},
+        ],
+        "edges": [
+            {"source": "sf:a", "target": "sf:b", "kind": "sf", "mode": "and"},
+            {"source": "sf:b", "target": "sf:a", "kind": "sf", "mode": "and"},
+        ],
+    }
+
+    assert generator.radial_depths(graph) == {"sf:a": 0, "sf:b": 0}

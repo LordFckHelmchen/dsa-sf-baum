@@ -1958,7 +1958,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html",
    "ap": "Armbrüste: 5 Abenteuerpunkte; Blasrohre: 5 Abenteuerpunkte; Bögen: 20 Abenteuerpunkte; Diskusse: 5 Abenteuerpunkte; Feuerspeien: 5 Abenteuerpunkte; Schleudern: 5 Abenteuerpunkte; Wurfwaffen: 10 Abenteuerpunkte",
-   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern oder Wurfwaffen"
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
   },
   {
    "id": "sf:schnellziehen",

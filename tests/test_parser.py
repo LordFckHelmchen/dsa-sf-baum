@@ -590,6 +590,27 @@ def test_weapon_restriction_labels_are_canonicalized(tmp_path, monkeypatch):
         assert node["techniques"] == techniques
 
 
+def test_composite_weapon_label_is_normalized(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_Schnellladen",
+                "title": "Schnellladen (Kampftechnik)",
+                "prereq": "FF 13",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern oder Wurfwaffen</p>"
+                ),
+            }
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sf:schnellladen-kampftechnik")
+    assert node["techniques"] == "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
+
+
 def test_vinsalt_stil_uses_canonical_two_handed_swords_technique(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

@@ -61,6 +61,37 @@ def test_gegenhalten_parade_source_variant_is_recorded():
     assert issue["status"] == "open"
 
 
+def test_composite_weapon_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-composite-weapon-techniques")
+
+    assert rule.scope == "technique_text"
+    for raw in ("Schleudern oder Wurfwaffe", "Schleudern oder Wurfwaffen"):
+        assert apply_rules(raw, rules=[rule], scope="technique_text") == (
+            "Schleudern, Wurfwaffen",
+            [rule.id],
+        )
+    assert apply_rules("Schleudern, Wurfwaffen", rules=[rule], scope="technique_text") == (
+        "Schleudern, Wurfwaffen",
+        [],
+    )
+
+
+def test_composite_weapon_source_variant_is_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    entries = [
+        issue for issue in issues
+        if issue["rule_id"] == "normalize-composite-weapon-techniques"
+    ]
+
+    assert len(entries) == 1
+    issue = entries[0]
+    assert issue["category"] == "variant"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html"
+    assert issue["field"] == "Kampftechniken"
+    assert issue["raw_text"] == "Schleudern oder Wurfwaffen"
+    assert issue["status"] == "open"
+
+
 def test_weapon_restriction_labels_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-weapon-restriction-techniques")
     cases = {

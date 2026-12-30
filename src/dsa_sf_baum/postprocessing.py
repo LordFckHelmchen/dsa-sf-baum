@@ -33,6 +33,13 @@ def _normalize_nahkampftechniken_mit_parade(text: str) -> str:
     )
 
 
+_COMPOSITE_WEAPON_LABEL_RE = re.compile(r"\bSchleudern oder Wurfwaffen?\b")
+
+
+def _normalize_composite_weapon_techniques(text: str) -> str:
+    return _COMPOSITE_WEAPON_LABEL_RE.sub("Schleudern, Wurfwaffen", text)
+
+
 _WEAPON_RESTRICTION_LABELS = {
     "alle - aber nur für Elfenwaffen": "alle (nur Elfenwaffen)",
     "alle Elfenwaffen": "alle (nur Elfenwaffen)",
@@ -134,6 +141,12 @@ RULES = [
         id="normalize-nahkampftechniken-mit-parade",
         description="Use the canonical `alle Nahkampftechniken mit Parade` label for the PA-value variant.",
         transform=_normalize_nahkampftechniken_mit_parade,
+        scope="technique_text",
+    ),
+    Rule(
+        id="normalize-composite-weapon-techniques",
+        description="Normalize OR forms of Schleudern/Wurfwaffen to the comma-separated canonical label.",
+        transform=_normalize_composite_weapon_techniques,
         scope="technique_text",
     ),
     Rule(

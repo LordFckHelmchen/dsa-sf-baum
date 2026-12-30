@@ -140,6 +140,16 @@
     "status": "open"
   },
   {
+    "id": "schnellladen-composite-weapon-label",
+    "rule_id": "normalize-composite-weapon-techniques",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html",
+    "field": "Kampftechniken",
+    "raw_text": "Schleudern oder Wurfwaffen",
+    "description": "The wiki combines 'Schleudern' and 'Wurfwaffen' with 'oder'; normalize the composite label to the canonical comma-separated technique labels.",
+    "status": "open"
+  },
+  {
     "id": "sefirasab-stil-truncated-label",
     "rule_id": "normalize-sefirasab-matching-style-label",
     "category": "error",

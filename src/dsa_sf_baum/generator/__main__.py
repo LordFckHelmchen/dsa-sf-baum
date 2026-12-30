@@ -7,6 +7,7 @@ Output: dist/sf-baum.html (single file, works offline)
 
 import json
 import re
+from collections import deque
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
@@ -84,6 +85,34 @@ def prerequisite_closure(graph: dict, starts: set[str]) -> set[str]:
                 visible.add(source)
                 pending.append(source)
     return visible
+
+
+def radial_depths(graph: dict) -> dict[str, int]:
+    node_ids = [node["id"] for node in graph["nodes"]]
+    outgoing = {node_id: [] for node_id in node_ids}
+    indegree = {node_id: 0 for node_id in node_ids}
+    for edge in graph["edges"]:
+        outgoing[edge["source"]].append(edge["target"])
+        indegree[edge["target"]] += 1
+
+    depths = {node_id: 0 for node_id in node_ids}
+    queue = deque(node_id for node_id in node_ids if indegree[node_id] == 0)
+    processed = set()
+    while queue:
+        source = queue.popleft()
+        processed.add(source)
+        for target in outgoing[source]:
+            depths[target] = max(depths[target], depths[source] + 1)
+            indegree[target] -= 1
+            if indegree[target] == 0:
+                queue.append(target)
+
+    if len(processed) != len(node_ids):
+        fallback_depth = max((depths[node_id] for node_id in processed), default=-1) + 1
+        for node_id in node_ids:
+            if node_id not in processed:
+                depths[node_id] = fallback_depth
+    return depths
 
 
 def technique_filter(graph: dict) -> dict[str, list[str]]:
@@ -227,14 +256,17 @@ const BUILD_VERSION = __BUILD_VERSION__;
 const GRAPH = __DATA__;
 const TECHNIQUE_FILTER = __TECHNIQUE_FILTER__;
 const COLORS = { sf: "#4f9cf9", attribute: "#3fb950", skill: "#d29922", external: "#8b949e" };
+const RADIAL_DEPTHS = __RADIAL_DEPTHS__;
 const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
+const layoutModes = ["hierarchical", "force", "radial"];
+const layoutLabels = { hierarchical: "Hierarchisch", force: "Force", radial: "Radial" };
 let layoutMode = "hierarchical";
 const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => {
   container.attr("transform", event.transform);
-  container.classed("labels-collapsed", layoutMode === "hierarchical" || event.transform.k < 1);
+  container.classed("labels-collapsed", layoutMode === "hierarchical" || layoutMode === "radial" || event.transform.k < 1);
 });
 svg.call(zoom);
 
@@ -374,6 +406,42 @@ function applyHierarchical() {
   svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity.scale(scale));
 }
 
+function applyRadial() {
+  const byDepth = new Map();
+  nodes.filter(n => isNodeVisible(n.id)).forEach(n => {
+    const depth = RADIAL_DEPTHS[n.id] || 0;
+    if (!byDepth.has(depth)) byDepth.set(depth, []);
+    byDepth.get(depth).push(n);
+  });
+
+  const centerX = width / 2;
+  const centerY = height / 2;
+  const maxNodesPerRing = 36;
+  const ringGap = 80;
+  const arcGap = 34;
+  let radius = 70;
+  let ringIndex = 0;
+  [...byDepth.keys()].sort((a, b) => a - b).forEach(depth => {
+    const list = byDepth.get(depth).sort((a, b) => a.label.localeCompare(b.label));
+    const subringCount = Math.ceil(list.length / maxNodesPerRing);
+    for (let subring = 0; subring < subringCount; subring++) {
+      const group = list.slice(subring * maxNodesPerRing, (subring + 1) * maxNodesPerRing);
+      radius = Math.max(radius + (ringIndex ? ringGap : 0), group.length * arcGap / (2 * Math.PI));
+      group.forEach((n, index) => {
+        const angle = -Math.PI / 2 + index / group.length * 2 * Math.PI;
+        n.x = centerX + radius * Math.cos(angle);
+        n.y = centerY + radius * Math.sin(angle);
+      });
+      ringIndex += 1;
+    }
+  });
+  updatePositions();
+  const availableRadius = Math.max(20, Math.min(width, height) / 2 - 30);
+  const scale = Math.min(1, availableRadius / radius);
+  svg.transition().duration(300).call(zoom.transform, d3.zoomIdentity
+    .translate(centerX, centerY).scale(scale).translate(-centerX, -centerY));
+}
+
 function isNodeVisible(id) {
   return !filteredNodeIds || filteredNodeIds.has(id);
 }
@@ -394,6 +462,9 @@ function applyVisibility() {
   simulation.force("link").links(visibleLinks);
   if (layoutMode === "hierarchical") {
     applyHierarchical();
+  } else if (layoutMode === "radial") {
+    simulation.stop();
+    applyRadial();
   } else {
     simulation.alpha(0.6).restart();
   }
@@ -415,20 +486,21 @@ function applyTechniqueFilter() {
 
 function setLayout(mode) {
   layoutMode = mode;
-  container.classed("labels-collapsed", mode === "hierarchical" || d3.zoomTransform(svg.node()).k < 1);
-  document.getElementById("layout-toggle").textContent =
-    "Layout: " + (mode === "force" ? "Force" : "Hierarchisch");
-  if (mode === "hierarchical") {
-    simulation.stop();
-    applyHierarchical();
-  } else {
+  container.classed("labels-collapsed", mode === "hierarchical" || mode === "radial" || d3.zoomTransform(svg.node()).k < 1);
+  document.getElementById("layout-toggle").textContent = "Layout: " + layoutLabels[mode];
+  if (mode === "force") {
     simulation.alpha(0.6).restart();
+  } else {
+    simulation.stop();
+    if (mode === "hierarchical") applyHierarchical();
+    else applyRadial();
   }
   applyStyles();
 }
 
 document.getElementById("layout-toggle").addEventListener("click", () => {
-  setLayout(layoutMode === "force" ? "hierarchical" : "force");
+  const nextMode = (layoutModes.indexOf(layoutMode) + 1) % layoutModes.length;
+  setLayout(layoutModes[nextMode]);
 });
 
 function prerequisitesOf(id) {
@@ -662,6 +734,7 @@ def main() -> None:
             .replace("__D3__", d3_code)
             .replace("__DATA__", json.dumps(graph, ensure_ascii=False))
             .replace("__TECHNIQUE_FILTER__", json.dumps(technique_filter(graph), ensure_ascii=False))
+            .replace("__RADIAL_DEPTHS__", json.dumps(radial_depths(graph), ensure_ascii=False))
             .replace("__FALLBACK__", fallback_list(graph))
             .replace("__BUILD_VERSION__", json.dumps(build)))
     OUT.parent.mkdir(parents=True, exist_ok=True)

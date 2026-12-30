@@ -315,7 +315,7 @@ def radial_depth_graph():
     }
 
 
-def test_radial_depths_exclude_enables():
+def test_radial_depths_include_enables_for_maximum_depth():
     depths = generator.radial_depths(radial_depth_graph())
 
     assert depths == {
@@ -323,12 +323,33 @@ def test_radial_depths_exclude_enables():
         "attr:KL": 0,
         "sf:first": 1,
         "sf:second": 2,
-        "sf:style": 0,
-        "sf:extended": 0,
+        "sf:style": 2,
+        "sf:extended": 3,
         "sf:stage:1": 1,
         "sf:stage:2": 2,
         "sfext:external": 0,
     }
+
+
+def test_radial_depths_use_deepest_enables_source():
+    graph = {
+        "nodes": [
+            {"id": "attr:root", "label": "Root", "type": "attribute"},
+            {"id": "sf:middle", "label": "Middle", "type": "sf"},
+            {"id": "sf:deep", "label": "Deep", "type": "sf"},
+            {"id": "sf:shallow", "label": "Shallow", "type": "sf"},
+            {"id": "sf:target", "label": "Target", "type": "sf"},
+        ],
+        "edges": [
+            {"source": "attr:root", "target": "sf:middle", "kind": "attribute", "mode": "and"},
+            {"source": "sf:middle", "target": "sf:deep", "kind": "sf", "mode": "and"},
+            {"source": "attr:root", "target": "sf:shallow", "kind": "attribute", "mode": "and"},
+            {"source": "sf:deep", "target": "sf:target", "kind": "enables", "mode": "and"},
+            {"source": "sf:shallow", "target": "sf:target", "kind": "enables", "mode": "and"},
+        ],
+    }
+
+    assert generator.radial_depths(graph)["sf:target"] == 3
 
 
 def test_radial_layout_is_embedded_and_toggleable(tmp_path, monkeypatch):
@@ -399,7 +420,7 @@ def test_deterministic_radial_layout_uses_relationship_angles(tmp_path, monkeypa
     assert "bestOffset" in html
 
 
-def test_enables_are_excluded_from_layout_placement(tmp_path, monkeypatch):
+def test_enables_are_excluded_from_force_and_angular_placement(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 
     assert "function isLayoutLink(edge)" in html

@@ -224,7 +224,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   </div>
 </header>
 <div id="toolbar">
-  <button id="layout-toggle">Layout: Force</button>
+  <button id="layout-toggle">Layout: Radial</button>
   <label id="enables-toggle"><input id="enables-always" type="checkbox"> Enables-Kanten immer anzeigen</label>
   <div id="search-wrap">
     <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
@@ -274,9 +274,9 @@ const svg = d3.select("#graph");
 const width = document.getElementById("graph").clientWidth;
 const height = document.getElementById("graph").clientHeight;
 const container = svg.append("g");
-const layoutModes = ["force", "radial", "hierarchical"];
-const layoutLabels = { force: "Force", radial: "Radial", hierarchical: "Hierarchisch" };
-let layoutMode = "force";
+const layoutModes = ["radial", "force", "hierarchical"];
+const layoutLabels = { radial: "Radial", force: "Force", hierarchical: "Hierarchisch" };
+let layoutMode = "radial";
 const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (event) => {
   container.attr("transform", event.transform);
   container.classed("labels-collapsed", layoutMode === "hierarchical" || layoutMode === "radial" || event.transform.k < 1);

@@ -154,9 +154,9 @@ def test_layout_and_decluttering(tmp_path, monkeypatch):
     assert "event.transform.k < 1" in html
     assert 'node.on("mouseover"' in html
     assert 'node.on("mouseout"' in html
-    assert 'let layoutMode = "force";' in html
+    assert 'let layoutMode = "radial";' in html
     assert "setLayout(layoutMode);" in html
-    assert '<button id="layout-toggle">Layout: Force</button>' in html
+    assert '<button id="layout-toggle">Layout: Radial</button>' in html
 
 
 def test_hierarchical_layout_keeps_relevant_neighbor_labels(tmp_path, monkeypatch):
@@ -405,12 +405,10 @@ def test_radial_depths_fallback_handles_graph_without_roots():
     assert generator.radial_depths(graph) == {"sf:a": 1, "sf:b": 1}
 
 
-def test_force_is_default_and_uses_d3_radial_forces(tmp_path, monkeypatch):
+def test_force_remains_available_with_d3_radial_forces(tmp_path, monkeypatch):
     html = run_generator(tmp_path, monkeypatch, sample_graph())
 
-    assert 'let layoutMode = "force";' in html
-    assert '<button id="layout-toggle">Layout: Force</button>' in html
-    assert 'const layoutModes = ["force", "radial", "hierarchical"];' in html
+    assert 'const layoutModes = ["radial", "force", "hierarchical"];' in html
     assert "const simulation = d3.forceSimulation()" in html
     assert "function applyForce()" in html
     assert "applyForce();" in html

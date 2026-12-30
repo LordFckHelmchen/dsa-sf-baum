@@ -612,7 +612,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html",
    "ap": "12 Abenteuerpunkte",
-   "techniques": "alle Elfenwaffen"
+   "techniques": "alle (nur Elfenwaffen)"
   },
   {
    "id": "sf:efferdanez-stil",
@@ -922,7 +922,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html",
    "ap": "20 Abenteuerpunkte",
-   "techniques": "alle Nahkampftechniken, die über einen PA-Wert verfügen"
+   "techniques": "alle Nahkampftechniken mit Parade"
   },
   {
    "id": "sf:geisterkrieger-stil",
@@ -1407,7 +1407,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alle - aber nur für Elfenwaffen"
+   "techniques": "alle (nur Elfenwaffen)"
   },
   {
    "id": "sf:meister-zwergischer-waffen",
@@ -1415,7 +1415,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html",
    "ap": "10 Abenteuerpunkte",
-   "techniques": "alle - aber nur für Zwergenwaffen"
+   "techniques": "alle (nur Zwergenwaffen)"
   },
   {
    "id": "sf:meisterliche-geschossabwehr:1",
@@ -1958,7 +1958,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Schnellladen.html",
    "ap": "Armbrüste: 5 Abenteuerpunkte; Blasrohre: 5 Abenteuerpunkte; Bögen: 20 Abenteuerpunkte; Diskusse: 5 Abenteuerpunkte; Feuerspeien: 5 Abenteuerpunkte; Schleudern: 5 Abenteuerpunkte; Wurfwaffen: 10 Abenteuerpunkte",
-   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern oder Wurfwaffen"
+   "techniques": "Armbrüste, Blasrohre, Bögen, Diskusse, Schleudern, Wurfwaffen"
   },
   {
    "id": "sf:schnellziehen",

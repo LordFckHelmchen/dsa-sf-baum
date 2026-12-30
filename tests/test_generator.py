@@ -424,3 +424,10 @@ def test_enables_visibility_follows_selection_and_always_toggle(tmp_path, monkey
     assert "applyVisibility();" not in listener
     assert "applyForce();" not in listener
     assert "applyRadial();" not in listener
+
+
+def test_all_link_endpoints_are_resolved_for_rendering(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function resolveLinkEndpoints()" in html
+    assert "resolveLinkEndpoints();" in html

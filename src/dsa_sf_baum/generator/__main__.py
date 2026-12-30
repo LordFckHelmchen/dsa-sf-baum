@@ -276,6 +276,16 @@ svg.call(zoom);
 
 const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
 const links = GRAPH.edges.map(d => Object.assign({}, d));
+
+function resolveLinkEndpoints() {
+  const nodeById = new Map(nodes.map(node => [node.id, node]));
+  links.forEach(edge => {
+    if (typeof edge.source === "string") edge.source = nodeById.get(edge.source);
+    if (typeof edge.target === "string") edge.target = nodeById.get(edge.target);
+  });
+}
+resolveLinkEndpoints();
+
 const selectedTechniques = new Set();
 let filteredNodeIds = null;
 let showEnablesAlways = false;

@@ -3,6 +3,7 @@
 Conventions for this repo (for AI agents and contributors):
 
 - **Commits:** Always Conventional Commits (`feat:`, `fix:`, `chore:`, `docs:`, ...). Basis for Release Please / Semantic Versioning.
+- **Code style:** Do not use magic numbers; always use descriptive variables or constants that explain their purpose.
 - **Toolchain:** uv with `uv_build` backend, Python 3.14 (pin in `.python-version`). Dependencies are managed in pyproject.toml.
 - **Run (from the repo root):** `uv run python -m dsa_sf_baum.crawler`, `uv run python -m dsa_sf_baum.parser`, `uv run python -m dsa_sf_baum.generator`.
 - **Tests:** Use pytest (`uv run pytest`). Cover parser behavior and generated HTML (self-contained output, embedded graph data, fallback content).

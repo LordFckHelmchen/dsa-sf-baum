@@ -1477,7 +1477,7 @@
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_MeisterlichesAusweichen.html",
    "ap": "15 Abenteuerpunkte",
-   "techniques": "–"
+   "techniques": "alle"
   },
   {
    "id": "sf:meisterliches-umrennen",

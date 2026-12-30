@@ -53,6 +53,10 @@ def _normalize_weapon_restriction_techniques(text: str) -> str:
     return text
 
 
+def _normalize_meisterliches_ausweichen_technique_label(text: str) -> str:
+    return "alle" if text.strip() == "–" else text
+
+
 def _normalize_vinsalt_stil_technique_label(text: str) -> str:
     return text.replace(
         "Armbrüste, Fechtwaffen, Zweihänder",
@@ -161,6 +165,12 @@ RULES = [
         id="normalize-weapon-restriction-techniques",
         description="Normalize restricted collective weapon labels to the `alle (nur ...)` form.",
         transform=_normalize_weapon_restriction_techniques,
+        scope="technique_text",
+    ),
+    Rule(
+        id="normalize-meisterliches-ausweichen-technique-label",
+        description="Normalize the en-dash technique label for Meisterliches Ausweichen to `alle`.",
+        transform=_normalize_meisterliches_ausweichen_technique_label,
         scope="technique_text",
     ),
     Rule(

@@ -40,6 +40,7 @@ START_PAGES = [
     "/sf_kampfsonderfertigkeiten.html",
     "/SF_Kampfstilsonderfertigkeiten.html",
     "/SF_Erweitertekampfstilsonderfertigkeiten.html",
+    "/talentauswahl.html",
 ]
 
 # Pages that link to further lists and therefore keep the crawl going
@@ -47,6 +48,7 @@ LIST_PATTERNS = [
     re.compile(r"^/sf_kampfsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Kampfstilsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten\.html$"),
+    re.compile(r"^/talentauswahl\.html$"),
     re.compile(r"^/SF_Kampfstilsonderfertigkeiten/(bewaffnete|unbewaffnete)-kampfstile\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-[a-z-]+\.html$"),
@@ -70,7 +72,7 @@ NAV_PAGES = {
     "impressum.html", "datenschutzerklaerung.html", "index.html", "kampftechnik.html", "",
 }
 
-LINK_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>', re.IGNORECASE)
+LINK_RE = re.compile(r"<a\s+[^>]*href=[\"']([^\"']+)[\"'][^>]*>", re.IGNORECASE)
 BASE_HREF_RE = re.compile(r'<base\s+href="([^"]+)"', re.IGNORECASE)
 H1_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
 TAG_RE = re.compile(r"<[^>]+>")

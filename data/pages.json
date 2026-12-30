@@ -1579,20 +1579,130 @@
   "type": "talent",
   "title": "Überreden"
  },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Alchimie": {
+  "file": "data/raw/talent.html_talent_Alchimie",
+  "type": "talent",
+  "title": "Alchimie"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Bekehren+%26+%C3%9Cberzeugen": {
+  "file": "data/raw/talent.html_talent_Bekehren_26_C3_9Cberzeugen",
+  "type": "talent",
+  "title": "Bekehren & Überzeugen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Bet%C3%B6ren": {
+  "file": "data/raw/talent.html_talent_Bet_C3_B6ren",
+  "type": "talent",
+  "title": "Betören"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Boote+%26+Schiffe": {
+  "file": "data/raw/talent.html_talent_Boote_26_Schiffe",
+  "type": "talent",
+  "title": "Boote & Schiffe"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Brett-+%26+Gl%C3%BCcksspiel": {
+  "file": "data/raw/talent.html_talent_Brett-_26_Gl_C3_BCcksspiel",
+  "type": "talent",
+  "title": "Brett- & Glücksspiel"
+ },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Einsch%C3%BCchtern": {
   "file": "data/raw/talent.html_talent_Einsch_C3_BCchtern",
   "type": "talent",
   "title": "Einschüchtern"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Etikette": {
+  "file": "data/raw/talent.html_talent_Etikette",
+  "type": "talent",
+  "title": "Etikette"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=F%C3%A4hrtensuchen": {
+  "file": "data/raw/talent.html_talent_F_C3_A4hrtensuchen",
+  "type": "talent",
+  "title": "Fährtensuchen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fahrzeuge": {
+  "file": "data/raw/talent.html_talent_Fahrzeuge",
+  "type": "talent",
+  "title": "Fahrzeuge"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fesseln": {
+  "file": "data/raw/talent.html_talent_Fesseln",
+  "type": "talent",
+  "title": "Fesseln"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fischen+%26+Angeln": {
+  "file": "data/raw/talent.html_talent_Fischen_26_Angeln",
+  "type": "talent",
+  "title": "Fischen & Angeln"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fliegen": {
+  "file": "data/raw/talent.html_talent_Fliegen",
+  "type": "talent",
+  "title": "Fliegen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=G%C3%B6tter+%26+Kulte": {
+  "file": "data/raw/talent.html_talent_G_C3_B6tter_26_Kulte",
+  "type": "talent",
+  "title": "Götter & Kulte"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Gassenwissen": {
+  "file": "data/raw/talent.html_talent_Gassenwissen",
+  "type": "talent",
+  "title": "Gassenwissen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Gaukeleien": {
+  "file": "data/raw/talent.html_talent_Gaukeleien",
+  "type": "talent",
+  "title": "Gaukeleien"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Geographie": {
+  "file": "data/raw/talent.html_talent_Geographie",
+  "type": "talent",
+  "title": "Geographie"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Geschichtswissen": {
+  "file": "data/raw/talent.html_talent_Geschichtswissen",
+  "type": "talent",
+  "title": "Geschichtswissen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Handel": {
+  "file": "data/raw/talent.html_talent_Handel",
+  "type": "talent",
+  "title": "Handel"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Gift": {
+  "file": "data/raw/talent.html_talent_Heilkunde_Gift",
+  "type": "talent",
+  "title": "Heilkunde Gift"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Krankheiten": {
+  "file": "data/raw/talent.html_talent_Heilkunde_Krankheiten",
+  "type": "talent",
+  "title": "Heilkunde Krankheiten"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Seele": {
+  "file": "data/raw/talent.html_talent_Heilkunde_Seele",
+  "type": "talent",
+  "title": "Heilkunde Seele"
  },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Wunden": {
   "file": "data/raw/talent.html_talent_Heilkunde_Wunden",
   "type": "talent",
   "title": "Heilkunde Wunden"
  },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Holzbearbeitung": {
+  "file": "data/raw/talent.html_talent_Holzbearbeitung",
+  "type": "talent",
+  "title": "Holzbearbeitung"
+ },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung": {
   "file": "data/raw/talent.html_talent_K_C3_B6rperbeherrschung",
   "type": "talent",
   "title": "Körperbeherrschung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Klettern": {
+  "file": "data/raw/talent.html_talent_Klettern",
+  "type": "talent",
+  "title": "Klettern"
  },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Kraftakt": {
   "file": "data/raw/talent.html_talent_Kraftakt",
@@ -1604,20 +1714,130 @@
   "type": "talent",
   "title": "Kriegskunst"
  },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Lebensmittelbearbeitung": {
+  "file": "data/raw/talent.html_talent_Lebensmittelbearbeitung",
+  "type": "talent",
+  "title": "Lebensmittelbearbeitung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Lederbearbeitung": {
+  "file": "data/raw/talent.html_talent_Lederbearbeitung",
+  "type": "talent",
+  "title": "Lederbearbeitung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Magiekunde": {
+  "file": "data/raw/talent.html_talent_Magiekunde",
+  "type": "talent",
+  "title": "Magiekunde"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Malen+%26+Zeichnen": {
+  "file": "data/raw/talent.html_talent_Malen_26_Zeichnen",
+  "type": "talent",
+  "title": "Malen & Zeichnen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Mechanik": {
+  "file": "data/raw/talent.html_talent_Mechanik",
+  "type": "talent",
+  "title": "Mechanik"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Menschenkenntnis": {
+  "file": "data/raw/talent.html_talent_Menschenkenntnis",
+  "type": "talent",
+  "title": "Menschenkenntnis"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Metallbearbeitung": {
+  "file": "data/raw/talent.html_talent_Metallbearbeitung",
+  "type": "talent",
+  "title": "Metallbearbeitung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Musizieren": {
+  "file": "data/raw/talent.html_talent_Musizieren",
+  "type": "talent",
+  "title": "Musizieren"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Orientierung": {
+  "file": "data/raw/talent.html_talent_Orientierung",
+  "type": "talent",
+  "title": "Orientierung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Pflanzenkunde": {
+  "file": "data/raw/talent.html_talent_Pflanzenkunde",
+  "type": "talent",
+  "title": "Pflanzenkunde"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Rechnen": {
+  "file": "data/raw/talent.html_talent_Rechnen",
+  "type": "talent",
+  "title": "Rechnen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Rechtskunde": {
+  "file": "data/raw/talent.html_talent_Rechtskunde",
+  "type": "talent",
+  "title": "Rechtskunde"
+ },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Reiten": {
   "file": "data/raw/talent.html_talent_Reiten",
   "type": "talent",
   "title": "Reiten"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sagen+%26+Legenden": {
+  "file": "data/raw/talent.html_talent_Sagen_26_Legenden",
+  "type": "talent",
+  "title": "Sagen & Legenden"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Schl%C3%B6sserknacken": {
+  "file": "data/raw/talent.html_talent_Schl_C3_B6sserknacken",
+  "type": "talent",
+  "title": "Schlösserknacken"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Schwimmen": {
+  "file": "data/raw/talent.html_talent_Schwimmen",
+  "type": "talent",
+  "title": "Schwimmen"
  },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbstbeherrschung": {
   "file": "data/raw/talent.html_talent_Selbstbeherrschung",
   "type": "talent",
   "title": "Selbstbeherrschung"
  },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Singen": {
+  "file": "data/raw/talent.html_talent_Singen",
+  "type": "talent",
+  "title": "Singen"
+ },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sinnessch%C3%A4rfe": {
   "file": "data/raw/talent.html_talent_Sinnessch_C3_A4rfe",
   "type": "talent",
   "title": "Sinnesschärfe"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sph%C3%A4renkunde": {
+  "file": "data/raw/talent.html_talent_Sph_C3_A4renkunde",
+  "type": "talent",
+  "title": "Sphärenkunde"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Steinbearbeitung": {
+  "file": "data/raw/talent.html_talent_Steinbearbeitung",
+  "type": "talent",
+  "title": "Steinbearbeitung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sternkunde": {
+  "file": "data/raw/talent.html_talent_Sternkunde",
+  "type": "talent",
+  "title": "Sternkunde"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Stoffbearbeitung": {
+  "file": "data/raw/talent.html_talent_Stoffbearbeitung",
+  "type": "talent",
+  "title": "Stoffbearbeitung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Tanzen": {
+  "file": "data/raw/talent.html_talent_Tanzen",
+  "type": "talent",
+  "title": "Tanzen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Taschendiebstahl": {
+  "file": "data/raw/talent.html_talent_Taschendiebstahl",
+  "type": "talent",
+  "title": "Taschendiebstahl"
  },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Tierkunde": {
   "file": "data/raw/talent.html_talent_Tierkunde",
@@ -1629,9 +1849,29 @@
   "type": "talent",
   "title": "Verbergen"
  },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Verkleiden": {
+  "file": "data/raw/talent.html_talent_Verkleiden",
+  "type": "talent",
+  "title": "Verkleiden"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Wildnisleben": {
+  "file": "data/raw/talent.html_talent_Wildnisleben",
+  "type": "talent",
+  "title": "Wildnisleben"
+ },
  "https://dsa.ulisses-regelwiki.de/talent.html?talent=Willenskraft": {
   "file": "data/raw/talent.html_talent_Willenskraft",
   "type": "talent",
   "title": "Willenskraft"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Zechen": {
+  "file": "data/raw/talent.html_talent_Zechen",
+  "type": "talent",
+  "title": "Zechen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talentauswahl.html": {
+  "file": "data/raw/talentauswahl.html",
+  "type": "list",
+  "title": "A"
  }
 }

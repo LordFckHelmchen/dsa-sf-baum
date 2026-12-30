@@ -21,8 +21,9 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
 
    and collects all linked detail pages. Unknown URLs are fetched and classified with the target page's
    breadcrumb as a fallback for extended fighting-style detail pages, so plain filenames do not need a
-   hardcoded allowlist. Talent pages (`talent.html?talent=...`) linked from any crawled page are also
-   collected, with the query parameter preserved and names canonicalized through post-processing aliases.
+   hardcoded allowlist. The talent directory (`talentauswahl.html`) is an additional start page; all
+   linked talent pages (`talent.html?talent=...`) are collected there and from any other crawled page,
+   with the query parameter preserved and names canonicalized through post-processing aliases.
    The crawl is resumable and saves after every page.
 2. **Parser** (`src/dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
    - SF ↔ SF references (e.g. "Finte II" requires "Finte I")

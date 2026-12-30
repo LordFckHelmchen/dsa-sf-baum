@@ -524,7 +524,7 @@ def test_compact_attribute_threshold_is_parsed(tmp_path, monkeypatch):
     assert not any(node["id"] == "sfext:kk15" for node in graph["nodes"])
 
 
-def test_technique_source_error_is_normalized(tmp_path, monkeypatch):
+def test_gegenhalten_uses_canonical_parade_technique_label(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,
         monkeypatch,
@@ -542,7 +542,52 @@ def test_technique_source_error_is_normalized(tmp_path, monkeypatch):
     )
 
     node = next(node for node in graph["nodes"] if node["id"] == "sf:gegenhalten")
-    assert node["techniques"] == "alle Nahkampftechniken, die über einen PA-Wert verfügen"
+    assert node["techniques"] == "alle Nahkampftechniken mit Parade"
+
+
+def test_weapon_restriction_labels_are_canonicalized(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "ESF_Meister_elfischer_Waffen",
+                "title": "Meister elfischer Waffen",
+                "prereq": "keine",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "alle - aber nur für Elfenwaffen</p>"
+                ),
+            },
+            {
+                "name": "SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil",
+                "title": "Ederion-Stil",
+                "prereq": "keine",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "alle Elfenwaffen</p>"
+                ),
+            },
+            {
+                "name": "ESF_Meister_zwergischer_Waffen",
+                "title": "Meister zwergischer Waffen",
+                "prereq": "keine",
+                "fields": (
+                    "<p><strong>Kampftechniken:</strong> "
+                    "alle - aber nur für Zwergenwaffen</p>"
+                ),
+            },
+        ],
+    )
+
+    expected = {
+        "sf:meister-elfischer-waffen": "alle (nur Elfenwaffen)",
+        "sf:ederion-stil": "alle (nur Elfenwaffen)",
+        "sf:meister-zwergischer-waffen": "alle (nur Zwergenwaffen)",
+    }
+    for node_id, techniques in expected.items():
+        node = next(node for node in graph["nodes"] if node["id"] == node_id)
+        assert node["techniques"] == techniques
 
 
 def test_vinsalt_stil_uses_canonical_two_handed_swords_technique(tmp_path, monkeypatch):

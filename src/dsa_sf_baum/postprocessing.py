@@ -26,6 +26,26 @@ def _normalize_nahkampfkampftechniken(text: str) -> str:
     return re.sub(r"\balle Nahkampfkampftechniken\b", "alle Nahkampftechniken", text)
 
 
+def _normalize_nahkampftechniken_mit_parade(text: str) -> str:
+    return text.replace(
+        "alle Nahkampftechniken, die über einen PA-Wert verfügen",
+        "alle Nahkampftechniken mit Parade",
+    )
+
+
+_WEAPON_RESTRICTION_LABELS = {
+    "alle - aber nur für Elfenwaffen": "alle (nur Elfenwaffen)",
+    "alle Elfenwaffen": "alle (nur Elfenwaffen)",
+    "alle - aber nur für Zwergenwaffen": "alle (nur Zwergenwaffen)",
+}
+
+
+def _normalize_weapon_restriction_techniques(text: str) -> str:
+    for raw, canonical in _WEAPON_RESTRICTION_LABELS.items():
+        text = text.replace(raw, canonical)
+    return text
+
+
 def _normalize_vinsalt_stil_technique_label(text: str) -> str:
     return text.replace(
         "Armbrüste, Fechtwaffen, Zweihänder",
@@ -108,6 +128,18 @@ RULES = [
         id="normalize-nahkampfkampftechniken",
         description="Correct the duplicated word in `alle Nahkampfkampftechniken` to `alle Nahkampftechniken`.",
         transform=_normalize_nahkampfkampftechniken,
+        scope="technique_text",
+    ),
+    Rule(
+        id="normalize-nahkampftechniken-mit-parade",
+        description="Use the canonical `alle Nahkampftechniken mit Parade` label for the PA-value variant.",
+        transform=_normalize_nahkampftechniken_mit_parade,
+        scope="technique_text",
+    ),
+    Rule(
+        id="normalize-weapon-restriction-techniques",
+        description="Normalize restricted collective weapon labels to the `alle (nur ...)` form.",
+        transform=_normalize_weapon_restriction_techniques,
         scope="technique_text",
     ),
     Rule(

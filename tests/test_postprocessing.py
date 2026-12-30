@@ -20,15 +20,80 @@ def test_nahkampfkampftechniken_rule_contract():
     text = "alle Nahkampfkampftechniken, die über einen PA-Wert verfügen"
 
     assert rule.scope == "technique_text"
-    assert apply_rules(text, scope="technique_text") == (
+    assert apply_rules(text, rules=[rule], scope="technique_text") == (
         "alle Nahkampftechniken, die über einen PA-Wert verfügen",
         [rule.id],
     )
-    assert apply_rules("alle Nahkampftechniken", scope="technique_text") == (
+    assert apply_rules("alle Nahkampftechniken", rules=[rule], scope="technique_text") == (
         "alle Nahkampftechniken",
         [],
     )
     assert apply_rules(text) == (text, [])
+
+
+def test_gegenhalten_parade_label_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-nahkampftechniken-mit-parade")
+    text = "alle Nahkampftechniken, die über einen PA-Wert verfügen"
+
+    assert rule.scope == "technique_text"
+    assert apply_rules(text, rules=[rule], scope="technique_text") == (
+        "alle Nahkampftechniken mit Parade",
+        [rule.id],
+    )
+    assert apply_rules("alle Nahkampftechniken mit Parade", rules=[rule], scope="technique_text") == (
+        "alle Nahkampftechniken mit Parade",
+        [],
+    )
+    assert apply_rules("alle Nahkampfkampftechniken, die über einen PA-Wert verfügen", scope="technique_text") == (
+        "alle Nahkampftechniken mit Parade",
+        ["normalize-nahkampfkampftechniken", rule.id],
+    )
+
+
+def test_gegenhalten_parade_source_variant_is_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    issue = next(issue for issue in issues if issue["rule_id"] == "normalize-nahkampftechniken-mit-parade")
+
+    assert issue["category"] == "variant"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/KSF_Gegenhalten.html"
+    assert issue["field"] == "Kampftechniken"
+    assert issue["raw_text"] == "die über einen PA-Wert verfügen"
+    assert issue["status"] == "open"
+
+
+def test_weapon_restriction_labels_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-weapon-restriction-techniques")
+    cases = {
+        "alle - aber nur für Elfenwaffen": "alle (nur Elfenwaffen)",
+        "alle Elfenwaffen": "alle (nur Elfenwaffen)",
+        "alle - aber nur für Zwergenwaffen": "alle (nur Zwergenwaffen)",
+    }
+
+    assert rule.scope == "technique_text"
+    for raw, expected in cases.items():
+        assert apply_rules(raw, rules=[rule], scope="technique_text") == (expected, [rule.id])
+        assert apply_rules(expected, rules=[rule], scope="technique_text") == (expected, [])
+
+
+def test_weapon_restriction_source_variants_are_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    entries = [
+        issue for issue in issues
+        if issue["rule_id"] == "normalize-weapon-restriction-techniques"
+    ]
+
+    assert {issue["raw_text"] for issue in entries} == {
+        "alle - aber nur für Elfenwaffen",
+        "alle Elfenwaffen",
+        "alle - aber nur für Zwergenwaffen",
+    }
+    assert {issue["category"] for issue in entries} == {"variant"}
+    assert {issue["status"] for issue in entries} == {"open"}
+    assert {issue["url"] for issue in entries} == {
+        "https://dsa.ulisses-regelwiki.de/ESF_Meister_elfischer_Waffen.html",
+        "https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/ederion-stil.html",
+        "https://dsa.ulisses-regelwiki.de/ESF_Meister_zwergischer_Waffen.html",
+    }
 
 
 def test_vinsalt_stil_technique_label_rule_contract():

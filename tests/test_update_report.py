@@ -65,3 +65,18 @@ def test_build_report_appends_postprocessing_section():
         postprocessing_section=section,
     )
     assert section.strip() in report
+
+
+def test_build_report_includes_talent_pages():
+    old_graph, new_graph, old_manifest, new_manifest = sample_inputs()
+    talent_url = "https://example.com/talent.html?talent=K%C3%B6rperbeherrschung"
+    new_manifest[talent_url] = {
+        "type": "talent",
+        "title": "Körperbeherrschung",
+        "file": "data/raw/talent-koerperbeherrschung.html",
+    }
+
+    report = build_report(old_graph, new_graph, old_manifest, new_manifest)
+
+    assert "Detail pages: 1 → 3" in report
+    assert talent_url in report

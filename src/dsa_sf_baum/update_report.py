@@ -19,6 +19,14 @@ def _nodes_by_id(graph: dict) -> dict[str, dict]:
     return {node["id"]: node for node in graph.get("nodes", [])}
 
 
+def _detail_pages(manifest: dict) -> dict[str, dict]:
+    return {
+        url: entry
+        for url, entry in manifest.items()
+        if entry.get("type") in {"detail", "talent"}
+    }
+
+
 def _edge_key(edge: dict) -> tuple:
     return (edge.get("source"), edge.get("target"), edge.get("kind"), edge.get("mode"))
 
@@ -47,8 +55,8 @@ def build_report(
     added_edge_keys = sorted(new_edges.keys() - old_edges.keys())
     removed_edge_keys = sorted(old_edges.keys() - new_edges.keys())
 
-    old_detail = {url: entry for url, entry in old_manifest.items() if entry.get("type") == "detail"}
-    new_detail = {url: entry for url, entry in new_manifest.items() if entry.get("type") == "detail"}
+    old_detail = _detail_pages(old_manifest)
+    new_detail = _detail_pages(new_manifest)
     added_pages = sorted(new_detail.keys() - old_detail.keys())
     removed_pages = sorted(old_detail.keys() - new_detail.keys())
     changed_pages = sorted(

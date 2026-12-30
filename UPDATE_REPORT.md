@@ -2,25 +2,66 @@
 
 ## Summary
 
-- Detail pages: 288 → 288 (+0, -0, 0 changed)
-- Graph nodes: 357 → 357 (+1, -1)
-- Graph edges: 883 → 883 (+1, -1)
+- Detail pages: 288 → 300 (+12, -0, 0 changed)
+- Graph nodes: 357 → 363 (+6, -0)
+- Graph edges: 883 → 913 (+30, -0)
+
+## Added detail pages
+
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden (Überreden)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Einsch%C3%BCchtern (Einschüchtern)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Wunden (Heilkunde Wunden)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung (Körperbeherrschung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Kraftakt (Kraftakt)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Kriegskunst (Kriegskunst)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Reiten (Reiten)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbstbeherrschung (Selbstbeherrschung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Sinnessch%C3%A4rfe (Sinnesschärfe)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Tierkunde (Tierkunde)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Verbergen (Verbergen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Willenskraft (Willenskraft)
 
 ## Added nodes
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon (`sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon`)
-
-## Removed nodes
-
-- Wesen verfügt über den Vorteil Wasserlebewesen (`sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen`)
+- CH (`attr:CH`)
+- Einschüchtern (`skill:einschuechtern`)
+- Heilkunde Wunden (`skill:heilkunde-wunden`)
+- Kraftakt (`skill:kraftakt`)
+- Überreden (`skill:ueberreden`)
+- Willenskraft (`skill:willenskraft`)
 
 ## Added edges
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon → Unterwasserkampf (sf, and)
-
-## Removed edges
-
-- Wesen verfügt über den Vorteil Wasserlebewesen → Unterwasserkampf (sf, and)
+- CH → Einschüchtern (attribute, and)
+- CH → Reiten (attribute, and)
+- CH → Tierkunde (attribute, and)
+- CH → Überreden (attribute, and)
+- CH → Willenskraft (attribute, and)
+- FF → Heilkunde Wunden (attribute, and)
+- GE → Körperbeherrschung (attribute, and)
+- GE → Reiten (attribute, and)
+- GE → Verbergen (attribute, and)
+- IN → Einschüchtern (attribute, and)
+- IN → Kriegskunst (attribute, and)
+- IN → Sinnesschärfe (attribute, and)
+- IN → Überreden (attribute, and)
+- IN → Verbergen (attribute, and)
+- IN → Willenskraft (attribute, and)
+- KK → Kraftakt (attribute, and)
+- KK → Reiten (attribute, and)
+- KL → Heilkunde Wunden (attribute, and)
+- KL → Kriegskunst (attribute, and)
+- KL → Sinnesschärfe (attribute, and)
+- KO → Körperbeherrschung (attribute, and)
+- KO → Kraftakt (attribute, and)
+- KO → Selbstbeherrschung (attribute, and)
+- MU → Einschüchtern (attribute, and)
+- MU → Kriegskunst (attribute, and)
+- MU → Selbstbeherrschung (attribute, and)
+- MU → Tierkunde (attribute, and)
+- MU → Überreden (attribute, and)
+- MU → Verbergen (attribute, and)
+- MU → Willenskraft (attribute, and)
 
 ## Source consistency checks
 
@@ -40,7 +81,7 @@
 
 ## Post-processing rules
 
-- Active rules: 16
+- Active rules: 17
 - Fixed rules: 0
 
 ### Active rules
@@ -83,6 +124,8 @@
   - https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html — `Stufe II,` (`belastungsgewoehnung-stage-separator`, error, open)
 - `normalize-stage-marker-semicolon` — Normalize a stage marker followed by a semicolon to the colon form expected by the parser.
   - https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html — `Stufe II;` (`praeziser-schuss-wurf-stage-separator`, error, open)
+- `normalize-talent-name` — Normalize known talent name aliases to their canonical wiki names.
+  - https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbestbeherrschung — `Selbestbeherrschung` (`selbestbeherrschung-talent-alias`, variant, open)
 - `normalize-vinsalt-stil-technique-label` — Correct the Vinsalt-Stil technique label to `Zweihandschwerter` as confirmed by Kodex des Schwertes, page 331.
   - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html — `Armbrüste, Fechtwaffen, Zweihänder` (`vinsalt-stil-technique-label`, error, open)
 - `normalize-weapon-restriction-techniques` — Normalize restricted collective weapon labels to the `alle (nur ...)` form.

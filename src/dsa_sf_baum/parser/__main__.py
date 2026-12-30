@@ -17,6 +17,7 @@ from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
 from dsa_sf_baum.postprocessing import apply_rules
+from dsa_sf_baum.talents import parse_talent_page, talent_url
 
 BASE = "https://dsa.ulisses-regelwiki.de/"
 ROOT = find_root()
@@ -174,6 +175,7 @@ def split_stage_groups(text: str) -> list[tuple[str | None, str]]:
 def main() -> None:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     detail_pages = {url: entry for url, entry in manifest.items() if entry.get("type") == "detail"}
+    talent_pages = {url: entry for url, entry in manifest.items() if entry.get("type") == "talent"}
 
     # first pass: build the index of all known special abilities
     sf_index: dict[str, dict] = {}
@@ -518,6 +520,32 @@ def main() -> None:
                 for target_id in target_ids:
                     edges.append({"source": style_id, "target": target_id,
                                   "kind": "enables", "mode": "and", "label": anchor_text})
+
+    talent_requirements: dict[str, set[str]] = {}
+    talent_names: dict[str, str] = {}
+    for url, entry in sorted(talent_pages.items()):
+        page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
+        parsed = parse_talent_page(page_html, url)
+        if parsed is None:
+            review.append(f"Talent page could not be parsed: {url}")
+            continue
+        name, attributes = parsed
+        node_id = f"skill:{slugify(name)}"
+        talent_names[node_id] = name
+        talent_requirements.setdefault(node_id, set()).update(attributes)
+
+    for node_id, name in sorted(talent_names.items()):
+        add_node(node_id, name, "skill", url=talent_url(name))
+        for attribute in sorted(talent_requirements[node_id]):
+            source_id = f"attr:{attribute}"
+            add_node(source_id, attribute, "attribute")
+            edges.append({
+                "source": source_id,
+                "target": node_id,
+                "kind": "attribute",
+                "mode": "and",
+                "label": attribute,
+            })
 
     seen_enables = set()
     unique_edges = []

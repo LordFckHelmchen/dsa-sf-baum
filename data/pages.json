@@ -1573,5 +1573,65 @@
   "file": "data/raw/taktische-befehle.html",
   "type": "detail",
   "title": "Taktische Befehle"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden": {
+  "file": "data/raw/talent.html_talent_C3_9Cberreden",
+  "type": "talent",
+  "title": "Überreden"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Einsch%C3%BCchtern": {
+  "file": "data/raw/talent.html_talent_Einsch_C3_BCchtern",
+  "type": "talent",
+  "title": "Einschüchtern"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Wunden": {
+  "file": "data/raw/talent.html_talent_Heilkunde_Wunden",
+  "type": "talent",
+  "title": "Heilkunde Wunden"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung": {
+  "file": "data/raw/talent.html_talent_K_C3_B6rperbeherrschung",
+  "type": "talent",
+  "title": "Körperbeherrschung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Kraftakt": {
+  "file": "data/raw/talent.html_talent_Kraftakt",
+  "type": "talent",
+  "title": "Kraftakt"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Kriegskunst": {
+  "file": "data/raw/talent.html_talent_Kriegskunst",
+  "type": "talent",
+  "title": "Kriegskunst"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Reiten": {
+  "file": "data/raw/talent.html_talent_Reiten",
+  "type": "talent",
+  "title": "Reiten"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbstbeherrschung": {
+  "file": "data/raw/talent.html_talent_Selbstbeherrschung",
+  "type": "talent",
+  "title": "Selbstbeherrschung"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sinnessch%C3%A4rfe": {
+  "file": "data/raw/talent.html_talent_Sinnessch_C3_A4rfe",
+  "type": "talent",
+  "title": "Sinnesschärfe"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Tierkunde": {
+  "file": "data/raw/talent.html_talent_Tierkunde",
+  "type": "talent",
+  "title": "Tierkunde"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Verbergen": {
+  "file": "data/raw/talent.html_talent_Verbergen",
+  "type": "talent",
+  "title": "Verbergen"
+ },
+ "https://dsa.ulisses-regelwiki.de/talent.html?talent=Willenskraft": {
+  "file": "data/raw/talent.html_talent_Willenskraft",
+  "type": "talent",
+  "title": "Willenskraft"
  }
 }

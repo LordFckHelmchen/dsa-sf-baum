@@ -85,6 +85,35 @@ def test_meisterliches_ausweichen_source_variant_is_recorded():
     assert issue["status"] == "open"
 
 
+def test_talent_name_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-talent-name")
+
+    assert rule.scope == "talent_name"
+    assert apply_rules("Selbestbeherrschung", rules=[rule], scope="talent_name") == (
+        "Selbstbeherrschung",
+        [rule.id],
+    )
+    assert apply_rules("Selbstbeherrschung", rules=[rule], scope="talent_name") == (
+        "Selbstbeherrschung",
+        [],
+    )
+
+
+def test_talent_name_source_variant_is_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    issue = next(
+        issue for issue in issues
+        if issue["id"] == "selbestbeherrschung-talent-alias"
+    )
+
+    assert issue["rule_id"] == "normalize-talent-name"
+    assert issue["category"] == "variant"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbestbeherrschung"
+    assert issue["field"] == "talent"
+    assert issue["raw_text"] == "Selbestbeherrschung"
+    assert issue["status"] == "open"
+
+
 def test_singular_technique_field_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-singular-technique-field")
     html = "<p><strong>Kampftechnik: </strong>Lanzen</p>"

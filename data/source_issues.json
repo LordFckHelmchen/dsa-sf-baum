@@ -240,6 +240,16 @@
     "status": "open"
   },
   {
+    "id": "selbestbeherrschung-talent-alias",
+    "rule_id": "normalize-talent-name",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbestbeherrschung",
+    "field": "talent",
+    "raw_text": "Selbestbeherrschung",
+    "description": "The wiki links the misspelled talent name 'Selbestbeherrschung'; normalize it to 'Selbstbeherrschung'.",
+    "status": "open"
+  },
+  {
     "id": "sprung-vom-reittier-singular-technique-field",
     "rule_id": "normalize-singular-technique-field",
     "category": "variant",

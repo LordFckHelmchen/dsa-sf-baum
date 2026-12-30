@@ -467,6 +467,8 @@ function circularMean(values) {
   return Math.abs(x) + Math.abs(y) < 1e-9 ? 0 : Math.atan2(y, x);
 }
 
+const radialTypeOrder = { attribute: 0, skill: 1, external: 2 };
+
 function applyRadial() {
   const byDepth = new Map();
   const nodeById = new Map(nodes.map(n => [n.id, n]));
@@ -492,9 +494,15 @@ function applyRadial() {
   let radius = 70;
   let ringIndex = 0;
   [...byDepth.keys()].sort((a, b) => a - b).forEach(depth => {
-    const list = byDepth.get(depth).sort((a, b) => a.label.localeCompare(b.label));
+    const list = byDepth.get(depth).sort((a, b) => {
+      if (depth === 0) {
+        const typeDifference = (radialTypeOrder[a.type] ?? 99) - (radialTypeOrder[b.type] ?? 99);
+        if (typeDifference) return typeDifference;
+      }
+      return a.label.localeCompare(b.label);
+    });
     list.forEach((n, index) => {
-      const edges = (incoming.get(n.id) || []).filter(edge => {
+      const edges = depth === 0 ? [] : (incoming.get(n.id) || []).filter(edge => {
         const source = nodeById.get(edge.source);
         return source && source.radialAngle !== undefined;
       });

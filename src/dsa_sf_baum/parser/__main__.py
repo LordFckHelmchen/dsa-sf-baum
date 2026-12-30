@@ -105,14 +105,17 @@ def extract_field(page_html: str, field: str) -> str | None:
         return match.group(1)
     # fallback: plain text search between this field and the next known field
     text, _ = html_to_text(page_html)
+    field_match = re.search(r"\b" + re.escape(field) + r"\s*:", text, re.IGNORECASE)
+    if field_match is None:
+        return None
     next_field = re.search(
         r"(?:" + "|".join(re.escape(name) for name in FIELD_NAMES) + r")\s*:",
-        text[text.find(field) + len(field):] if field in text else "",
+        text[field_match.end():],
     )
-    if field in text and next_field:
-        start = text.find(field) + len(field)
-        return text[start:start + next_field.start()].lstrip(" :")
-    return None
+    if next_field is None:
+        return None
+    start = field_match.end()
+    return text[start:start + next_field.start()].lstrip(" :")
 
 
 def extract_matching_styles(page_html: str) -> str | None:
@@ -315,6 +318,7 @@ def main() -> None:
     # second pass: parse every detail page
     for url, entry in sorted(detail_pages.items()):
         page_html = (ROOT / entry["file"]).read_text(encoding="utf-8")
+        page_html, _ = apply_rules(page_html, scope="page_html")
         title = page_title(page_html, entry, url)
         base, stages = parse_title(title)
         slug = slugify(base)

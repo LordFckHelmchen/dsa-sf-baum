@@ -182,7 +182,8 @@
    "label": "Aufmerksamkeit",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Aufmerksamkeit.html",
-   "ap": "10 Abenteuerpunkte"
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
   },
   {
    "id": "sf:aufspiessen",
@@ -317,7 +318,8 @@
    "label": "Berittener Flugkampf",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_BerittenerFlugkampf.html",
-   "ap": "10 Abenteuerpunkte"
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "alle"
   },
   {
    "id": "sf:berittener-kampf",
@@ -787,7 +789,8 @@
    "label": "Feindgespür",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html",
-   "ap": "10 Abenteuerpunke"
+   "ap": "10 Abenteuerpunke",
+   "techniques": "alle"
   },
   {
    "id": "sf:ferdoker-lanzerinnen-stil",
@@ -874,7 +877,8 @@
    "label": "Frontalangriff",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html",
-   "ap": "25 Abenteuerpunkte"
+   "ap": "25 Abenteuerpunkte",
+   "techniques": "Lanzen"
   },
   {
    "id": "sf:fussfeger",
@@ -1096,7 +1100,8 @@
    "label": "Herunterstoßen",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html",
-   "ap": "12 Abenteuerpunkte"
+   "ap": "12 Abenteuerpunkte",
+   "techniques": "Stangenwaffen"
   },
   {
    "id": "sf:hohe-klinge",
@@ -1159,7 +1164,8 @@
    "label": "Kampf im Wasser",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html",
-   "ap": "8 Abenteuerpunkte"
+   "ap": "8 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
   },
   {
    "id": "sf:kampfreflexe:1",
@@ -1630,7 +1636,8 @@
    "label": "Pikenwall",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html",
-   "ap": "10 Abenteuerpunkte"
+   "ap": "10 Abenteuerpunkte",
+   "techniques": "Stangenwaffen"
   },
   {
    "id": "sf:plaenkler-formation",
@@ -2069,7 +2076,8 @@
    "label": "Sprung vom Reittier",
    "type": "sf",
    "url": "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html",
-   "ap": "15 Abenteuerpunkte"
+   "ap": "15 Abenteuerpunkte",
+   "techniques": "alle Nahkampftechniken"
   },
   {
    "id": "sf:sprungangriff",

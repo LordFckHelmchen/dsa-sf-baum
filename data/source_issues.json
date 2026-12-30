@@ -30,6 +30,16 @@
     "status": "open"
   },
   {
+    "id": "aufmerksamkeit-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Aufmerksamkeit.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: alle",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
+    "status": "open"
+  },
+  {
     "id": "belastungsgewoehnung-stage-separator",
     "rule_id": "normalize-stage-marker-comma",
     "category": "error",
@@ -37,6 +47,16 @@
     "field": "Voraussetzungen",
     "raw_text": "Stufe II,",
     "description": "The second stage marker uses a comma instead of the colon used by the first stage marker.",
+    "status": "open"
+  },
+  {
+    "id": "berittener-flugkampf-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_BerittenerFlugkampf.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: alle",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
     "status": "open"
   },
   {
@@ -57,6 +77,26 @@
     "field": "HTML title",
     "raw_text": "<title>Eidechsenkrieger-Stil - DSA Regel-Wiki</title>",
     "description": "The page has no usable h1/h2 heading or manifest title, but provides the ability name in its HTML title element.",
+    "status": "open"
+  },
+  {
+    "id": "feindgespuer-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: alle",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
+    "status": "open"
+  },
+  {
+    "id": "frontalangriff-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: Lanzen",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
     "status": "open"
   },
   {
@@ -90,6 +130,26 @@
     "status": "open"
   },
   {
+    "id": "herunterstossen-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: Stangenwaffen",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
+    "status": "open"
+  },
+  {
+    "id": "kampf-im-wasser-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: alle Nahkampftechniken",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
+    "status": "open"
+  },
+  {
     "id": "meister-elfischer-waffen-technique-label",
     "rule_id": "normalize-weapon-restriction-techniques",
     "category": "variant",
@@ -117,6 +177,16 @@
     "field": "Voraussetzungen",
     "raw_text": "Schnellladen (der jeweiligen Kampftechnik)",
     "description": "The wiki appends a parenthetical explanation to a linked ability reference.",
+    "status": "open"
+  },
+  {
+    "id": "pikenwall-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: Stangenwaffen",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
     "status": "open"
   },
   {
@@ -157,6 +227,16 @@
     "field": "Passender Kampfstil",
     "raw_text": "Sefirasab-Sti",
     "description": "The wiki truncates the Sefirasab-Stil link text while linking to the canonical Sefirasab-Stil page.",
+    "status": "open"
+  },
+  {
+    "id": "sprung-vom-reittier-singular-technique-field",
+    "rule_id": "normalize-singular-technique-field",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html",
+    "field": "Kampftechnik",
+    "raw_text": "Kampftechnik: alle Nahkampftechniken",
+    "description": "The wiki uses the singular field label 'Kampftechnik' instead of the canonical 'Kampftechniken'; normalize the field label during parsing.",
     "status": "open"
   },
   {

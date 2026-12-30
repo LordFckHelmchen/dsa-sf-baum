@@ -61,6 +61,42 @@ def test_gegenhalten_parade_source_variant_is_recorded():
     assert issue["status"] == "open"
 
 
+def test_singular_technique_field_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-singular-technique-field")
+    html = "<p><strong>Kampftechnik: </strong>Lanzen</p>"
+    expected = "<p><strong>Kampftechniken: </strong>Lanzen</p>"
+    prose = "<p>Die Kampftechnik Armbrüste kann ignoriert werden.</p>"
+
+    assert rule.scope == "page_html"
+    assert apply_rules(html, scope="page_html") == (expected, [rule.id])
+    assert apply_rules(expected, scope="page_html") == (expected, [])
+    assert apply_rules(prose, scope="page_html") == (prose, [])
+
+
+def test_singular_technique_source_variants_are_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    entries = [
+        issue for issue in issues
+        if issue["rule_id"] == "normalize-singular-technique-field"
+    ]
+    expected = {
+        "https://dsa.ulisses-regelwiki.de/KSF_Aufmerksamkeit.html": "Kampftechnik: alle",
+        "https://dsa.ulisses-regelwiki.de/KSF_BerittenerFlugkampf.html": "Kampftechnik: alle",
+        "https://dsa.ulisses-regelwiki.de/KSF_Feindgesp%C3%BCr.html": "Kampftechnik: alle",
+        "https://dsa.ulisses-regelwiki.de/EKS_Frontalangriff.html": "Kampftechnik: Lanzen",
+        "https://dsa.ulisses-regelwiki.de/KSF_Heruntersto%C3%9Fen.html": "Kampftechnik: Stangenwaffen",
+        "https://dsa.ulisses-regelwiki.de/KSF_KampfimwASSER.html": "Kampftechnik: alle Nahkampftechniken",
+        "https://dsa.ulisses-regelwiki.de/KSF_Pikenwall.html": "Kampftechnik: Stangenwaffen",
+        "https://dsa.ulisses-regelwiki.de/sprung-vom-reittier.html": "Kampftechnik: alle Nahkampftechniken",
+    }
+
+    assert len(entries) == len(expected)
+    assert {issue["url"]: issue["raw_text"] for issue in entries} == expected
+    assert {issue["category"] for issue in entries} == {"variant"}
+    assert {issue["field"] for issue in entries} == {"Kampftechnik"}
+    assert {issue["status"] for issue in entries} == {"open"}
+
+
 def test_composite_weapon_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-composite-weapon-techniques")
 

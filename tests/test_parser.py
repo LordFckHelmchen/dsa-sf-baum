@@ -638,6 +638,24 @@ def test_singular_technique_field_is_parsed(tmp_path, monkeypatch):
     assert node["techniques"] == "Lanzen"
 
 
+def test_meisterliches_ausweichen_dash_is_normalized_to_all_techniques(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {
+                "name": "KSF_MeisterlichesAusweichen",
+                "title": "Meisterliches Ausweichen",
+                "prereq": "keine",
+                "fields": "<p><strong>Kampftechniken:</strong> –</p>",
+            }
+        ],
+    )
+
+    node = next(node for node in graph["nodes"] if node["id"] == "sf:meisterliches-ausweichen")
+    assert node["techniques"] == "alle"
+
+
 def test_vinsalt_stil_uses_canonical_two_handed_swords_technique(tmp_path, monkeypatch):
     graph = run_parser(
         tmp_path,

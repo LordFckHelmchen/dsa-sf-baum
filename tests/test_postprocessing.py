@@ -61,6 +61,30 @@ def test_gegenhalten_parade_source_variant_is_recorded():
     assert issue["status"] == "open"
 
 
+def test_meisterliches_ausweichen_technique_label_rule_contract():
+    rule = next(rule for rule in RULES if rule.id == "normalize-meisterliches-ausweichen-technique-label")
+
+    assert rule.scope == "technique_text"
+    assert apply_rules("–", rules=[rule], scope="technique_text") == ("alle", [rule.id])
+    assert apply_rules("alle", rules=[rule], scope="technique_text") == ("alle", [])
+    assert apply_rules("Schwerter", rules=[rule], scope="technique_text") == ("Schwerter", [])
+
+
+def test_meisterliches_ausweichen_source_variant_is_recorded():
+    issues = json.loads((ROOT / "data" / "source_issues.json").read_text(encoding="utf-8"))
+    issue = next(
+        issue for issue in issues
+        if issue["id"] == "meisterliches-ausweichen-technique-label"
+    )
+
+    assert issue["rule_id"] == "normalize-meisterliches-ausweichen-technique-label"
+    assert issue["category"] == "variant"
+    assert issue["url"] == "https://dsa.ulisses-regelwiki.de/KSF_MeisterlichesAusweichen.html"
+    assert issue["field"] == "Kampftechniken"
+    assert issue["raw_text"] == "–"
+    assert issue["status"] == "open"
+
+
 def test_singular_technique_field_rule_contract():
     rule = next(rule for rule in RULES if rule.id == "normalize-singular-technique-field")
     html = "<p><strong>Kampftechnik: </strong>Lanzen</p>"

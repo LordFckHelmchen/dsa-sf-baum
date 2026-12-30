@@ -170,6 +170,16 @@
     "status": "open"
   },
   {
+    "id": "meisterliches-ausweichen-technique-label",
+    "rule_id": "normalize-meisterliches-ausweichen-technique-label",
+    "category": "variant",
+    "url": "https://dsa.ulisses-regelwiki.de/KSF_MeisterlichesAusweichen.html",
+    "field": "Kampftechniken",
+    "raw_text": "–",
+    "description": "The wiki uses an en dash instead of the canonical 'alle' technique label for Meisterliches Ausweichen; normalize it as a source variant.",
+    "status": "open"
+  },
+  {
     "id": "nachladespezialist-schnellladen-suffix",
     "rule_id": "strip-trailing-parenthetical-for-link-resolution",
     "category": "variant",

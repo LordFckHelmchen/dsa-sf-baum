@@ -321,13 +321,13 @@ def test_radial_depths_include_enables_for_maximum_depth():
     assert depths == {
         "attr:GE": 0,
         "attr:KL": 0,
-        "sf:first": 1,
-        "sf:second": 2,
-        "sf:style": 2,
-        "sf:extended": 3,
-        "sf:stage:1": 1,
-        "sf:stage:2": 2,
-        "sfext:external": 0,
+        "sf:first": 2,
+        "sf:second": 3,
+        "sf:style": 3,
+        "sf:extended": 4,
+        "sf:stage:1": 2,
+        "sf:stage:2": 3,
+        "sfext:external": 1,
     }
 
 
@@ -349,10 +349,10 @@ def test_radial_depths_use_deepest_enables_source():
         ],
     }
 
-    assert generator.radial_depths(graph)["sf:target"] == 3
+    assert generator.radial_depths(graph)["sf:target"] == 4
 
 
-def test_radial_depths_start_non_root_nodes_at_ring_one():
+def test_radial_depths_start_non_root_nodes_at_ring_two():
     graph = {
         "nodes": [
             {"id": "attr:root", "label": "Attribute", "type": "attribute"},
@@ -369,10 +369,10 @@ def test_radial_depths_start_non_root_nodes_at_ring_one():
 
     assert generator.radial_depths(graph) == {
         "attr:root": 0,
-        "skill:root": 0,
-        "sfext:root": 0,
-        "sf:root": 1,
-        "sf:child": 2,
+        "skill:root": 1,
+        "sfext:root": 1,
+        "sf:root": 2,
+        "sf:child": 3,
     }
 
 
@@ -402,7 +402,7 @@ def test_radial_depths_fallback_handles_graph_without_roots():
         ],
     }
 
-    assert generator.radial_depths(graph) == {"sf:a": 1, "sf:b": 1}
+    assert generator.radial_depths(graph) == {"sf:a": 2, "sf:b": 2}
 
 
 def test_force_remains_available_with_d3_radial_forces(tmp_path, monkeypatch):

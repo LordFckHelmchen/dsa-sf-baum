@@ -315,7 +315,7 @@ def radial_depth_graph():
     }
 
 
-def test_radial_depths_use_longest_predecessor_path_and_all_edge_kinds():
+def test_radial_depths_exclude_enables():
     depths = generator.radial_depths(radial_depth_graph())
 
     assert depths == {
@@ -323,8 +323,8 @@ def test_radial_depths_use_longest_predecessor_path_and_all_edge_kinds():
         "attr:KL": 0,
         "sf:first": 1,
         "sf:second": 2,
-        "sf:style": 2,
-        "sf:extended": 3,
+        "sf:style": 0,
+        "sf:extended": 0,
         "sf:stage:1": 1,
         "sf:stage:2": 2,
         "sfext:external": 0,
@@ -397,3 +397,30 @@ def test_deterministic_radial_layout_uses_relationship_angles(tmp_path, monkeypa
     assert "radialPreferredAngle" in html
     assert 'edge.kind === "stage_chain"' in html
     assert "bestOffset" in html
+
+
+def test_enables_are_excluded_from_layout_placement(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert "function isLayoutLink(edge)" in html
+    assert ".links(links.filter(isLayoutLink))" in html
+    radial = html.split("function applyRadial()", 1)[1].split("function fitForce()", 1)[0]
+    assert 'if (edge.kind === "enables") return;' in radial
+
+
+def test_enables_visibility_follows_selection_and_always_toggle(tmp_path, monkeypatch):
+    html = run_generator(tmp_path, monkeypatch, sample_graph())
+
+    assert '<input id="enables-always" type="checkbox">' in html
+    assert "Enables-Kanten immer anzeigen" in html
+    assert "let showEnablesAlways = false;" in html
+    assert "function applyLinkVisibility()" in html
+    assert "if (showEnablesAlways) return true;" in html
+    assert "selectedId !== null && (sourceId === selectedId || targetId === selectedId)" in html
+    styles = html.split("function applyStyles()", 1)[1].split("function hideDetails()", 1)[0]
+    assert "applyLinkVisibility();" in styles
+    listener = html.split("enablesAlwaysToggle.addEventListener", 1)[1].split("setLayout(layoutMode);", 1)[0]
+    assert "applyStyles();" in listener
+    assert "applyVisibility();" not in listener
+    assert "applyForce();" not in listener
+    assert "applyRadial();" not in listener

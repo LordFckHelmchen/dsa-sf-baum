@@ -92,6 +92,8 @@ def radial_depths(graph: dict) -> dict[str, int]:
     outgoing = {node_id: [] for node_id in node_ids}
     indegree = {node_id: 0 for node_id in node_ids}
     for edge in graph["edges"]:
+        if edge["kind"] == "enables":
+            continue
         outgoing[edge["source"]].append(edge["target"])
         indegree[edge["target"]] += 1
 
@@ -174,6 +176,7 @@ TEMPLATE = r"""<!DOCTYPE html>
   #suggestions .suggestion:hover, #suggestions .suggestion.active { background: #2c353f; }
   #suggestions .suggestion .type { color: #9aa4b0; font-size: 11px; margin-left: 6px; }
   #layout-toggle { background: #14181d; color: #e8eaed; border: 1px solid #2c353f; border-radius: 4px; padding: 6px 10px; cursor: pointer; }
+  #enables-toggle { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #9aa4b0; }
   #graph { width: 100%; height: calc(100vh - 190px); background: #14181d; }
   #details { position: fixed; right: 12px; top: 130px; width: 320px; max-height: 70vh; overflow: auto;
              background: #1d232a; border: 1px solid #2c353f; border-radius: 8px; padding: 12px; font-size: 13px; display: none; }
@@ -213,6 +216,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 </header>
 <div id="toolbar">
   <button id="layout-toggle">Layout: Force</button>
+  <label id="enables-toggle"><input id="enables-always" type="checkbox"> Enables-Kanten immer anzeigen</label>
   <div id="search-wrap">
     <input id="search" type="text" autocomplete="off" aria-autocomplete="list" aria-controls="suggestions" placeholder="Sonderfertigkeit filtern … (Pfeiltasten + Enter, Esc löschen)">
     <div id="suggestions" role="listbox"></div>
@@ -274,6 +278,7 @@ const nodes = GRAPH.nodes.map(d => Object.assign({}, d));
 const links = GRAPH.edges.map(d => Object.assign({}, d));
 const selectedTechniques = new Set();
 let filteredNodeIds = null;
+let showEnablesAlways = false;
 
 function radialRadius(d) {
   return 90 + (RADIAL_DEPTHS[d.id] || 0) * 120;
@@ -336,6 +341,7 @@ function applyStyles() {
         if (!highlighted) return baseArrow(l);
         return l.kind === "enables" ? "url(#arrow-hl-enables)" : "url(#arrow-hl)";
       });
+  applyLinkVisibility();
 }
 
 function hideDetails() {
@@ -415,7 +421,7 @@ function applyHierarchical() {
 function applyForce() {
   simulation.nodes(nodes.filter(n => isNodeVisible(n.id)));
   simulation.force("link")
-    .links(links.filter(isLinkVisible))
+    .links(links.filter(isLayoutLink))
     .distance(l => l.kind === "stage_chain" ? 45 : 100)
     .strength(l => l.kind === "stage_chain" ? 0.9 : 0.1);
   simulation.alpha(1).restart();
@@ -447,6 +453,7 @@ function applyRadial() {
   const nodeById = new Map(nodes.map(n => [n.id, n]));
   const incoming = new Map();
   GRAPH.edges.forEach(edge => {
+    if (edge.kind === "enables") return;
     if (!incoming.has(edge.target)) incoming.set(edge.target, []);
     incoming.get(edge.target).push(edge);
   });
@@ -537,16 +544,30 @@ function isNodeVisible(id) {
   return !filteredNodeIds || filteredNodeIds.has(id);
 }
 
-function isLinkVisible(edge) {
+function isLayoutLink(edge) {
+  if (edge.kind === "enables") return false;
   const sourceId = typeof edge.source === "string" ? edge.source : edge.source.id;
   const targetId = typeof edge.target === "string" ? edge.target : edge.target.id;
   return isNodeVisible(sourceId) && isNodeVisible(targetId);
 }
 
+function isLinkVisible(edge) {
+  const sourceId = typeof edge.source === "string" ? edge.source : edge.source.id;
+  const targetId = typeof edge.target === "string" ? edge.target : edge.target.id;
+  if (!isNodeVisible(sourceId) || !isNodeVisible(targetId)) return false;
+  if (edge.kind !== "enables") return true;
+  if (showEnablesAlways) return true;
+  return selectedId !== null && (sourceId === selectedId || targetId === selectedId);
+}
+
+function applyLinkVisibility() {
+  link.style("display", edge => isLinkVisible(edge) ? null : "none");
+}
+
 function applyVisibility() {
   node.style("display", d => isNodeVisible(d.id) ? null : "none");
   label.style("display", d => isNodeVisible(d.id) ? null : "none");
-  link.style("display", edge => isLinkVisible(edge) ? null : "none");
+  applyLinkVisibility();
   if (layoutMode === "force") {
     applyForce();
   } else {
@@ -778,6 +799,13 @@ document.getElementById("clear-technique-filter").addEventListener("click", () =
     input.checked = false;
   });
   applyTechniqueFilter();
+});
+
+const enablesAlwaysToggle = document.getElementById("enables-always");
+showEnablesAlways = enablesAlwaysToggle.checked;
+enablesAlwaysToggle.addEventListener("change", event => {
+  showEnablesAlways = event.target.checked;
+  applyStyles();
 });
 
 setLayout(layoutMode);

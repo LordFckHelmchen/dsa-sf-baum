@@ -2,10 +2,15 @@
  "meta": {
   "source": "DSA Regel-Wiki (dsa.ulisses-regelwiki.de)",
   "detail_pages": 288,
-  "nodes": 357,
-  "edges": 883
+  "nodes": 358,
+  "edges": 911
  },
  "nodes": [
+  {
+   "id": "attr:CH",
+   "label": "CH",
+   "type": "attribute"
+  },
   {
    "id": "attr:FF",
    "label": "FF",
@@ -2719,60 +2724,92 @@
   {
    "id": "skill:fahrzeuge",
    "label": "Fahrzeuge",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fahrzeuge"
   },
   {
    "id": "skill:fliegen",
    "label": "Fliegen",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Fliegen"
   },
   {
    "id": "skill:koerperbeherrschung",
    "label": "Körperbeherrschung",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung"
   },
   {
    "id": "skill:kriegskunst",
    "label": "Kriegskunst",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Kriegskunst"
   },
   {
    "id": "skill:mechanik",
    "label": "Mechanik",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Mechanik"
   },
   {
    "id": "skill:reiten",
    "label": "Reiten",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Reiten"
   },
   {
    "id": "skill:schwimmen",
    "label": "Schwimmen",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Schwimmen"
   },
   {
    "id": "skill:selbstbeherrschung",
    "label": "Selbstbeherrschung",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbstbeherrschung"
   },
   {
    "id": "skill:sinnesschaerfe",
    "label": "Sinnesschärfe",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Sinnessch%C3%A4rfe"
   },
   {
    "id": "skill:tierkunde",
    "label": "Tierkunde",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Tierkunde"
   },
   {
    "id": "skill:verbergen",
    "label": "Verbergen",
-   "type": "skill"
+   "type": "skill",
+   "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=Verbergen"
   }
  ],
  "edges": [
+  {
+   "source": "attr:CH",
+   "target": "skill:fahrzeuge",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "CH"
+  },
+  {
+   "source": "attr:CH",
+   "target": "skill:reiten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "CH"
+  },
+  {
+   "source": "attr:CH",
+   "target": "skill:tierkunde",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "CH"
+  },
   {
    "source": "attr:FF",
    "target": "sf:armbrust-ueberdrehen",
@@ -2919,6 +2956,20 @@
    "kind": "attribute",
    "mode": "and",
    "label": "FF ≥13"
+  },
+  {
+   "source": "attr:FF",
+   "target": "skill:fahrzeuge",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF"
+  },
+  {
+   "source": "attr:FF",
+   "target": "skill:mechanik",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "FF"
   },
   {
    "source": "attr:GE",
@@ -3649,6 +3700,41 @@
    "label": "GE ≥13"
   },
   {
+   "source": "attr:GE",
+   "target": "skill:fliegen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE"
+  },
+  {
+   "source": "attr:GE",
+   "target": "skill:koerperbeherrschung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE"
+  },
+  {
+   "source": "attr:GE",
+   "target": "skill:reiten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE"
+  },
+  {
+   "source": "attr:GE",
+   "target": "skill:schwimmen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE"
+  },
+  {
+   "source": "attr:GE",
+   "target": "skill:verbergen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "GE"
+  },
+  {
    "source": "attr:IN",
    "target": "sf:angriff-nach-hinten",
    "kind": "attribute",
@@ -3843,6 +3929,34 @@
    "kind": "attribute",
    "mode": "and",
    "label": "IN ≥13"
+  },
+  {
+   "source": "attr:IN",
+   "target": "skill:fliegen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN"
+  },
+  {
+   "source": "attr:IN",
+   "target": "skill:kriegskunst",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN"
+  },
+  {
+   "source": "attr:IN",
+   "target": "skill:sinnesschaerfe",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN"
+  },
+  {
+   "source": "attr:IN",
+   "target": "skill:verbergen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "IN"
   },
   {
    "source": "attr:KK",
@@ -4335,6 +4449,20 @@
    "label": "KK ≥13"
   },
   {
+   "source": "attr:KK",
+   "target": "skill:reiten",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK"
+  },
+  {
+   "source": "attr:KK",
+   "target": "skill:schwimmen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KK"
+  },
+  {
    "source": "attr:KL",
    "target": "sf:hornissenschwarm-stil",
    "kind": "attribute",
@@ -4347,6 +4475,27 @@
    "kind": "attribute",
    "mode": "and",
    "label": "KL ≥12"
+  },
+  {
+   "source": "attr:KL",
+   "target": "skill:kriegskunst",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL"
+  },
+  {
+   "source": "attr:KL",
+   "target": "skill:mechanik",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL"
+  },
+  {
+   "source": "attr:KL",
+   "target": "skill:sinnesschaerfe",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KL"
   },
   {
    "source": "attr:KO",
@@ -4368,6 +4517,34 @@
    "kind": "attribute",
    "mode": "and",
    "label": "KO ≥14"
+  },
+  {
+   "source": "attr:KO",
+   "target": "skill:fahrzeuge",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO"
+  },
+  {
+   "source": "attr:KO",
+   "target": "skill:koerperbeherrschung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO"
+  },
+  {
+   "source": "attr:KO",
+   "target": "skill:schwimmen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO"
+  },
+  {
+   "source": "attr:KO",
+   "target": "skill:selbstbeherrschung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "KO"
   },
   {
    "source": "attr:MU",
@@ -4746,6 +4923,41 @@
    "kind": "attribute",
    "mode": "and",
    "label": "MU ≥13"
+  },
+  {
+   "source": "attr:MU",
+   "target": "skill:fliegen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU"
+  },
+  {
+   "source": "attr:MU",
+   "target": "skill:kriegskunst",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU"
+  },
+  {
+   "source": "attr:MU",
+   "target": "skill:selbstbeherrschung",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU"
+  },
+  {
+   "source": "attr:MU",
+   "target": "skill:tierkunde",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU"
+  },
+  {
+   "source": "attr:MU",
+   "target": "skill:verbergen",
+   "kind": "attribute",
+   "mode": "and",
+   "label": "MU"
   },
   {
    "source": "sf:achazschleicher-stil",

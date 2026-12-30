@@ -18,6 +18,12 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 from dsa_sf_baum.paths import find_root
+from dsa_sf_baum.talents import (
+    TALENT_PATH,
+    canonical_talent_url,
+    is_talent_url,
+    talent_name_from_url,
+)
 
 BASE = "https://dsa.ulisses-regelwiki.de"
 HOST = "dsa.ulisses-regelwiki.de"
@@ -34,6 +40,7 @@ START_PAGES = [
     "/sf_kampfsonderfertigkeiten.html",
     "/SF_Kampfstilsonderfertigkeiten.html",
     "/SF_Erweitertekampfstilsonderfertigkeiten.html",
+    "/talentauswahl.html",
 ]
 
 # Pages that link to further lists and therefore keep the crawl going
@@ -41,6 +48,7 @@ LIST_PATTERNS = [
     re.compile(r"^/sf_kampfsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Kampfstilsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten\.html$"),
+    re.compile(r"^/talentauswahl\.html$"),
     re.compile(r"^/SF_Kampfstilsonderfertigkeiten/(bewaffnete|unbewaffnete)-kampfstile\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/alle-erw-kampfsonderfertigkeiten\.html$"),
     re.compile(r"^/SF_Erweitertekampfstilsonderfertigkeiten/erweiterte-kampfsonderfertigkeiten-fuer-[a-z-]+\.html$"),
@@ -64,7 +72,7 @@ NAV_PAGES = {
     "impressum.html", "datenschutzerklaerung.html", "index.html", "kampftechnik.html", "",
 }
 
-LINK_RE = re.compile(r'<a\s+[^>]*href="([^"]+)"[^>]*>', re.IGNORECASE)
+LINK_RE = re.compile(r"<a\s+[^>]*href=[\"']([^\"']+)[\"'][^>]*>", re.IGNORECASE)
 BASE_HREF_RE = re.compile(r'<base\s+href="([^"]+)"', re.IGNORECASE)
 H1_RE = re.compile(r"<h[12][^>]*>(.*?)</h[12]>", re.DOTALL | re.IGNORECASE)
 TAG_RE = re.compile(r"<[^>]+>")
@@ -84,8 +92,11 @@ def fetch(url: str) -> str:
 
 
 def file_name(url: str) -> str:
-    path = urllib.parse.urlparse(url).path.strip("/")
-    return re.sub(r"[^A-Za-z0-9_.-]+", "_", path)
+    parsed = urllib.parse.urlparse(url)
+    name = re.sub(r"[^A-Za-z0-9_.-]+", "_", parsed.path.strip("/"))
+    if parsed.query:
+        name += "_" + re.sub(r"[^A-Za-z0-9_.-]+", "_", parsed.query)
+    return name
 
 
 def classify(path: str) -> str:
@@ -102,6 +113,12 @@ def classify(path: str) -> str:
     if path.startswith("/SF_Erweitertekampfstilsonderfertigkeiten/") and path.count("/") == 2:
         return "detail"
     return "unknown"
+
+
+def classify_url(url: str) -> str:
+    if is_talent_url(url):
+        return "talent"
+    return classify(urllib.parse.urlparse(url).path)
 
 
 EXTENDED_ABILITY_BREADCRUMB_PATH = (
@@ -174,6 +191,8 @@ def normalize_link(page_url: str, href: str, base_href: str | None) -> str | Non
     parsed = urllib.parse.urlparse(target)
     if parsed.netloc != HOST or not parsed.path.endswith(".html"):
         return None
+    if parsed.path.lower() == TALENT_PATH:
+        return canonical_talent_url(target)
     return urllib.parse.urlunparse(("https", parsed.netloc, parsed.path, "", "", ""))
 
 
@@ -207,15 +226,15 @@ def main() -> None:
     def save() -> None:
         MANIFEST.parent.mkdir(parents=True, exist_ok=True)
         ordered_manifest, ordered_unknown = canonicalize_outputs(manifest, unknown)
-        MANIFEST.write_text(json.dumps(ordered_manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-        UNCLASSIFIED.write_text(json.dumps(ordered_unknown, ensure_ascii=False, indent=1), encoding="utf-8")
+        MANIFEST.write_text(json.dumps(ordered_manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        UNCLASSIFIED.write_text(json.dumps(ordered_unknown, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def has_raw(url: str) -> bool:
         entry = manifest.get(url)
         return bool(entry and (ROOT / entry["file"]).exists())
 
     def url_type(url: str) -> str:
-        page_type = classify(urllib.parse.urlparse(url).path)
+        page_type = classify_url(url)
         if page_type == "unknown" and url in manifest:
             return manifest[url].get("type") or "unknown"
         return page_type
@@ -224,10 +243,13 @@ def main() -> None:
         name = file_name(url)
         (RAW_DIR / name).write_text(html, encoding="utf-8")
         title_match = H1_RE.search(html)
+        title = TAG_RE.sub("", title_match.group(1)).strip() if title_match else None
+        if page_type == "talent":
+            title = talent_name_from_url(url) or title
         manifest[url] = {
             "file": f"data/raw/{name}",
             "type": page_type,
-            "title": TAG_RE.sub("", title_match.group(1)).strip() if title_match else None,
+            "title": title,
         }
         unknown.pop(url, None)
         save()
@@ -245,7 +267,7 @@ def main() -> None:
                 if target not in done_lists and target not in queued:
                     queue.append(target)
                     queued.add(target)
-            elif target_type == "detail":
+            elif target_type in {"detail", "talent"}:
                 if not has_raw(target) and target not in queued:
                     queue.append(target)
                     queued.add(target)
@@ -257,6 +279,17 @@ def main() -> None:
                     queue.append(target)
                     queued.add(target)
         save()
+
+    def collect_talent_links(url: str, html: str, queue: deque, queued: set[str]) -> None:
+        base_match = BASE_HREF_RE.search(html)
+        base_href = base_match.group(1) if base_match else None
+        for link_match in LINK_RE.finditer(html):
+            target = normalize_link(url, link_match.group(1), base_href)
+            if target is None or url_type(target) != "talent":
+                continue
+            if not has_raw(target) and target not in queued:
+                queue.append(target)
+                queued.add(target)
 
     queue: deque[str] = deque(BASE + path for path in START_PAGES)
     queued = set(queue)
@@ -271,12 +304,12 @@ def main() -> None:
                 page_type = url_type(url)
                 if page_type == "unknown" and url in manifest:
                     continue
-                if page_type != "list" and has_raw(url):
-                    continue
                 if has_raw(url):
                     html = (ROOT / manifest[url]["file"]).read_text(encoding="utf-8")
                     if page_type == "list":
                         collect_links(url, html, queue, queued, done_lists)
+                    elif page_type in {"detail", "talent"}:
+                        collect_talent_links(url, html, queue, queued)
                     continue
                 futures[pool.submit(fetch, url)] = url
             if not futures:
@@ -291,7 +324,7 @@ def main() -> None:
                     unknown.setdefault(url, []).append(f"fetch error: {error}")
                     save()
                     continue
-                page_type = classify_html(urllib.parse.urlparse(url).path, html)
+                page_type = "talent" if is_talent_url(url) else classify_html(urllib.parse.urlparse(url).path, html)
                 if page_type == "unknown" and url in manifest:
                     page_type = manifest[url].get("type") or "unknown"
                 print(f"  [{page_type:7s}] {url}", flush=True)
@@ -299,15 +332,18 @@ def main() -> None:
                     unknown.setdefault(url, [])
                     save()
                     continue
-                if page_type not in {"detail", "list"}:
+                if page_type not in {"detail", "list", "talent"}:
                     continue
                 store_page(url, html, page_type)
                 if page_type == "list":
                     collect_links(url, html, queue, queued, done_lists)
+                else:
+                    collect_talent_links(url, html, queue, queued)
 
     details = sum(1 for entry in manifest.values() if entry["type"] == "detail")
+    talents = sum(1 for entry in manifest.values() if entry["type"] == "talent")
     lists = sum(1 for entry in manifest.values() if entry["type"] == "list")
-    print(f"\nDone: {details} detail pages, {lists} list pages, {len(unknown)} unclassified links")
+    print(f"\nDone: {details} detail pages, {talents} talent pages, {lists} list pages, {len(unknown)} unclassified links")
     if unknown:
         print("See data/unclassified.json for links that could not be classified.")
 

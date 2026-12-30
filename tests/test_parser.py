@@ -11,17 +11,21 @@ def run_parser(tmp_path, monkeypatch, pages):
     for page in pages:
         name = page["name"]
         title = page["title"]
-        url = f"https://dsa.ulisses-regelwiki.de/{name}.html"
-        relative_file = f"data/raw/{name}.html"
+        page_type = page.get("type", "detail")
+        url = page.get("url", f"https://dsa.ulisses-regelwiki.de/{name}.html")
+        relative_file = page.get("file", f"data/raw/{name}.html")
         path = tmp_path / relative_file
         path.parent.mkdir(parents=True, exist_ok=True)
-        fields = ""
-        if page.get("prereq") is not None:
-            fields += f"<p><strong>Voraussetzungen:</strong> {page['prereq']}</p>"
-        fields += page.get("fields", "")
-        fields += "<p><strong>AP-Wert:</strong> 10 Abenteuerpunkte</p>"
-        path.write_text(f"<html><h2>{title}</h2>{fields}</html>", encoding="utf-8")
-        manifest[url] = {"type": "detail", "file": relative_file, "title": title}
+        if "html" in page:
+            path.write_text(page["html"], encoding="utf-8")
+        else:
+            fields = ""
+            if page.get("prereq") is not None:
+                fields += f"<p><strong>Voraussetzungen:</strong> {page['prereq']}</p>"
+            fields += page.get("fields", "")
+            fields += "<p><strong>AP-Wert:</strong> 10 Abenteuerpunkte</p>"
+            path.write_text(f"<html><h2>{title}</h2>{fields}</html>", encoding="utf-8")
+        manifest[url] = {"type": page_type, "file": relative_file, "title": title}
 
     data_dir = tmp_path / "data"
     data_dir.mkdir(parents=True, exist_ok=True)
@@ -32,6 +36,12 @@ def run_parser(tmp_path, monkeypatch, pages):
     monkeypatch.setattr(parser, "REVIEW_OUT", data_dir / "review_list.md")
     parser.main()
     return json.loads((data_dir / "sf_graph.json").read_text(encoding="utf-8"))
+
+
+def test_graph_output_ends_with_newline(tmp_path, monkeypatch):
+    run_parser(tmp_path, monkeypatch, [])
+    output = (tmp_path / "data" / "sf_graph.json").read_text(encoding="utf-8")
+    assert output.endswith("\n")
 
 
 def test_html_to_text_treats_br_as_whitespace():
@@ -880,3 +890,61 @@ def test_ability_name_with_und_is_not_split(tmp_path, monkeypatch):
     assert len(edges) == 1
     assert edges[0]["source"] == "sf:anfuehrer-und-formation"
     assert not any(node["id"] == "sfext:formation" for node in graph["nodes"])
+
+
+def test_talent_pages_add_wiki_urls_and_unique_attribute_dependencies(tmp_path, monkeypatch):
+    talent_url = "https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung"
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Source", "title": "Source", "prereq": "Körperbeherrschung 4"},
+            {
+                "name": "talent",
+                "title": "Körperbeherrschung",
+                "type": "talent",
+                "url": talent_url,
+                "file": "data/raw/talent-koerperbeherrschung.html",
+                "html": (
+                    '<div class="header">Körperbeherrschung</div>'
+                    '<div class="spalte1">Probe: </div><div>GE/GE/KO</div>'
+                ),
+            },
+        ],
+    )
+
+    skill = next(node for node in graph["nodes"] if node["id"] == "skill:koerperbeherrschung")
+    assert skill["url"] == talent_url
+    edges = [edge for edge in graph["edges"] if edge["target"] == "skill:koerperbeherrschung"]
+    assert len(edges) == 2
+    assert {
+        (edge["source"], edge["kind"], edge["mode"], edge["label"])
+        for edge in edges
+    } == {
+        ("attr:GE", "attribute", "and", "GE"),
+        ("attr:KO", "attribute", "and", "KO"),
+    }
+
+
+def test_talent_page_without_prerequisite_reference_creates_no_skill_node(tmp_path, monkeypatch):
+    graph = run_parser(
+        tmp_path,
+        monkeypatch,
+        [
+            {"name": "Source", "title": "Source", "prereq": "GE 12"},
+            {
+                "name": "talent",
+                "title": "Überreden",
+                "type": "talent",
+                "url": "https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden",
+                "file": "data/raw/talent-ueberreden.html",
+                "html": (
+                    '<div class="header">Überreden</div>'
+                    '<div class="spalte1">Probe: </div><div>MU/IN/CH</div>'
+                ),
+            },
+        ],
+    )
+
+    assert not any(node["id"] == "skill:ueberreden" for node in graph["nodes"])
+    assert not any(edge["target"] == "skill:ueberreden" for edge in graph["edges"])

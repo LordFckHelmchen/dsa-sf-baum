@@ -21,7 +21,10 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
 
    and collects all linked detail pages. Unknown URLs are fetched and classified with the target page's
    breadcrumb as a fallback for extended fighting-style detail pages, so plain filenames do not need a
-   hardcoded allowlist. The crawl is resumable and saves after every page.
+   hardcoded allowlist. The talent directory (`talentauswahl.html`) is an additional start page; all
+   linked talent pages (`talent.html?talent=...`) are collected there and from any other crawled page,
+   with the query parameter preserved and names canonicalized through post-processing aliases.
+   The crawl is resumable and saves after every page.
 2. **Parser** (`src/dsa_sf_baum/parser/`): extracts name, stage and prerequisites from each detail page and breaks the text down into structured edges:
    - SF ↔ SF references (e.g. "Finte II" requires "Finte I")
    - Stage chains (I → II → III, including implicit ones if the previous stage is not named explicitly)
@@ -30,6 +33,7 @@ The code lives in `src/dsa_sf_baum` and is built with the `uv_build` backend. Fu
    - SF prefixes and slash OR separators (for example `A / B` or `A/SF B`) are recognized; unspaced slashes inside ability names remain intact
    - `enables` edges: fighting style abilities unlock extended combat abilities (field "Erweiterte Kampfsonderfertigkeiten")
    - "Passender Kampfstil" tables and "Passende Kampfstile" paragraphs on extended ability pages also create enables edges, with duplicates removed
+   - Talent pages enrich skill nodes that are referenced as prerequisites with their canonical wiki URL; the `Probe` field (e.g. `GE/GE/KO`) becomes unique attribute dependencies (`GE` and `KO`, duplicates removed) as `attribute`/`and` edges. Talent pages without a matching prerequisite skill node do not create new nodes
    - Unresolvable or ambiguous texts end up in the review list
 3. **Generator** (`src/dsa_sf_baum/generator/`): generates a self-contained interactive HTML file with D3 (bundled locally in `vendor/`, works offline): zoomable network graph, color coding by node type, details panel per node, live search with an autosuggest dropdown (up to 8 alphabetically sorted suggestions, keyboard navigation) that jumps to matches, selection highlighting of direct neighbors, label decluttering with collision handling, deterministic radial layout by default, with D3 force and hierarchical layout options (attributes always at the top in the hierarchical layout). For Force and deterministic Radial, attributes are assigned to ring 0; skills and external nodes are assigned to ring 1; all other nodes start at ring 2 and subsequent dependencies move outward. Force uses the longest predecessor depth across all edge kinds for radial force targets, with link and collision forces for the arrangement. Radial provides the deterministic ring and subring layout, with stage chains and other prerequisite relationships influencing angular alignment. On ring 0, the type ordering is attribute, skill, external, then alphabetical within each type; other rings retain their existing ordering. Enables edges are included in longest-predecessor depth calculation but excluded from Force link forces and deterministic angular placement; they remain in graph data and details. The `Enables-Kanten immer anzeigen` switch defaults to off; without it, only enables edges connected to the selected node are shown, and deselection hides them. A static list remains available as no-JS fallback.
 

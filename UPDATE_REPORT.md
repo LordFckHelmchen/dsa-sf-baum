@@ -2,25 +2,98 @@
 
 ## Summary
 
-- Detail pages: 288 → 288 (+0, -0, 0 changed)
-- Graph nodes: 357 → 357 (+1, -1)
-- Graph edges: 883 → 883 (+1, -1)
+- Detail pages: 288 → 347 (+59, -0, 0 changed)
+- Graph nodes: 357 → 358 (+1, -0)
+- Graph edges: 883 → 911 (+28, -0)
+
+## Added detail pages
+
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=%C3%9Cberreden (Überreden)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Alchimie (Alchimie)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Bekehren+%26+%C3%9Cberzeugen (Bekehren & Überzeugen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Bet%C3%B6ren (Betören)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Boote+%26+Schiffe (Boote & Schiffe)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Brett-+%26+Gl%C3%BCcksspiel (Brett- & Glücksspiel)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Einsch%C3%BCchtern (Einschüchtern)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Etikette (Etikette)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=F%C3%A4hrtensuchen (Fährtensuchen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Fahrzeuge (Fahrzeuge)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Fesseln (Fesseln)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Fischen+%26+Angeln (Fischen & Angeln)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Fliegen (Fliegen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=G%C3%B6tter+%26+Kulte (Götter & Kulte)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Gassenwissen (Gassenwissen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Gaukeleien (Gaukeleien)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Geographie (Geographie)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Geschichtswissen (Geschichtswissen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Handel (Handel)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Gift (Heilkunde Gift)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Krankheiten (Heilkunde Krankheiten)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Seele (Heilkunde Seele)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Heilkunde+Wunden (Heilkunde Wunden)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Holzbearbeitung (Holzbearbeitung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=K%C3%B6rperbeherrschung (Körperbeherrschung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Klettern (Klettern)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Kraftakt (Kraftakt)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Kriegskunst (Kriegskunst)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Lebensmittelbearbeitung (Lebensmittelbearbeitung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Lederbearbeitung (Lederbearbeitung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Magiekunde (Magiekunde)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Malen+%26+Zeichnen (Malen & Zeichnen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Mechanik (Mechanik)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Menschenkenntnis (Menschenkenntnis)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Metallbearbeitung (Metallbearbeitung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Musizieren (Musizieren)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Orientierung (Orientierung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Pflanzenkunde (Pflanzenkunde)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Rechnen (Rechnen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Rechtskunde (Rechtskunde)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Reiten (Reiten)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Sagen+%26+Legenden (Sagen & Legenden)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Schl%C3%B6sserknacken (Schlösserknacken)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Schwimmen (Schwimmen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbstbeherrschung (Selbstbeherrschung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Singen (Singen)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Sinnessch%C3%A4rfe (Sinnesschärfe)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Sph%C3%A4renkunde (Sphärenkunde)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Steinbearbeitung (Steinbearbeitung)
+- https://dsa.ulisses-regelwiki.de/talent.html?talent=Sternkunde (Sternkunde)
+- … and 9 more
 
 ## Added nodes
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon (`sfext:das-wesen-verfuegt-ueber-den-vorteil-wasserlebewesen-oder-ist-ein-daemon`)
-
-## Removed nodes
-
-- Wesen verfügt über den Vorteil Wasserlebewesen (`sfext:wesen-verfuegt-ueber-den-vorteil-wasserlebewesen`)
+- CH (`attr:CH`)
 
 ## Added edges
 
-- Das Wesen verfügt über den Vorteil Wasserlebewesen oder ist ein Dämon → Unterwasserkampf (sf, and)
-
-## Removed edges
-
-- Wesen verfügt über den Vorteil Wasserlebewesen → Unterwasserkampf (sf, and)
+- CH → Fahrzeuge (attribute, and)
+- CH → Reiten (attribute, and)
+- CH → Tierkunde (attribute, and)
+- FF → Fahrzeuge (attribute, and)
+- FF → Mechanik (attribute, and)
+- GE → Fliegen (attribute, and)
+- GE → Körperbeherrschung (attribute, and)
+- GE → Reiten (attribute, and)
+- GE → Schwimmen (attribute, and)
+- GE → Verbergen (attribute, and)
+- IN → Fliegen (attribute, and)
+- IN → Kriegskunst (attribute, and)
+- IN → Sinnesschärfe (attribute, and)
+- IN → Verbergen (attribute, and)
+- KK → Reiten (attribute, and)
+- KK → Schwimmen (attribute, and)
+- KL → Kriegskunst (attribute, and)
+- KL → Mechanik (attribute, and)
+- KL → Sinnesschärfe (attribute, and)
+- KO → Fahrzeuge (attribute, and)
+- KO → Körperbeherrschung (attribute, and)
+- KO → Schwimmen (attribute, and)
+- KO → Selbstbeherrschung (attribute, and)
+- MU → Fliegen (attribute, and)
+- MU → Kriegskunst (attribute, and)
+- MU → Selbstbeherrschung (attribute, and)
+- MU → Tierkunde (attribute, and)
+- MU → Verbergen (attribute, and)
 
 ## Source consistency checks
 
@@ -40,7 +113,7 @@
 
 ## Post-processing rules
 
-- Active rules: 16
+- Active rules: 17
 - Fixed rules: 0
 
 ### Active rules
@@ -83,6 +156,8 @@
   - https://dsa.ulisses-regelwiki.de/KSF_Belastungsgew%C3%B6hnung.html — `Stufe II,` (`belastungsgewoehnung-stage-separator`, error, open)
 - `normalize-stage-marker-semicolon` — Normalize a stage marker followed by a semicolon to the colon form expected by the parser.
   - https://dsa.ulisses-regelwiki.de/KSF_Pr%C3%A4ziserSchussWurf.html — `Stufe II;` (`praeziser-schuss-wurf-stage-separator`, error, open)
+- `normalize-talent-name` — Normalize known talent name aliases to their canonical wiki names.
+  - https://dsa.ulisses-regelwiki.de/talent.html?talent=Selbestbeherrschung — `Selbestbeherrschung` (`selbestbeherrschung-talent-alias`, variant, open)
 - `normalize-vinsalt-stil-technique-label` — Correct the Vinsalt-Stil technique label to `Zweihandschwerter` as confirmed by Kodex des Schwertes, page 331.
   - https://dsa.ulisses-regelwiki.de/SF_Kampfstilsonderfertigkeiten/bewaffnete-kampfstile/vinsalt-stil.html — `Armbrüste, Fechtwaffen, Zweihänder` (`vinsalt-stil-technique-label`, error, open)
 - `normalize-weapon-restriction-techniques` — Normalize restricted collective weapon labels to the `alle (nur ...)` form.

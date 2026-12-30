@@ -144,3 +144,148 @@ def test_crawler_fetches_and_stores_unknown_breadcrumb_detail(tmp_path, monkeypa
     assert (raw_dir / "drehschlag.html").exists()
     assert DETAIL_URL not in unknown
     assert calls == [DETAIL_URL]
+    assert manifest_path.read_text(encoding="utf-8").endswith("\n")
+    assert unknown_path.read_text(encoding="utf-8").endswith("\n")
+
+
+def test_talent_links_are_canonicalized_and_have_unique_files():
+    url = crawler.normalize_link(
+        DETAIL_URL,
+        "talent.html?talent=K%C3%B6rperbeherrschung",
+        None,
+    )
+
+    assert url == crawler.BASE + "/talent.html?talent=K%C3%B6rperbeherrschung"
+    assert crawler.classify_url(url) == "talent"
+    assert crawler.file_name(url) != crawler.file_name(
+        crawler.BASE + "/talent.html?talent=Reiten"
+    )
+    assert crawler.normalize_link(
+        DETAIL_URL,
+        "talent.html?talent=Selbestbeherrschung",
+        None,
+    ) == crawler.BASE + "/talent.html?talent=Selbstbeherrschung"
+    assert crawler.normalize_link(
+        DETAIL_URL,
+        "drehschlag.html?foo=bar",
+        None,
+    ) == DETAIL_URL
+
+
+def test_talent_directory_is_start_page_list():
+    assert "/talentauswahl.html" in crawler.START_PAGES
+    assert crawler.classify("/talentauswahl.html") == "list"
+    assert crawler.classify_html("/talentauswahl.html", "<html></html>") == "list"
+
+
+def test_link_re_supports_single_quoted_hrefs():
+    html = (
+        "<a href='talent.html?talent=Fliegen'>Fliegen</a>"
+        '<a href="drehschlag.html">Drehschlag</a>'
+    )
+    assert crawler.LINK_RE.findall(html) == [
+        "talent.html?talent=Fliegen",
+        "drehschlag.html",
+    ]
+
+
+def test_crawler_collects_all_talents_from_talent_directory(tmp_path, monkeypatch):
+    raw_dir = tmp_path / "data" / "raw"
+    raw_dir.mkdir(parents=True)
+    directory_url = crawler.BASE + "/talentauswahl.html"
+    talent_urls = [
+        crawler.BASE + "/talent.html?talent=Fliegen",
+        crawler.BASE + "/talent.html?talent=Fahrzeuge",
+    ]
+    (raw_dir / "talentauswahl.html").write_text(
+        '<base href="https://dsa.ulisses-regelwiki.de/">'
+        "<a href='talent.html?talent=Fliegen'>Fliegen</a>"
+        "<a href='talent.html?talent=Fahrzeuge'>Fahrzeuge</a>",
+        encoding="utf-8",
+    )
+    manifest_path = tmp_path / "data" / "pages.json"
+    unknown_path = tmp_path / "data" / "unclassified.json"
+    manifest_path.write_text(
+        json.dumps(
+            {
+                directory_url: {
+                    "file": "data/raw/talentauswahl.html",
+                    "type": "list",
+                    "title": "Talentauswahl",
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    unknown_path.write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(crawler, "ROOT", tmp_path)
+    monkeypatch.setattr(crawler, "RAW_DIR", raw_dir)
+    monkeypatch.setattr(crawler, "MANIFEST", manifest_path)
+    monkeypatch.setattr(crawler, "UNCLASSIFIED", unknown_path)
+    monkeypatch.setattr(crawler, "START_PAGES", ["/talentauswahl.html"])
+    monkeypatch.setattr(crawler, "WORKERS", 1)
+
+    def fake_fetch(url):
+        return (
+            '<div class="header">Talent</div>'
+            '<div class="spalte1">Probe: </div><div>MU/IN/GE</div>'
+        )
+
+    monkeypatch.setattr(crawler, "fetch", fake_fetch)
+
+    crawler.main()
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert manifest[directory_url]["type"] == "list"
+    for url in talent_urls:
+        assert manifest[url]["type"] == "talent"
+        assert (raw_dir / crawler.file_name(url)).exists()
+
+
+def test_crawler_collects_talent_links_from_detail_pages(tmp_path, monkeypatch):
+    raw_dir = tmp_path / "data" / "raw"
+    raw_dir.mkdir(parents=True)
+    detail_path = "/drehschlag.html"
+    talent_url = crawler.BASE + "/talent.html?talent=K%C3%B6rperbeherrschung"
+    (raw_dir / "drehschlag.html").write_text(
+        '<a href="talent.html?talent=K%C3%B6rperbeherrschung">Körperbeherrschung</a>',
+        encoding="utf-8",
+    )
+    manifest_path = tmp_path / "data" / "pages.json"
+    unknown_path = tmp_path / "data" / "unclassified.json"
+    manifest_path.write_text(
+        json.dumps(
+            {
+                DETAIL_URL: {
+                    "file": "data/raw/drehschlag.html",
+                    "type": "detail",
+                    "title": "Drehschlag",
+                }
+            }
+        ),
+        encoding="utf-8",
+    )
+    unknown_path.write_text("{}", encoding="utf-8")
+    monkeypatch.setattr(crawler, "ROOT", tmp_path)
+    monkeypatch.setattr(crawler, "RAW_DIR", raw_dir)
+    monkeypatch.setattr(crawler, "MANIFEST", manifest_path)
+    monkeypatch.setattr(crawler, "UNCLASSIFIED", unknown_path)
+    monkeypatch.setattr(crawler, "START_PAGES", [detail_path])
+    monkeypatch.setattr(crawler, "WORKERS", 1)
+    calls = []
+
+    def fake_fetch(url):
+        calls.append(url)
+        return (
+            '<div class="header">Körperbeherrschung</div>'
+            '<div class="spalte1">Probe: </div><div>GE/GE/KO</div>'
+        )
+
+    monkeypatch.setattr(crawler, "fetch", fake_fetch)
+
+    crawler.main()
+
+    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    assert calls == [talent_url]
+    assert manifest[talent_url]["type"] == "talent"
+    assert (raw_dir / crawler.file_name(talent_url)).exists()

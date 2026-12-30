@@ -22,6 +22,13 @@ def _normalize_attribute_threshold(text: str) -> str:
     return f"{match.group(1)} {match.group(2)}"
 
 
+_TALENT_NAME_ALIASES = {"Selbestbeherrschung": "Selbstbeherrschung"}
+
+
+def _normalize_talent_name(text: str) -> str:
+    return _TALENT_NAME_ALIASES.get(text.strip(), text)
+
+
 def _normalize_nahkampfkampftechniken(text: str) -> str:
     return re.sub(r"\balle Nahkampfkampftechniken\b", "alle Nahkampftechniken", text)
 
@@ -142,6 +149,12 @@ RULES = [
         id="normalize-attribute-threshold-spacing",
         description="Normalize compact attribute thresholds such as `KK15` to `KK 15`.",
         transform=_normalize_attribute_threshold,
+    ),
+    Rule(
+        id="normalize-talent-name",
+        description="Normalize known talent name aliases to their canonical wiki names.",
+        transform=_normalize_talent_name,
+        scope="talent_name",
     ),
     Rule(
         id="normalize-nahkampfkampftechniken",

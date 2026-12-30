@@ -224,8 +224,8 @@ def main() -> None:
     def save() -> None:
         MANIFEST.parent.mkdir(parents=True, exist_ok=True)
         ordered_manifest, ordered_unknown = canonicalize_outputs(manifest, unknown)
-        MANIFEST.write_text(json.dumps(ordered_manifest, ensure_ascii=False, indent=1), encoding="utf-8")
-        UNCLASSIFIED.write_text(json.dumps(ordered_unknown, ensure_ascii=False, indent=1), encoding="utf-8")
+        MANIFEST.write_text(json.dumps(ordered_manifest, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        UNCLASSIFIED.write_text(json.dumps(ordered_unknown, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     def has_raw(url: str) -> bool:
         entry = manifest.get(url)

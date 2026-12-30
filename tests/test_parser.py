@@ -38,6 +38,12 @@ def run_parser(tmp_path, monkeypatch, pages):
     return json.loads((data_dir / "sf_graph.json").read_text(encoding="utf-8"))
 
 
+def test_graph_output_ends_with_newline(tmp_path, monkeypatch):
+    run_parser(tmp_path, monkeypatch, [])
+    output = (tmp_path / "data" / "sf_graph.json").read_text(encoding="utf-8")
+    assert output.endswith("\n")
+
+
 def test_html_to_text_treats_br_as_whitespace():
     text, _ = parser.html_to_text("KK 13<br><br><strong>Kampftechniken:</strong> Wurfwaffen")
     assert text == "KK 13 Kampftechniken: Wurfwaffen"

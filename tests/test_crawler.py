@@ -144,6 +144,8 @@ def test_crawler_fetches_and_stores_unknown_breadcrumb_detail(tmp_path, monkeypa
     assert (raw_dir / "drehschlag.html").exists()
     assert DETAIL_URL not in unknown
     assert calls == [DETAIL_URL]
+    assert manifest_path.read_text(encoding="utf-8").endswith("\n")
+    assert unknown_path.read_text(encoding="utf-8").endswith("\n")
 
 
 def test_talent_links_are_canonicalized_and_have_unique_files():

@@ -613,7 +613,7 @@ def main() -> None:
         "nodes": sorted(nodes.values(), key=lambda n: n["id"]),
         "edges": edges,
     }
-    GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1), encoding="utf-8")
+    GRAPH_OUT.write_text(json.dumps(graph, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     lines = ["# Review list", "", "Items not processed automatically:", ""]
     lines += [f"- {item}" for item in sorted(dict.fromkeys(review))] or ["- None"]

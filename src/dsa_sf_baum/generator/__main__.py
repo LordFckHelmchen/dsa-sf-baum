@@ -92,8 +92,6 @@ def radial_depths(graph: dict) -> dict[str, int]:
     outgoing = {node_id: [] for node_id in node_ids}
     indegree = {node_id: 0 for node_id in node_ids}
     for edge in graph["edges"]:
-        if edge["kind"] == "enables":
-            continue
         outgoing[edge["source"]].append(edge["target"])
         indegree[edge["target"]] += 1
 
